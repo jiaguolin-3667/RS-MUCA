@@ -1,0 +1,21 @@
+
+===== 2026-11-29 08:13:44 $ <PROJECT_ROOT>/.venv-final/bin/python scripts/evaluate.py --stage student --config configs/final_v2_student.yaml --split test --tag prev_test --set paths.splits_dir=splits paths.data_root=subdata/subdata
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at <PROJECT_ROOT>/pretrained/mit-b3 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Evaluating student <PROJECT_ROOT>/outputs/final_v2_student/best.pt (step 15500) on test | window 1024 overlap 0.25 (native resolution)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+  [test] 20/214 images
+  [test] 40/214 images
+  [test] 60/214 images
+  [test] 80/214 images
+  [test] 100/214 images
+  [test] 120/214 images
+  [test] 140/214 images
+  [test] 160/214 images
+  [test] 180/214 images
+  [test] 200/214 images
+test: mIoU 0.4644 | FG mIoU 0.3769 | pixel acc 0.9876 | loss 0.0428
+===== exit 0

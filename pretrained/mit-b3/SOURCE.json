@@ -1,0 +1,12 @@
+{
+  "repo": "nvidia/mit-b3",
+  "revision": "0e0522cf0515903a0d35abc5adc9df78a25fde7c",
+  "file": "pytorch_model.bin",
+  "sha256": "5670aa22de1b1848b1d715cc97d8fef77761701dedc8b3d3e44525fd71012896",
+  "safetensors": {
+    "file": "model.safetensors",
+    "sha256": "8de18cbe1efd929b0caa6b54edb92a4524e10e4d6f9468645933af15f5b2923e",
+    "converted_from": "pytorch_model.bin",
+    "note": "bit-identical tensors, converted locally by download_pretrained.py"
+  }
+}

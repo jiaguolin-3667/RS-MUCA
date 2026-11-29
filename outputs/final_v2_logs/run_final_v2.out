@@ -1,0 +1,17 @@
+[2026-11-25 09:10:15] executing <PROJECT_ROOT>/train_final_v2.ipynb -> <PROJECT_ROOT>/train_final_v2_executed.ipynb
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[2026-11-25 09:10:16] cell 1: import hashlib, json, os, subprocess, sys, time
+[2026-11-25 09:10:16] cell 3: PROTECT = [ROOT / p for p in ("splits", "splits_full", "configs/final_teacher.yaml", "conf
+[2026-11-25 09:12:34] cell 5: if not (SPLITS / "unlabeled.csv").is_file() or not (SPLITS / "new_data_report.json").is_fi
+[2026-11-25 09:12:34] cell 7: run([PY, "scripts/check_final_v2_ready.py"], "readiness.log", fatal=True)
+[2026-11-25 09:13:00] cell 9: print(subprocess.run(["nvidia-smi"], capture_output=True, text=True).stdout)
+[2026-11-25 09:13:04] cell 11: if done(T_DIR):
+[2026-11-25 09:25:38] cell 13: if done(T_DIR):
+[2026-11-27 04:57:30] cell 14: def load_log(stage_dir):
+[2026-11-27 04:57:32] cell 16: assert done(T_DIR), "V2 Teacher must finish first"
+[2026-11-29 06:42:39] cell 18: EVALS = [("", []), ("prev_test", ["--tag", "prev_test", "--set", "paths.splits_dir=splits"
+[2026-11-29 08:19:45] cell 19: CLASSES = ["background", "guardrail", "double_guardrail", "jersey_barrier", "wall_flat", "
+[2026-11-29 08:19:45] cell 21: vh = {}
+[2026-11-29 08:20:04] cell 23: if (EFF / "teacher_student_benchmark.csv").is_file():
+[2026-11-29 09:48:25] cell 25: bad = []
+[2026-11-29 09:50:23] finished; executed notebook: <PROJECT_ROOT>/train_final_v2_executed.ipynb

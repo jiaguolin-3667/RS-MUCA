@@ -1,0 +1,37 @@
+test tiles: 857 | countries: ['AUT', 'BEL', 'DEU', 'FRA', 'NLD']
+candidate pool: 76 tiles
+[teacher] <PROJECT_ROOT>/outputs/final_v2_teacher/best.pt (step 16000, val FG mIoU 0.41375498052041276) -> 76 tiles
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+  [teacher] 10/76
+  [teacher] 20/76
+  [teacher] 30/76
+  [teacher] 40/76
+  [teacher] 50/76
+  [teacher] 60/76
+  [teacher] 70/76
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at <PROJECT_ROOT>/pretrained/mit-b3 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+[student] <PROJECT_ROOT>/outputs/final_v2_student/best.pt (step 15500, val FG mIoU 0.31433316815361634) -> 76 tiles
+  [student] 10/76
+  [student] 20/76
+  [student] 30/76
+  [student] 40/76
+  [student] 50/76
+  [student] 60/76
+  [student] 70/76
+selected 13 examples
+  #01 success            FRA 67221-46424-17_12022031212032101.jpeg  T 0.81 S 0.70  | well-predicted guardrail (class IoU T 0.88 / S 0.86, 16832 GT px)
+  #02 success            NLD 67364-42802-17_12020033300320120.jpeg  T 0.84 S 0.83  | well-predicted double_guardrail (class IoU T 0.89 / S 0.84, 18029 GT px)
+  #03 success            AUT 71596-45233-17_12023011130321102.png  T 0.75 S 0.72  | well-predicted jersey_barrier (class IoU T 0.90 / S 0.87, 5051 GT px)
+  #04 success            DEU 69364-43155-17_12020311031130122.png  T 0.51 S 0.41  | well-predicted wall_flat (class IoU T 0.60 / S 0.52, 13400 GT px)
+  #05 success            BEL 67155-43753-17_12020213023212013.png  T 0.22 S 0.22  | well-predicted tunnel_wall (class IoU T 0.05 / S 0.00, 18245 GT px)
+  #06 success            DEU 68835-44457-17_12020330231302013.png  T 0.34 S 0.40  | well-predicted overpass_fence (class IoU T 0.82 / S 0.72, 30344 GT px)
+  #07 success            AUT 69075-45860-17_12022112311210211.png  T 0.73 S 0.63  | well-predicted unknown_barrier (class IoU T 0.73 / S 0.60, 22735 GT px)
+  #08 challenging        BEL 67157-43754-17_12020213023212121.png  T 0.20 S 0.13  | low tile mIoU (T 0.20 / S 0.13)
+  #09 challenging        AUT 71354-46049-17_12023013232311012.png  T 0.10 S 0.23  | low tile mIoU (T 0.10 / S 0.23)
+  #10 challenging        DEU 69362-43154-17_12020311031130030.png  T 0.19 S 0.21  | low tile mIoU (T 0.19 / S 0.21)
+  #11 challenging        FRA 65379-47142-17_03133311101300231.jpeg  T 0.32 S 0.17  | rare class tunnel_wall (S class IoU 0.00)
+  #12 teacher-vs-student NLD 67945-42564-17_12020122103101201.jpeg  T 0.77 S 0.41  | largest Teacher/Student gap (T 0.77 / S 0.41)
+  #13 typical            DEU 69234-44439-17_12020331221130232.png  T 0.54 S 0.34  | median-score tile (pool median 0.44)
+wrote <PROJECT_ROOT>/outputs/final_v2_inference_examples

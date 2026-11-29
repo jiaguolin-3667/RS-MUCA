@@ -1,0 +1,5 @@
+
+===== 2026-11-25 09:13:00 $ <PROJECT_ROOT>/.venv-final/bin/python -c import torch, transformers; print('torch', torch.__version__, 'cuda', torch.version.cuda, 'transformers', transformers.__version__); print(torch.cuda.get_device_name(0), round(torch.cuda.get_device_properties(0).total_memory/1e9, 1), 'GB')
+torch 2.5.1+cu121 cuda 12.1 transformers 4.57.1
+Tesla T4 15.6 GB
+===== exit 0

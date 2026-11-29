@@ -1,0 +1,41 @@
+extracted / found 2307 image files in <PROJECT_ROOT>/fulldata_v2_new
+{
+ "new_image_files": 2307,
+ "formats": {
+  "JPEG RGB 2048x2048": 2307
+ },
+ "exclusion_reasons_first": {
+  "same_tile_as_v1_unlabeled": 35,
+  "same_tile_as_v1_labeled": 10,
+  "same_tile_as_v1_test": 13,
+  "same_z13_block_as_test": 13,
+  "blank_or_nodata": 1,
+  "in_val_spatial_group": 5,
+  "same_tile_as_v1_val": 1,
+  "adjacent_to_test": 1
+ },
+ "accepted_new_tiles": 2228,
+ "accepted_per_country": {
+  "AUT": 81,
+  "BEL": 65,
+  "CHE": 185,
+  "DEU": 142,
+  "DNK": 396,
+  "ESP": 62,
+  "FIN": 218,
+  "FRA": 74,
+  "GBR": 601,
+  "IRL": 20,
+  "ITA": 111,
+  "NLD": 75,
+  "PRT": 100,
+  "SWE": 98
+ },
+ "v2_unlabeled_total": 5465,
+ "v1_reference": {
+  "v1_train_tiles": 4046,
+  "v1_train_adjacent_to_test": 19,
+  "v1_train_same_z13_block_as_test": 99
+ }
+}
+-> <PROJECT_ROOT>/splits_full_v2

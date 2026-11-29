@@ -1,0 +1,38 @@
+{
+  "index": 13,
+  "dir": "13_typical_DEU_69234-44439-17_12020331221130232",
+  "category": "typical",
+  "reason": "median-score tile (pool median 0.44)",
+  "country": "DEU",
+  "tile": "69234-44439-17_12020331221130232.png",
+  "gt_class_pixels": {
+    "background": 4159495,
+    "guardrail": 20878,
+    "unknown_barrier": 13931
+  },
+  "teacher": {
+    "per_class_iou": {
+      "guardrail": 0.5734288088996867,
+      "unknown_barrier": 0.5124892723248566
+    },
+    "tile_fg_miou": 0.5429590406122717,
+    "barrier_f1": 0.7081554924127924,
+    "pixel_acc": 0.9942452907562256,
+    "gt_fg_px": 34809,
+    "pred_fg_px": 47896,
+    "fp_px": 18612
+  },
+  "student": {
+    "per_class_iou": {
+      "guardrail": 0.2527911658837167,
+      "jersey_barrier": 0.0,
+      "unknown_barrier": 0.43364396979797293
+    },
+    "tile_fg_miou": 0.3432175678408448,
+    "barrier_f1": 0.5853879362695845,
+    "pixel_acc": 0.9897425174713135,
+    "gt_fg_px": 34809,
+    "pred_fg_px": 55760,
+    "fp_px": 29251
+  }
+}

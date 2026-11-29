@@ -1,0 +1,3 @@
+teacher_model,student_model,precision,teacher_params_M,student_params_M,param_reduction_x,teacher_latency_ms,student_latency_ms,speedup_x
+Teacher DINOv3 ViT-L/16 + SegFormer head (final V2),"Student SegFormer-B3 (RS-MUCA, final V2)",FP32,336.643,47.229,7.1,12800.14 ± 24.69,3037.95 ± 26.11,4.21
+Teacher DINOv3 ViT-L/16 + SegFormer head (final V2),"Student SegFormer-B3 (RS-MUCA, final V2)",FP16 (autocast),336.643,47.229,7.1,3237.60 ± 6.15,1942.53 ± 2.15,1.67

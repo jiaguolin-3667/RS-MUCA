@@ -1,0 +1,716 @@
+{
+  "overall": {
+    "miou": 0.5407588832871248,
+    "fg_miou": 0.465679773914433,
+    "pixel_acc": 0.9899632697439619,
+    "per_class_iou": {
+      "background": 0.991233539523276,
+      "guardrail": 0.6185796046135187,
+      "double_guardrail": 0.5152596960493521,
+      "jersey_barrier": 0.47834846880223764,
+      "wall_flat": 0.3527591501541616,
+      "tunnel_wall": null,
+      "overpass_fence": 0.6017286193404137,
+      "unknown_barrier": 0.22740310452691434
+    },
+    "gt_pixels": {
+      "background": 880956689,
+      "guardrail": 10646516,
+      "double_guardrail": 340588,
+      "jersey_barrier": 2748793,
+      "wall_flat": 619995,
+      "tunnel_wall": 0,
+      "overpass_fence": 1030362,
+      "unknown_barrier": 772230
+    },
+    "pred_pixels": {
+      "background": 877530895,
+      "guardrail": 13204729,
+      "double_guardrail": 427235,
+      "jersey_barrier": 2859999,
+      "wall_flat": 586121,
+      "tunnel_wall": 12870,
+      "overpass_fence": 1262032,
+      "unknown_barrier": 1231292
+    }
+  },
+  "per_country": {
+    "AUT": {
+      "miou": 0.476800711730731,
+      "fg_miou": 0.39087172113475677,
+      "pixel_acc": 0.9906893693483793,
+      "per_class_iou": {
+        "background": 0.9923746553065771,
+        "guardrail": 0.5541381654342094,
+        "double_guardrail": 0.2253043843339531,
+        "jersey_barrier": 0.5142909766459992,
+        "wall_flat": 0.25540202274181417,
+        "tunnel_wall": null,
+        "overpass_fence": 0.5806193717451893,
+        "unknown_barrier": 0.21547540590737524
+      },
+      "gt_pixels": {
+        "background": 107388332,
+        "guardrail": 911240,
+        "double_guardrail": 29935,
+        "jersey_barrier": 442567,
+        "wall_flat": 72946,
+        "tunnel_wall": 0,
+        "overpass_fence": 123934,
+        "unknown_barrier": 82950
+      },
+      "pred_pixels": {
+        "background": 106999780,
+        "guardrail": 1308764,
+        "double_guardrail": 10924,
+        "jersey_barrier": 412488,
+        "wall_flat": 38894,
+        "tunnel_wall": 365,
+        "overpass_fence": 160764,
+        "unknown_barrier": 119925
+      }
+    },
+    "BEL": {
+      "miou": 0.47550855039789713,
+      "fg_miou": 0.38966023990679816,
+      "pixel_acc": 0.9884295463562012,
+      "per_class_iou": {
+        "background": 0.9905984133444903,
+        "guardrail": 0.574549242492491,
+        "double_guardrail": 0.43877300613496933,
+        "jersey_barrier": 0.4544389238449355,
+        "wall_flat": 0.19340341255332114,
+        "tunnel_wall": null,
+        "overpass_fence": 0.5731187143732961,
+        "unknown_barrier": 0.1036781400417764
+      },
+      "gt_pixels": {
+        "background": 86249120,
+        "guardrail": 1154278,
+        "double_guardrail": 10211,
+        "jersey_barrier": 485143,
+        "wall_flat": 4165,
+        "tunnel_wall": 0,
+        "overpass_fence": 160335,
+        "unknown_barrier": 17132
+      },
+      "pred_pixels": {
+        "background": 85971891,
+        "guardrail": 1205236,
+        "double_guardrail": 19104,
+        "jersey_barrier": 626937,
+        "wall_flat": 11502,
+        "tunnel_wall": 618,
+        "overpass_fence": 201465,
+        "unknown_barrier": 43631
+      }
+    },
+    "DEU": {
+      "miou": 0.5445609945503261,
+      "fg_miou": 0.47031933539372545,
+      "pixel_acc": 0.9889158645522929,
+      "per_class_iou": {
+        "background": 0.9900109494899305,
+        "guardrail": 0.6217432391472195,
+        "double_guardrail": 0.48326149052194234,
+        "jersey_barrier": 0.4550198000331607,
+        "wall_flat": 0.40677544629240725,
+        "tunnel_wall": null,
+        "overpass_fence": 0.631189133845352,
+        "unknown_barrier": 0.22392690252227074
+      },
+      "gt_pixels": {
+        "background": 440000933,
+        "guardrail": 6281587,
+        "double_guardrail": 190506,
+        "jersey_barrier": 916990,
+        "wall_flat": 331286,
+        "tunnel_wall": 0,
+        "overpass_fence": 566352,
+        "unknown_barrier": 502874
+      },
+      "pred_pixels": {
+        "background": 437938291,
+        "guardrail": 7806070,
+        "double_guardrail": 237897,
+        "jersey_barrier": 969756,
+        "wall_flat": 392839,
+        "tunnel_wall": 9124,
+        "overpass_fence": 666765,
+        "unknown_barrier": 769786
+      }
+    },
+    "FRA": {
+      "miou": 0.5622305583587782,
+      "fg_miou": 0.4903942312465852,
+      "pixel_acc": 0.9917397200911932,
+      "per_class_iou": {
+        "background": 0.9932485210319356,
+        "guardrail": 0.6273039678489757,
+        "double_guardrail": 0.6285587652518511,
+        "jersey_barrier": 0.5092742267862334,
+        "wall_flat": 0.35630985946396637,
+        "tunnel_wall": null,
+        "overpass_fence": 0.5650599446664617,
+        "unknown_barrier": 0.25585862346202337
+      },
+      "gt_pixels": {
+        "background": 164845722,
+        "guardrail": 1329859,
+        "double_guardrail": 50691,
+        "jersey_barrier": 889014,
+        "wall_flat": 76406,
+        "tunnel_wall": 0,
+        "overpass_fence": 117100,
+        "unknown_barrier": 149819
+      },
+      "pred_pixels": {
+        "background": 164424076,
+        "guardrail": 1670966,
+        "double_guardrail": 74239,
+        "jersey_barrier": 850417,
+        "wall_flat": 47223,
+        "tunnel_wall": 2608,
+        "overpass_fence": 137457,
+        "unknown_barrier": 251625
+      }
+    },
+    "NLD": {
+      "miou": 0.49223893256799217,
+      "fg_miou": 0.40879344728695927,
+      "pixel_acc": 0.9926920622899159,
+      "per_class_iou": {
+        "background": 0.9929118442541894,
+        "guardrail": 0.7081329455845063,
+        "double_guardrail": 0.6499102539185312,
+        "jersey_barrier": 0.0,
+        "wall_flat": 0.2581339582538558,
+        "tunnel_wall": null,
+        "overpass_fence": 0.5439154574994389,
+        "unknown_barrier": 0.29266806846542337
+      },
+      "gt_pixels": {
+        "background": 82472582,
+        "guardrail": 969552,
+        "double_guardrail": 59245,
+        "jersey_barrier": 15079,
+        "wall_flat": 135192,
+        "tunnel_wall": 0,
+        "overpass_fence": 62641,
+        "unknown_barrier": 19455
+      },
+      "pred_pixels": {
+        "background": 82196857,
+        "guardrail": 1213693,
+        "double_guardrail": 85071,
+        "jersey_barrier": 401,
+        "wall_flat": 95663,
+        "tunnel_wall": 155,
+        "overpass_fence": 95581,
+        "unknown_barrier": 46325
+      }
+    }
+  },
+  "confusion": {
+    "overall": [
+      [
+        875372897,
+        3424565,
+        94440,
+        740748,
+        190376,
+        9899,
+        330524,
+        793240
+      ],
+      [
+        1133415,
+        9115334,
+        68730,
+        250939,
+        23947,
+        793,
+        25734,
+        27624
+      ],
+      [
+        28067,
+        50983,
+        261096,
+        433,
+        0,
+        0,
+        9,
+        0
+      ],
+      [
+        389806,
+        501390,
+        2196,
+        1814834,
+        15998,
+        538,
+        12650,
+        11381
+      ],
+      [
+        168468,
+        41825,
+        224,
+        39611,
+        314519,
+        933,
+        29178,
+        25237
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        110335,
+        43034,
+        5,
+        9945,
+        2713,
+        522,
+        861194,
+        2614
+      ],
+      [
+        327907,
+        27598,
+        544,
+        3489,
+        38568,
+        185,
+        2743,
+        371196
+      ]
+    ],
+    "DEU": [
+      [
+        436766162,
+        2118066,
+        58487,
+        260464,
+        121827,
+        7605,
+        161802,
+        506520
+      ],
+      [
+        709535,
+        5400920,
+        38001,
+        88832,
+        19959,
+        630,
+        11473,
+        12237
+      ],
+      [
+        13850,
+        37066,
+        139578,
+        3,
+        0,
+        0,
+        9,
+        0
+      ],
+      [
+        137503,
+        183336,
+        1287,
+        590031,
+        809,
+        27,
+        3982,
+        15
+      ],
+      [
+        37509,
+        32296,
+        0,
+        24318,
+        209384,
+        177,
+        9685,
+        17917
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        63259,
+        16607,
+        0,
+        6108,
+        2469,
+        500,
+        477155,
+        254
+      ],
+      [
+        210473,
+        17779,
+        544,
+        0,
+        38391,
+        185,
+        2659,
+        232843
+      ]
+    ],
+    "AUT": [
+      [
+        106783796,
+        369780,
+        2375,
+        98653,
+        15799,
+        9,
+        36083,
+        81837
+      ],
+      [
+        92855,
+        791557,
+        240,
+        22708,
+        63,
+        37,
+        3467,
+        313
+      ],
+      [
+        9203,
+        12832,
+        7513,
+        387,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        37580,
+        112707,
+        796,
+        290398,
+        94,
+        319,
+        251,
+        422
+      ],
+      [
+        25609,
+        8169,
+        0,
+        47,
+        22753,
+        0,
+        16362,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        7629,
+        10040,
+        0,
+        295,
+        8,
+        0,
+        104580,
+        1382
+      ],
+      [
+        43108,
+        3679,
+        0,
+        0,
+        177,
+        0,
+        21,
+        35965
+      ]
+    ],
+    "BEL": [
+      [
+        85703806,
+        285526,
+        4439,
+        174637,
+        5072,
+        307,
+        54093,
+        21240
+      ],
+      [
+        160651,
+        860981,
+        5496,
+        101728,
+        3804,
+        119,
+        7399,
+        14100
+      ],
+      [
+        1076,
+        157,
+        8940,
+        38,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        71367,
+        55569,
+        0,
+        347469,
+        0,
+        192,
+        8102,
+        2444
+      ],
+      [
+        400,
+        790,
+        224,
+        73,
+        2539,
+        0,
+        0,
+        139
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        23234,
+        2206,
+        5,
+        2992,
+        87,
+        0,
+        131811,
+        0
+      ],
+      [
+        11357,
+        7,
+        0,
+        0,
+        0,
+        0,
+        60,
+        5708
+      ]
+    ],
+    "FRA": [
+      [
+        164077252,
+        343965,
+        9856,
+        206875,
+        13176,
+        1823,
+        40449,
+        152326
+      ],
+      [
+        115584,
+        1156778,
+        16052,
+        37389,
+        121,
+        7,
+        2954,
+        974
+      ],
+      [
+        2373,
+        95,
+        48218,
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        142073,
+        149778,
+        113,
+        586936,
+        1299,
+        0,
+        315,
+        8500
+      ],
+      [
+        18543,
+        567,
+        0,
+        15173,
+        32478,
+        756,
+        1829,
+        7060
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        9844,
+        13650,
+        0,
+        550,
+        149,
+        22,
+        91907,
+        978
+      ],
+      [
+        58407,
+        6133,
+        0,
+        3489,
+        0,
+        0,
+        3,
+        81787
+      ]
+    ],
+    "NLD": [
+      [
+        82041881,
+        307228,
+        19283,
+        119,
+        34502,
+        155,
+        38097,
+        31317
+      ],
+      [
+        54790,
+        905098,
+        8941,
+        282,
+        0,
+        0,
+        441,
+        0
+      ],
+      [
+        1565,
+        833,
+        56847,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1283,
+        0,
+        0,
+        0,
+        13796,
+        0,
+        0,
+        0
+      ],
+      [
+        86407,
+        3,
+        0,
+        0,
+        47365,
+        0,
+        1302,
+        115
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        6369,
+        531,
+        0,
+        0,
+        0,
+        0,
+        55741,
+        0
+      ],
+      [
+        4562,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14893
+      ]
+    ]
+  },
+  "loss": 0.03898869667658648,
+  "absent_class_convention": "IoU is N/A (null) for classes with zero ground-truth pixels in the evaluated set; mIoU averages the rest.",
+  "checkpoint": "<PROJECT_ROOT>/outputs/final_v2_teacher/best.pt",
+  "step": 16000,
+  "split": "test",
+  "n_images": 214,
+  "synthetic": false,
+  "splits_dir": "splits"
+}

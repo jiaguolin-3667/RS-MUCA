@@ -1,0 +1,39 @@
+{
+  "index": 12,
+  "dir": "12_teacher-vs-student_NLD_67945-42564-17_12020122103101201",
+  "category": "teacher-vs-student",
+  "reason": "largest Teacher/Student gap (T 0.77 / S 0.41)",
+  "country": "NLD",
+  "tile": "67945-42564-17_12020122103101201.jpeg",
+  "gt_class_pixels": {
+    "background": 4098876,
+    "guardrail": 57180,
+    "unknown_barrier": 27983
+  },
+  "teacher": {
+    "per_class_iou": {
+      "guardrail": 0.7082345503398135,
+      "unknown_barrier": 0.8246465372633597
+    },
+    "tile_fg_miou": 0.7664405438015867,
+    "barrier_f1": 0.8561250695290957,
+    "pixel_acc": 0.9941888686984036,
+    "gt_fg_px": 85163,
+    "pred_fg_px": 83831,
+    "fp_px": 11491
+  },
+  "student": {
+    "per_class_iou": {
+      "guardrail": 0.6229843354065884,
+      "double_guardrail": 0.0,
+      "wall_flat": 0.0,
+      "unknown_barrier": 0.18723310466429732
+    },
+    "tile_fg_miou": 0.40510872003544285,
+    "barrier_f1": 0.6376981422867005,
+    "pixel_acc": 0.9864033294144725,
+    "gt_fg_px": 85163,
+    "pred_fg_px": 71858,
+    "fp_px": 21792
+  }
+}

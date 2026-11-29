@@ -1,0 +1,553 @@
+{
+  "teacher_checkpoint": "best.pt",
+  "student_checkpoint": "best.pt",
+  "pool_size": 76,
+  "examples": [
+    {
+      "index": 1,
+      "dir": "01_success_FRA_67221-46424-17_12022031212032101",
+      "category": "success",
+      "reason": "well-predicted guardrail (class IoU T 0.88 / S 0.86, 16832 GT px)",
+      "country": "FRA",
+      "tile": "67221-46424-17_12022031212032101.jpeg",
+      "gt_class_pixels": {
+        "background": 4145685,
+        "guardrail": 16832,
+        "double_guardrail": 21312,
+        "unknown_barrier": 5937
+      },
+      "teacher": {
+        "per_class_iou": {
+          "guardrail": 0.882679203422957,
+          "double_guardrail": 0.8868630201028518,
+          "unknown_barrier": 0.6476983576220218
+        },
+        "tile_fg_miou": 0.8057468603826102,
+        "barrier_f1": 0.915902124455098,
+        "pixel_acc": 0.9981075315423343,
+        "gt_fg_px": 44081,
+        "pred_fg_px": 50202,
+        "fp_px": 7025
+      },
+      "student": {
+        "per_class_iou": {
+          "guardrail": 0.8610443864229765,
+          "double_guardrail": 0.8336421832884097,
+          "unknown_barrier": 0.41369459036033546
+        },
+        "tile_fg_miou": 0.7027937200239073,
+        "barrier_f1": 0.864331284319223,
+        "pixel_acc": 0.996921546453907,
+        "gt_fg_px": 44081,
+        "pred_fg_px": 50436,
+        "fp_px": 9589
+      }
+    },
+    {
+      "index": 2,
+      "dir": "02_success_NLD_67364-42802-17_12020033300320120",
+      "category": "success",
+      "reason": "well-predicted double_guardrail (class IoU T 0.89 / S 0.84, 18029 GT px)",
+      "country": "NLD",
+      "tile": "67364-42802-17_12020033300320120.jpeg",
+      "gt_class_pixels": {
+        "background": 4156889,
+        "guardrail": 16813,
+        "double_guardrail": 18029
+      },
+      "teacher": {
+        "per_class_iou": {
+          "guardrail": 0.8042246520874752,
+          "double_guardrail": 0.8851235501765002
+        },
+        "tile_fg_miou": 0.8446741011319877,
+        "barrier_f1": 0.9156250424114111,
+        "pixel_acc": 0.9985168418488687,
+        "gt_fg_px": 34842,
+        "pred_fg_px": 38841,
+        "fp_px": 5108
+      },
+      "student": {
+        "per_class_iou": {
+          "guardrail": 0.8168834979947178,
+          "double_guardrail": 0.8378481495612362,
+          "unknown_barrier": 0.0
+        },
+        "tile_fg_miou": 0.8273658237779771,
+        "barrier_f1": 0.8948715270524337,
+        "pixel_acc": 0.9980790752078318,
+        "gt_fg_px": 34842,
+        "pred_fg_px": 41750,
+        "fp_px": 7480
+      }
+    },
+    {
+      "index": 3,
+      "dir": "03_success_AUT_71596-45233-17_12023011130321102",
+      "category": "success",
+      "reason": "well-predicted jersey_barrier (class IoU T 0.90 / S 0.87, 5051 GT px)",
+      "country": "AUT",
+      "tile": "71596-45233-17_12023011130321102.png",
+      "gt_class_pixels": {
+        "background": 4172044,
+        "jersey_barrier": 5051,
+        "unknown_barrier": 17209
+      },
+      "teacher": {
+        "per_class_iou": {
+          "jersey_barrier": 0.9019238023387401,
+          "unknown_barrier": 0.6047156726768377
+        },
+        "tile_fg_miou": 0.7533197375077889,
+        "barrier_f1": 0.7908040761537444,
+        "pixel_acc": 0.9973618984222412,
+        "gt_fg_px": 22260,
+        "pred_fg_px": 30633,
+        "fp_px": 9719
+      },
+      "student": {
+        "per_class_iou": {
+          "guardrail": 0.0,
+          "jersey_barrier": 0.8656289139380927,
+          "unknown_barrier": 0.5655373170534487
+        },
+        "tile_fg_miou": 0.7155831154957707,
+        "barrier_f1": 0.7660630722278738,
+        "pixel_acc": 0.9972586631774902,
+        "gt_fg_px": 22260,
+        "pred_fg_px": 26890,
+        "fp_px": 8064
+      }
+    },
+    {
+      "index": 4,
+      "dir": "04_success_DEU_69364-43155-17_12020311031130122",
+      "category": "success",
+      "reason": "well-predicted wall_flat (class IoU T 0.60 / S 0.52, 13400 GT px)",
+      "country": "DEU",
+      "tile": "69364-43155-17_12020311031130122.png",
+      "gt_class_pixels": {
+        "background": 4068021,
+        "guardrail": 5188,
+        "jersey_barrier": 81856,
+        "wall_flat": 13400,
+        "overpass_fence": 10700,
+        "unknown_barrier": 15139
+      },
+      "teacher": {
+        "per_class_iou": {
+          "guardrail": 0.29671917907212025,
+          "jersey_barrier": 0.7193466155626266,
+          "wall_flat": 0.6031235904375282,
+          "tunnel_wall": 0.0,
+          "overpass_fence": 0.4977968250135812,
+          "unknown_barrier": 0.4533039273899398
+        },
+        "tile_fg_miou": 0.5140580274951592,
+        "barrier_f1": 0.8246631872800098,
+        "pixel_acc": 0.98612380027771,
+        "gt_fg_px": 126283,
+        "pred_fg_px": 162082,
+        "fp_px": 43180
+      },
+      "student": {
+        "per_class_iou": {
+          "guardrail": 0.03122189387125787,
+          "jersey_barrier": 0.7569673474898262,
+          "wall_flat": 0.5200611387084448,
+          "overpass_fence": 0.5054895666131621,
+          "unknown_barrier": 0.2498815502700654
+        },
+        "tile_fg_miou": 0.4127242993905512,
+        "barrier_f1": 0.8178140293637847,
+        "pixel_acc": 0.9859528541564941,
+        "gt_fg_px": 126283,
+        "pred_fg_px": 149567,
+        "fp_px": 36770
+      }
+    },
+    {
+      "index": 5,
+      "dir": "05_success_BEL_67155-43753-17_12020213023212013",
+      "category": "success",
+      "reason": "well-predicted tunnel_wall (class IoU T 0.05 / S 0.00, 18245 GT px)",
+      "country": "BEL",
+      "tile": "67155-43753-17_12020213023212013.png",
+      "gt_class_pixels": {
+        "background": 4157347,
+        "guardrail": 10569,
+        "jersey_barrier": 3386,
+        "tunnel_wall": 18245,
+        "overpass_fence": 4757
+      },
+      "teacher": {
+        "per_class_iou": {
+          "guardrail": 0.2450080677692618,
+          "jersey_barrier": 0.2287467134092901,
+          "tunnel_wall": 0.0541682465738584,
+          "overpass_fence": 0.36684491978609624,
+          "unknown_barrier": 0.0
+        },
+        "tile_fg_miou": 0.22369198688462663,
+        "barrier_f1": 0.6579367390924448,
+        "pixel_acc": 0.9898273944854736,
+        "gt_fg_px": 36957,
+        "pred_fg_px": 48878,
+        "fp_px": 20641
+      },
+      "student": {
+        "per_class_iou": {
+          "guardrail": 0.2886565454024635,
+          "jersey_barrier": 0.4653894812940539,
+          "wall_flat": 0.0,
+          "tunnel_wall": 0.0,
+          "overpass_fence": 0.10883103018800783,
+          "unknown_barrier": 0.0
+        },
+        "tile_fg_miou": 0.2157192642211313,
+        "barrier_f1": 0.6185845011272711,
+        "pixel_acc": 0.9885532855987549,
+        "gt_fg_px": 36957,
+        "pred_fg_px": 53527,
+        "fp_px": 25541
+      }
+    },
+    {
+      "index": 6,
+      "dir": "06_success_DEU_68835-44457-17_12020330231302013",
+      "category": "success",
+      "reason": "well-predicted overpass_fence (class IoU T 0.82 / S 0.72, 30344 GT px)",
+      "country": "DEU",
+      "tile": "68835-44457-17_12020330231302013.png",
+      "gt_class_pixels": {
+        "background": 4079296,
+        "guardrail": 30793,
+        "double_guardrail": 53871,
+        "overpass_fence": 30344
+      },
+      "teacher": {
+        "per_class_iou": {
+          "guardrail": 0.18600715994974146,
+          "double_guardrail": 0.0010766460618885857,
+          "overpass_fence": 0.8209522224995147
+        },
+        "tile_fg_miou": 0.3360120095037149,
+        "barrier_f1": 0.7377073175491724,
+        "pixel_acc": 0.9678337574005127,
+        "gt_fg_px": 115008,
+        "pred_fg_px": 192431,
+        "fp_px": 79031
+      },
+      "student": {
+        "per_class_iou": {
+          "guardrail": 0.18678551891490047,
+          "double_guardrail": 0.2823767288544534,
+          "overpass_fence": 0.7167888474942915
+        },
+        "tile_fg_miou": 0.39531703175454846,
+        "barrier_f1": 0.6920874733881861,
+        "pixel_acc": 0.9681344032287598,
+        "gt_fg_px": 115008,
+        "pred_fg_px": 201111,
+        "fp_px": 91720
+      }
+    },
+    {
+      "index": 7,
+      "dir": "07_success_AUT_69075-45860-17_12022112311210211",
+      "category": "success",
+      "reason": "well-predicted unknown_barrier (class IoU T 0.73 / S 0.60, 22735 GT px)",
+      "country": "AUT",
+      "tile": "69075-45860-17_12022112311210211.png",
+      "gt_class_pixels": {
+        "background": 4100508,
+        "guardrail": 42269,
+        "jersey_barrier": 22916,
+        "overpass_fence": 5876,
+        "unknown_barrier": 22735
+      },
+      "teacher": {
+        "per_class_iou": {
+          "guardrail": 0.7178214272913007,
+          "jersey_barrier": 0.7779071408410951,
+          "overpass_fence": 0.7042943244600703,
+          "unknown_barrier": 0.7299340398725265
+        },
+        "tile_fg_miou": 0.7324892331162483,
+        "barrier_f1": 0.8517053186183118,
+        "pixel_acc": 0.992572546005249,
+        "gt_fg_px": 93796,
+        "pred_fg_px": 112705,
+        "fp_px": 24766
+      },
+      "student": {
+        "per_class_iou": {
+          "guardrail": 0.6931562280084448,
+          "jersey_barrier": 0.5704015337096603,
+          "wall_flat": 0.0,
+          "overpass_fence": 0.6445623342175066,
+          "unknown_barrier": 0.6042926116768775
+        },
+        "tile_fg_miou": 0.6281031769031223,
+        "barrier_f1": 0.7852298703392805,
+        "pixel_acc": 0.9888496398925781,
+        "gt_fg_px": 93796,
+        "pred_fg_px": 117062,
+        "fp_px": 34276
+      }
+    },
+    {
+      "index": 8,
+      "dir": "08_challenging_BEL_67157-43754-17_12020213023212121",
+      "category": "challenging",
+      "reason": "low tile mIoU (T 0.20 / S 0.13)",
+      "country": "BEL",
+      "tile": "67157-43754-17_12020213023212121.png",
+      "gt_class_pixels": {
+        "background": 4106724,
+        "guardrail": 59687,
+        "jersey_barrier": 11338,
+        "wall_flat": 15551,
+        "unknown_barrier": 1004
+      },
+      "teacher": {
+        "per_class_iou": {
+          "guardrail": 0.26357414664622025,
+          "jersey_barrier": 0.2406182713011381,
+          "wall_flat": 0.2818350845332296,
+          "tunnel_wall": 0.0,
+          "unknown_barrier": 0.0
+        },
+        "tile_fg_miou": 0.196506875620147,
+        "barrier_f1": 0.56712666682181,
+        "pixel_acc": 0.9788579940795898,
+        "gt_fg_px": 87580,
+        "pred_fg_px": 84304,
+        "fp_px": 35564
+      },
+      "student": {
+        "per_class_iou": {
+          "guardrail": 0.3345125986256045,
+          "double_guardrail": 0.0,
+          "jersey_barrier": 0.10244271508862948,
+          "wall_flat": 0.05671736375158428,
+          "overpass_fence": 0.0,
+          "unknown_barrier": 0.026256464659859435
+        },
+        "tile_fg_miou": 0.12998228553141944,
+        "barrier_f1": 0.515134463684719,
+        "pixel_acc": 0.974398136138916,
+        "gt_fg_px": 87580,
+        "pred_fg_px": 100798,
+        "fp_px": 52278
+      }
+    },
+    {
+      "index": 9,
+      "dir": "09_challenging_AUT_71354-46049-17_12023013232311012",
+      "category": "challenging",
+      "reason": "low tile mIoU (T 0.10 / S 0.23)",
+      "country": "AUT",
+      "tile": "71354-46049-17_12023013232311012.png",
+      "gt_class_pixels": {
+        "background": 4108971,
+        "jersey_barrier": 66058,
+        "wall_flat": 19275
+      },
+      "teacher": {
+        "per_class_iou": {
+          "guardrail": 0.0,
+          "jersey_barrier": 0.16989131576183975,
+          "wall_flat": 0.036354752015636455,
+          "overpass_fence": 0.0,
+          "unknown_barrier": 0.0
+        },
+        "tile_fg_miou": 0.1031230338887381,
+        "barrier_f1": 0.7717620091907916,
+        "pixel_acc": 0.9766905307769775,
+        "gt_fg_px": 85333,
+        "pred_fg_px": 96153,
+        "fp_px": 26121
+      },
+      "student": {
+        "per_class_iou": {
+          "guardrail": 0.0,
+          "jersey_barrier": 0.46261688423335845,
+          "wall_flat": 0.0,
+          "overpass_fence": 0.0,
+          "unknown_barrier": 0.0
+        },
+        "tile_fg_miou": 0.23130844211667922,
+        "barrier_f1": 0.7884015818878032,
+        "pixel_acc": 0.9807288646697998,
+        "gt_fg_px": 85333,
+        "pred_fg_px": 105831,
+        "fp_px": 30474
+      }
+    },
+    {
+      "index": 10,
+      "dir": "10_challenging_DEU_69362-43154-17_12020311031130030",
+      "category": "challenging",
+      "reason": "low tile mIoU (T 0.19 / S 0.21)",
+      "country": "DEU",
+      "tile": "69362-43154-17_12020311031130030.png",
+      "gt_class_pixels": {
+        "background": 4094681,
+        "guardrail": 8284,
+        "jersey_barrier": 47146,
+        "wall_flat": 44193
+      },
+      "teacher": {
+        "per_class_iou": {
+          "guardrail": 0.053100321534756696,
+          "jersey_barrier": 0.01187541168721182,
+          "wall_flat": 0.5074574583801921,
+          "unknown_barrier": 0.0
+        },
+        "tile_fg_miou": 0.19081106386738686,
+        "barrier_f1": 0.6919744205287891,
+        "pixel_acc": 0.9693963527679443,
+        "gt_fg_px": 99623,
+        "pred_fg_px": 145730,
+        "fp_px": 60841
+      },
+      "student": {
+        "per_class_iou": {
+          "guardrail": 0.054463142491311504,
+          "jersey_barrier": 0.06972518372007011,
+          "wall_flat": 0.4950237357722832,
+          "overpass_fence": 0.0,
+          "unknown_barrier": 0.0
+        },
+        "tile_fg_miou": 0.20640402066122163,
+        "barrier_f1": 0.7272503330109665,
+        "pixel_acc": 0.9750652313232422,
+        "gt_fg_px": 99623,
+        "pred_fg_px": 119589,
+        "fp_px": 39878
+      }
+    },
+    {
+      "index": 11,
+      "dir": "11_challenging_FRA_65379-47142-17_03133311101300231",
+      "category": "challenging",
+      "reason": "rare class tunnel_wall (S class IoU 0.00)",
+      "country": "FRA",
+      "tile": "65379-47142-17_03133311101300231.jpeg",
+      "gt_class_pixels": {
+        "background": 4024578,
+        "guardrail": 148982,
+        "jersey_barrier": 473,
+        "tunnel_wall": 1380,
+        "unknown_barrier": 4078
+      },
+      "teacher": {
+        "per_class_iou": {
+          "guardrail": 0.5992434965683767,
+          "jersey_barrier": 0.0,
+          "tunnel_wall": 0.670075349838536,
+          "unknown_barrier": 0.0
+        },
+        "tile_fg_miou": 0.3173297116017282,
+        "barrier_f1": 0.877200156008203,
+        "pixel_acc": 0.9817001639673347,
+        "gt_fg_px": 154913,
+        "pred_fg_px": 163019,
+        "fp_px": 23574
+      },
+      "student": {
+        "per_class_iou": {
+          "guardrail": 0.6608701494292128,
+          "jersey_barrier": 0.0,
+          "wall_flat": 0.0,
+          "tunnel_wall": 0.0,
+          "unknown_barrier": 0.0
+        },
+        "tile_fg_miou": 0.1652175373573032,
+        "barrier_f1": 0.8489574143144855,
+        "pixel_acc": 0.9829799848833267,
+        "gt_fg_px": 154913,
+        "pred_fg_px": 173789,
+        "fp_px": 34262
+      }
+    },
+    {
+      "index": 12,
+      "dir": "12_teacher-vs-student_NLD_67945-42564-17_12020122103101201",
+      "category": "teacher-vs-student",
+      "reason": "largest Teacher/Student gap (T 0.77 / S 0.41)",
+      "country": "NLD",
+      "tile": "67945-42564-17_12020122103101201.jpeg",
+      "gt_class_pixels": {
+        "background": 4098876,
+        "guardrail": 57180,
+        "unknown_barrier": 27983
+      },
+      "teacher": {
+        "per_class_iou": {
+          "guardrail": 0.7082345503398135,
+          "unknown_barrier": 0.8246465372633597
+        },
+        "tile_fg_miou": 0.7664405438015867,
+        "barrier_f1": 0.8561250695290957,
+        "pixel_acc": 0.9941888686984036,
+        "gt_fg_px": 85163,
+        "pred_fg_px": 83831,
+        "fp_px": 11491
+      },
+      "student": {
+        "per_class_iou": {
+          "guardrail": 0.6229843354065884,
+          "double_guardrail": 0.0,
+          "wall_flat": 0.0,
+          "unknown_barrier": 0.18723310466429732
+        },
+        "tile_fg_miou": 0.40510872003544285,
+        "barrier_f1": 0.6376981422867005,
+        "pixel_acc": 0.9864033294144725,
+        "gt_fg_px": 85163,
+        "pred_fg_px": 71858,
+        "fp_px": 21792
+      }
+    },
+    {
+      "index": 13,
+      "dir": "13_typical_DEU_69234-44439-17_12020331221130232",
+      "category": "typical",
+      "reason": "median-score tile (pool median 0.44)",
+      "country": "DEU",
+      "tile": "69234-44439-17_12020331221130232.png",
+      "gt_class_pixels": {
+        "background": 4159495,
+        "guardrail": 20878,
+        "unknown_barrier": 13931
+      },
+      "teacher": {
+        "per_class_iou": {
+          "guardrail": 0.5734288088996867,
+          "unknown_barrier": 0.5124892723248566
+        },
+        "tile_fg_miou": 0.5429590406122717,
+        "barrier_f1": 0.7081554924127924,
+        "pixel_acc": 0.9942452907562256,
+        "gt_fg_px": 34809,
+        "pred_fg_px": 47896,
+        "fp_px": 18612
+      },
+      "student": {
+        "per_class_iou": {
+          "guardrail": 0.2527911658837167,
+          "jersey_barrier": 0.0,
+          "unknown_barrier": 0.43364396979797293
+        },
+        "tile_fg_miou": 0.3432175678408448,
+        "barrier_f1": 0.5853879362695845,
+        "pixel_acc": 0.9897425174713135,
+        "gt_fg_px": 34809,
+        "pred_fg_px": 55760,
+        "fp_px": 29251
+      }
+    }
+  ]
+}

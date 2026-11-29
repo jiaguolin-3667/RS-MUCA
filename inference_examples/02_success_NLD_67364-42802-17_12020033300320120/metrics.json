@@ -1,0 +1,38 @@
+{
+  "index": 2,
+  "dir": "02_success_NLD_67364-42802-17_12020033300320120",
+  "category": "success",
+  "reason": "well-predicted double_guardrail (class IoU T 0.89 / S 0.84, 18029 GT px)",
+  "country": "NLD",
+  "tile": "67364-42802-17_12020033300320120.jpeg",
+  "gt_class_pixels": {
+    "background": 4156889,
+    "guardrail": 16813,
+    "double_guardrail": 18029
+  },
+  "teacher": {
+    "per_class_iou": {
+      "guardrail": 0.8042246520874752,
+      "double_guardrail": 0.8851235501765002
+    },
+    "tile_fg_miou": 0.8446741011319877,
+    "barrier_f1": 0.9156250424114111,
+    "pixel_acc": 0.9985168418488687,
+    "gt_fg_px": 34842,
+    "pred_fg_px": 38841,
+    "fp_px": 5108
+  },
+  "student": {
+    "per_class_iou": {
+      "guardrail": 0.8168834979947178,
+      "double_guardrail": 0.8378481495612362,
+      "unknown_barrier": 0.0
+    },
+    "tile_fg_miou": 0.8273658237779771,
+    "barrier_f1": 0.8948715270524337,
+    "pixel_acc": 0.9980790752078318,
+    "gt_fg_px": 34842,
+    "pred_fg_px": 41750,
+    "fp_px": 7480
+  }
+}

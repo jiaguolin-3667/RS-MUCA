@@ -1,0 +1,24 @@
+[
+  {
+    "file": "final_v2_teacher_best.pt",
+    "stage": "teacher",
+    "step": 16000,
+    "val_fg_miou": 0.41375498052041276,
+    "params_M": 336.64,
+    "bytes": 1346731166,
+    "sha256": "c383ad6cdc8aaa5196ba75a7e3a046a6699443491151ac8d6caa039279900172",
+    "config": "configs/final_v2_teacher.yaml",
+    "source": "outputs/final_v2_teacher/best.pt"
+  },
+  {
+    "file": "final_v2_student_best.pt",
+    "stage": "student",
+    "step": 15500,
+    "val_fg_miou": 0.31433316815361634,
+    "params_M": 47.23,
+    "bytes": 189146138,
+    "sha256": "26fdf699e334c562a74b93647757485e1d60515715ea6395126711de313a7f3e",
+    "config": "configs/final_v2_student.yaml",
+    "source": "outputs/final_v2_student/best.pt"
+  }
+]

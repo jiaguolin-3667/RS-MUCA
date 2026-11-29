@@ -1,0 +1,6 @@
+{
+  "repo": "nvidia/mit-b5",
+  "revision": "40357155205b036cf11b61f132d53d2f8861f170",
+  "file": "pytorch_model.bin",
+  "sha256": "a389c0a604458fa205446fd08a2c01b74e6591a5da3e77de668c6ca5cbf75356"
+}

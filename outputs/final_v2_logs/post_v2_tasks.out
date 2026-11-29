@@ -1,0 +1,7 @@
+[2026-11-27 07:28:42 UTC] post-V2 tasks: waiting for the V2 pipeline to finish
+[2026-11-29 09:53:45 UTC] pipeline finished; GPU: 1 MiB
+[2026-11-29 09:53:45 UTC] 1/3 inference examples
+[2026-11-29 10:10:45 UTC] 2/3 export finalcode/
+[2026-11-29 10:11:12 UTC] 3/3 verify + zip
+-rw-r--r-- 1 <user> <user> 1713329608 Nov 29 10:20 finalcode.zip
+[2026-11-29 10:21:09 UTC] POST_V2_DONE

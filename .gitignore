@@ -1,0 +1,33 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.venv-*/
+.pytest_cache/
+
+# Raw datasets (not redistributed; see README "Data")
+fulldata/
+fulldata_v2_new/
+subdata/
+uploads/
+
+# Pretrained backbone weights (licence/size; see README "Pretrained backbones")
+pretrained/**/*.safetensors
+pretrained/**/*.bin
+pretrained_weights/**/*.safetensors
+pretrained_weights/**/*.bin
+pretrained_weights/*.pth
+
+# Generated at runtime
+/predictions/
+/inference_examples_regenerated/
+outputs/**/latest.pt
+outputs/**/best.pt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Trained checkpoints: published as GitHub Release assets (see README section 5)
+checkpoints/*.pt

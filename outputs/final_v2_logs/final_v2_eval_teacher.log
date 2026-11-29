@@ -1,0 +1,53 @@
+
+===== 2026-11-29 06:42:39 $ <PROJECT_ROOT>/.venv-final/bin/python scripts/evaluate.py --stage teacher --config configs/final_v2_teacher.yaml --split test
+Evaluating teacher <PROJECT_ROOT>/outputs/final_v2_teacher/best.pt (step 16000) on test | window 1024 overlap 0.25 (native resolution)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+  [test] 20/857 images
+  [test] 40/857 images
+  [test] 60/857 images
+  [test] 80/857 images
+  [test] 100/857 images
+  [test] 120/857 images
+  [test] 140/857 images
+  [test] 160/857 images
+  [test] 180/857 images
+  [test] 200/857 images
+  [test] 220/857 images
+  [test] 240/857 images
+  [test] 260/857 images
+  [test] 280/857 images
+  [test] 300/857 images
+  [test] 320/857 images
+  [test] 340/857 images
+  [test] 360/857 images
+  [test] 380/857 images
+  [test] 400/857 images
+  [test] 420/857 images
+  [test] 440/857 images
+  [test] 460/857 images
+  [test] 480/857 images
+  [test] 500/857 images
+  [test] 520/857 images
+  [test] 540/857 images
+  [test] 560/857 images
+  [test] 580/857 images
+  [test] 600/857 images
+  [test] 620/857 images
+  [test] 640/857 images
+  [test] 660/857 images
+  [test] 680/857 images
+  [test] 700/857 images
+  [test] 720/857 images
+  [test] 740/857 images
+  [test] 760/857 images
+  [test] 780/857 images
+  [test] 800/857 images
+  [test] 820/857 images
+  [test] 840/857 images
+test: mIoU 0.4914 | FG mIoU 0.4199 | pixel acc 0.9907 | loss 0.0363
+Wrote <PROJECT_ROOT>/outputs/final_v2_teacher/per_country_iou.png
+Teacher vs Student comparison is written when the Student is evaluated.
+===== exit 0

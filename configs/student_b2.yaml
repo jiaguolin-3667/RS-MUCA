@@ -1,0 +1,87 @@
+# Stage 2 (experiment): semi-supervised SegFormer-B2 Student, otherwise identical to
+# configs/student.yaml (B0): same Teacher checkpoint, split, losses, augmentations, EMA,
+# schedule, 512 native-resolution crops and sliding-window evaluation.
+# Fresh start from the official ImageNet MiT-B2 encoder (never from the B0 Student checkpoint).
+# All outputs go to outputs/student_b2/ (B0 results in outputs/student/ are untouched).
+seed: 42
+
+paths:
+  data_root: subdata/subdata
+  splits_dir: splits
+  palette: configs/palette.yaml
+  output_dir: student_b2
+
+teacher:                            # frozen during Stage 2 (eval mode, no gradients, no EMA)
+  checkpoint: teacher/best.pt       # relative to the output root
+  variant: b5
+  pretrained: pretrained/mit-b5     # architecture source only; weights come from checkpoint
+
+model:
+  variant: b2
+  pretrained: pretrained/mit-b2     # official nvidia/mit-b2 (ImageNet-1k encoder), see SOURCE.json
+  grad_checkpointing: false
+
+train:
+  crop_size: 512
+  # Batch / accumulation identical to B0 (effective 8 labeled + 8 unlabeled per update):
+  # B2 training peaks at ~11.7 GB on the 16 GB T4 (measured 2026-10-22), so no change needed.
+  batch_size: 4                     # labeled images per micro-step
+  batch_size_unlabeled: 4           # unlabeled images per micro-step
+  grad_accum: 2
+  iterations: 12000
+  lr: 6.0e-5
+  head_lr_mult: 10.0                # also used for projector / CTSA modules
+  weight_decay: 0.01
+  warmup_iters: 300
+  poly_power: 1.0
+  amp: true
+  grad_clip: 1.0
+  fg_crop_prob: 0.6                 # labeled crops only (unlabeled masks are never read)
+  num_workers: 6
+  log_interval: 20
+  val_interval: 500
+  ckpt_interval: 250
+
+loss:                               # supervised part (labeled batch)
+  ce_weight: 1.0
+  dice_weight: 1.0
+  class_weights: auto
+  class_weight_max: 10.0
+
+semi:
+  # Teacher pseudo-labels (B5, weak view)
+  pseudo_threshold: 0.90            # confidence threshold for hard pseudo-labels
+  w_pseudo: 1.0
+  # Cross-architecture distillation (B5 -> B2)
+  w_kd: 1.0                         # pixel-wise KL on unlabeled crops
+  kd_temperature: 2.0
+  w_feat: 1.0                       # projected-feature alignment (4 stages)
+  # RS-MUCA mean-teacher consistency (EMA of the Student, same architecture)
+  use_ema: true
+  ema_decay: 0.99
+  consistency_max: 3.0              # RS-MUCA: 3 * sigmoid_rampup
+  consistency_rampup: 0.5           # fraction of iterations (RS-MUCA: 150 of 300 epochs)
+  mc_passes: 4                      # RS-MUCA T = 4 stochastic EMA passes
+  mc_noise_std: 0.1                 # Gaussian input noise, clamped to +-2*std (RS-MUCA)
+  uncertainty_rampup: 0.33          # fraction of iterations (RS-MUCA: 100 of 300 epochs)
+  uncertainty_scale: 1.0            # threshold = (0.5 + 0.5*ramp) * ln2 * scale
+  w_msuc: 1.0                       # multi-scale (4-stage) feature consistency inside L_cons
+  # RS-MUCA CTSA (Cross Teacher-Student Attention), Teacher = frozen B5
+  w_ctsa: 0.25
+  ctsa_stages: [0, 1, 2, 3]
+  ctsa_heads: 3
+  ctsa_freeze_bn_stats: true        # B2 only (not in B0 config): the CTSA decode must not update the
+                                    # decode-head BN running stats (bug that collapsed the first B2 run)
+  ctsa_out_ln: true                 # B2 only: parameter-free LayerNorm on the CTSA output; its scale was
+                                    # unconstrained and overflowed the fp16 decode head (NaN at step 2535)
+  # RS-MUCA strong augmentation (SA): CutMix or Cutout + photometric jitter
+  p_cutmix: 0.5
+
+eval:
+  window: 1024
+  overlap: 0.25
+  batch_windows: 2                  # B0 uses 4; 2 keeps validation inside training memory on the T4
+                                    # (peak 14.3 -> 11.7 GB). Same windows/overlap/stitching: results identical.
+  amp: true
+  num_workers: 2
+  val_max_images: null

@@ -1,0 +1,19 @@
+
+===== 2026-11-29 07:36:33 $ <PROJECT_ROOT>/.venv-final/bin/python scripts/evaluate.py --stage teacher --config configs/final_v2_teacher.yaml --split test --tag prev_test --set paths.splits_dir=splits paths.data_root=subdata/subdata
+Evaluating teacher <PROJECT_ROOT>/outputs/final_v2_teacher/best.pt (step 16000) on test | window 1024 overlap 0.25 (native resolution)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+  [test] 20/214 images
+  [test] 40/214 images
+  [test] 60/214 images
+  [test] 80/214 images
+  [test] 100/214 images
+  [test] 120/214 images
+  [test] 140/214 images
+  [test] 160/214 images
+  [test] 180/214 images
+  [test] 200/214 images
+test: mIoU 0.5408 | FG mIoU 0.4657 | pixel acc 0.9900 | loss 0.0390
+===== exit 0

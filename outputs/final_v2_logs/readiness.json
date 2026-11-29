@@ -1,0 +1,98 @@
+{
+ "new_data": {
+  "new_image_files": 2307,
+  "accepted_new_tiles": 2228,
+  "exclusion_reasons_first": {
+   "same_tile_as_v1_unlabeled": 35,
+   "same_tile_as_v1_labeled": 10,
+   "same_tile_as_v1_test": 13,
+   "same_z13_block_as_test": 13,
+   "blank_or_nodata": 1,
+   "in_val_spatial_group": 5,
+   "same_tile_as_v1_val": 1,
+   "adjacent_to_test": 1
+  }
+ },
+ "n_new_unlabeled": 2228,
+ "counts": {
+  "labeled": {
+   "DEU": 419,
+   "AUT": 97,
+   "BEL": 90,
+   "FRA": 124,
+   "NLD": 79
+  },
+  "unlabeled": {
+   "DEU": 1820,
+   "AUT": 468,
+   "BEL": 424,
+   "FRA": 571,
+   "NLD": 391,
+   "CHE": 185,
+   "DNK": 396,
+   "ESP": 62,
+   "FIN": 218,
+   "GBR": 601,
+   "IRL": 20,
+   "ITA": 111,
+   "PRT": 100,
+   "SWE": 98
+  },
+  "val": {
+   "DEU": 377,
+   "AUT": 88,
+   "BEL": 80,
+   "FRA": 113,
+   "NLD": 71
+  },
+  "test": {
+   "DEU": 428,
+   "AUT": 104,
+   "BEL": 82,
+   "FRA": 162,
+   "NLD": 81
+  }
+ },
+ "labeled_share": 0.12894485176920625,
+ "teacher_pretrained": {
+  "repo": "facebook/dinov3-vitl16-pretrain-lvd1689m",
+  "revision": "meta-release-8aa4cbdd",
+  "source": "Google Drive copy of the official Meta DINOv3 release (dinov3_vitl16_pretrain_lvd1689m-8aa4cbdd.pth), provided by the user",
+  "variant": "vitl16",
+  "file": "model.safetensors",
+  "sha256": "dcb2e45127cccbf1601e5f42fef165eea275c8e5213197e8dcf3f48822718179",
+  "original": {
+   "file": "../dinov3_vitl16_pretrain_lvd1689m-8aa4cbdd.pth",
+   "sha256": "8aa4cbddda325040fc78db2c272754af6ebe8ff2c55f6ec4f1964d8890f66035",
+   "format": "facebookresearch/dinov3 state dict",
+   "num_keys": 368,
+   "params_M": 303.228
+  },
+  "conversion": "scripts/convert_dinov3_checkpoint.py (qkv split, masked k-bias dropped, keys renamed)",
+  "verification": {
+   "hf_vs_reference_max_abs_diff": 0.004468351602554321,
+   "hf_vs_reference_min_cosine": 1.0000029802322388,
+   "random_init_vs_reference_cosine": 0.00029433576855808496,
+   "keys": 415
+  }
+ },
+ "student_pretrained": {
+  "repo": "nvidia/mit-b3",
+  "revision": "0e0522cf0515903a0d35abc5adc9df78a25fde7c",
+  "file": "pytorch_model.bin",
+  "sha256": "5670aa22de1b1848b1d715cc97d8fef77761701dedc8b3d3e44525fd71012896",
+  "safetensors": {
+   "file": "model.safetensors",
+   "sha256": "8de18cbe1efd929b0caa6b54edb92a4524e10e4d6f9468645933af15f5b2923e",
+   "converted_from": "pytorch_model.bin",
+   "note": "bit-identical tensors, converted locally by download_pretrained.py"
+  }
+ },
+ "gpu": {
+  "name": "Tesla T4",
+  "total_GB": 15.642329088,
+  "free_GB": 15.534391296
+ },
+ "errors": [],
+ "ok": true
+}

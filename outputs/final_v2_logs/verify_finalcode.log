@@ -1,0 +1,104 @@
+.................F...s....ssss..........................                 [100%]
+=================================== FAILURES ===================================
+______ test_student_objective_all_losses_finite_grads_and_frozen_teacher _______
+
+teacher = DINOv3Seg(
+  (backbone): DINOv3ViTModel(
+    (embeddings): DINOv3ViTEmbeddings(
+      (patch_embeddings): Conv2d(3, 10...opout): Dropout(p=0.1, inplace=False)
+      (classifier): Conv2d(768, 8, kernel_size=(1, 1), stride=(1, 1))
+    )
+  )
+)
+
+    @needs_cuda
+    def test_student_objective_all_losses_finite_grads_and_frozen_teacher(teacher):
+        cfg = load_config("configs/final_student.yaml")
+>       student = build_model(cfg["model"], 8, PROJECT_ROOT).to(DEV).train()
+
+tests/test_final_model.py:110: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+rsmuca/models.py:130: in build_model
+    path, local = resolve_pretrained(cfg.get("pretrained", ""), root)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+name_or_path = 'pretrained/mit-b3'
+root = PosixPath('<PROJECT_ROOT>/finalcode')
+
+    def resolve_pretrained(name_or_path: str, root: Path) -> tuple[str, bool]:
+        """Resolve a local copy under ./pretrained (works offline / from other accounts).
+    
+        A value that looks like a filesystem path must exist and be readable by the current
+        user; there is no silent fallback to the Hub or to random initialisation."""
+        if not name_or_path:
+            return "", False
+        p = Path(name_or_path)
+        if not p.is_absolute():
+            p = root / p
+        looks_local = p.exists() or Path(name_or_path).is_absolute() or name_or_path.startswith(("pretrained", "."))
+        if not looks_local:
+            return name_or_path, False  # Hub repo id, e.g. "nvidia/mit-b5"
+        hint = "run `python scripts/download_pretrained.py`"
+        if not (p / "config.json").is_file():
+            raise FileNotFoundError(f"Pretrained model not found: {p / 'config.json'} ({hint})")
+        weights = [p / f for f in WEIGHT_FILES if (p / f).is_file()]
+        if not weights:
+>           raise FileNotFoundError(f"No weight file ({' or '.join(WEIGHT_FILES)}) in {p} ({hint})")
+E           FileNotFoundError: No weight file (model.safetensors or pytorch_model.bin) in <PROJECT_ROOT>/finalcode/pretrained/mit-b3 (run `python scripts/download_pretrained.py`)
+
+rsmuca/models.py:120: FileNotFoundError
+=========================== short test summary info ============================
+FAILED tests/test_final_model.py::test_student_objective_all_losses_finite_grads_and_frozen_teacher
+1 failed, 50 passed, 5 skipped in 427.14s (0:07:07)
+
+{
+  "date": "2026-11-29 10:11:12 UTC",
+  "checkpoint_sha256_ok": {
+    "final_v2_teacher_best.pt": true,
+    "final_v2_student_best.pt": true
+  },
+  "pytest": {
+    "returncode": 1,
+    "summary": "1 failed, 50 passed, 5 skipped in 427.14s (0:07:07)",
+    "seconds": 429
+  },
+  "eval_reproduction": {
+    "teacher": {
+      "tiles": 6,
+      "orig_fg_miou": 0.49701061418459924,
+      "export_fg_miou": 0.49701061418459924,
+      "max_abs_diff": 0.0,
+      "seconds": [
+        36,
+        38
+      ]
+    },
+    "student": {
+      "tiles": 6,
+      "orig_fg_miou": 0.36623255900574714,
+      "export_fg_miou": 0.36623255900574714,
+      "max_abs_diff": 0.0,
+      "seconds": [
+        20,
+        20
+      ]
+    }
+  },
+  "predict_cli": {
+    "returncode": 0,
+    "outputs": [
+      "67959-43708-17_12020302121332311_color.png",
+      "67959-43708-17_12020302121332311_overlay.jpg",
+      "67959-43708-17_12020302121332311_pred.png"
+    ]
+  },
+  "requirements_dry_run": "ok",
+  "zip": {
+    "path": "<PROJECT_ROOT>/finalcode.zip",
+    "bytes": 1713329608,
+    "entries": 596,
+    "crc_ok": true,
+    "extracted_sha256_identical": true,
+    "zip_sha256": "c614ed87a44fb85790f60ce0d0a22967605a2cb07de8b076ca85170c56c85173"
+  }
+}

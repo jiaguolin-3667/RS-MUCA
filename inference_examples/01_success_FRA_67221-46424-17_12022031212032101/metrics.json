@@ -1,0 +1,40 @@
+{
+  "index": 1,
+  "dir": "01_success_FRA_67221-46424-17_12022031212032101",
+  "category": "success",
+  "reason": "well-predicted guardrail (class IoU T 0.88 / S 0.86, 16832 GT px)",
+  "country": "FRA",
+  "tile": "67221-46424-17_12022031212032101.jpeg",
+  "gt_class_pixels": {
+    "background": 4145685,
+    "guardrail": 16832,
+    "double_guardrail": 21312,
+    "unknown_barrier": 5937
+  },
+  "teacher": {
+    "per_class_iou": {
+      "guardrail": 0.882679203422957,
+      "double_guardrail": 0.8868630201028518,
+      "unknown_barrier": 0.6476983576220218
+    },
+    "tile_fg_miou": 0.8057468603826102,
+    "barrier_f1": 0.915902124455098,
+    "pixel_acc": 0.9981075315423343,
+    "gt_fg_px": 44081,
+    "pred_fg_px": 50202,
+    "fp_px": 7025
+  },
+  "student": {
+    "per_class_iou": {
+      "guardrail": 0.8610443864229765,
+      "double_guardrail": 0.8336421832884097,
+      "unknown_barrier": 0.41369459036033546
+    },
+    "tile_fg_miou": 0.7027937200239073,
+    "barrier_f1": 0.864331284319223,
+    "pixel_acc": 0.996921546453907,
+    "gt_fg_px": 44081,
+    "pred_fg_px": 50436,
+    "fp_px": 9589
+  }
+}

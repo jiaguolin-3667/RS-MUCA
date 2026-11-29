@@ -1,0 +1,44 @@
+
+===== 2026-11-29 08:20:04 $ <PROJECT_ROOT>/.venv-final/bin/python scripts/benchmark_efficiency.py --stages final_teacher final_student final_v2_teacher final_v2_student --out-dir <PROJECT_ROOT>/outputs/final_v2_efficiency --warmup 20 --iters 100 --cooldown 60
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+input <PROJECT_ROOT>/subdata/subdata/DEU/test/images/67959-43708-17_12020302121332311.png (2048x2048, batch 1) | Tesla T4 | precision ['fp32', 'fp16'] | warmup 20 | timed iters 100 | single full-image forward
+Teacher DINOv3 ViT-L/16 + SegFormer head (final): <PROJECT_ROOT>/outputs/final_teacher/best.pt (step 6000) | 336.643M params (336.643M trainable)
+  [fp32] full image, single forward: 12801.30 ± 19.93 ms/image (SM 1380 MHz, 75 C at start)
+  [fp16] full image, single forward: 3235.95 ± 5.90 ms/image (SM 510 MHz, 76 C at start)
+cool-down 60s ...
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at <PROJECT_ROOT>/pretrained/mit-b3 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Student SegFormer-B3 (RS-MUCA, final): <PROJECT_ROOT>/outputs/final_student/best.pt (step 6000) | 47.229M params (47.229M trainable)
+  [fp32] full image, single forward: 3029.00 ± 21.79 ms/image (SM 1125 MHz, 72 C at start)
+  [fp16] full image, single forward: 1941.33 ± 3.23 ms/image (SM 675 MHz, 76 C at start)
+cool-down 60s ...
+Teacher DINOv3 ViT-L/16 + SegFormer head (final V2): <PROJECT_ROOT>/outputs/final_v2_teacher/best.pt (step 16000) | 336.643M params (336.643M trainable)
+  [fp32] full image, single forward: 12800.14 ± 24.69 ms/image (SM 900 MHz, 77 C at start)
+  [fp16] full image, single forward: 3237.60 ± 6.15 ms/image (SM 450 MHz, 77 C at start)
+cool-down 60s ...
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at <PROJECT_ROOT>/pretrained/mit-b3 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Student SegFormer-B3 (RS-MUCA, final V2): <PROJECT_ROOT>/outputs/final_v2_student/best.pt (step 15500) | 47.229M params (47.229M trainable)
+  [fp32] full image, single forward: 3037.95 ± 26.11 ms/image (SM 960 MHz, 72 C at start)
+  [fp16] full image, single forward: 1942.53 ± 2.15 ms/image (SM 735 MHz, 77 C at start)
+
+model                                                precision        params_M  trainable_params_M  latency_ms_per_image  latency_ms_std  status
+Teacher DINOv3 ViT-L/16 + SegFormer head (final)     FP32             336.643   336.643             12801.30              19.93           ok    
+Teacher DINOv3 ViT-L/16 + SegFormer head (final)     FP16 (autocast)  336.643   336.643             3235.95               5.90            ok    
+Student SegFormer-B3 (RS-MUCA, final)                FP32             47.229    47.229              3029.00               21.79           ok    
+Student SegFormer-B3 (RS-MUCA, final)                FP16 (autocast)  47.229    47.229              1941.33               3.23            ok    
+Teacher DINOv3 ViT-L/16 + SegFormer head (final V2)  FP32             336.643   336.643             12800.14              24.69           ok    
+Teacher DINOv3 ViT-L/16 + SegFormer head (final V2)  FP16 (autocast)  336.643   336.643             3237.60               6.15            ok    
+Student SegFormer-B3 (RS-MUCA, final V2)             FP32             47.229    47.229              3037.95               26.11           ok    
+Student SegFormer-B3 (RS-MUCA, final V2)             FP16 (autocast)  47.229    47.229              1942.53               2.15            ok    
+
+teacher_model                                        student_model                             precision        teacher_params_M  student_params_M  param_reduction_x  teacher_latency_ms  student_latency_ms  speedup_x
+Teacher DINOv3 ViT-L/16 + SegFormer head (final)     Student SegFormer-B3 (RS-MUCA, final)     FP32             336.643           47.229            7.1                12801.30 ± 19.93    3029.00 ± 21.79     4.23     
+Teacher DINOv3 ViT-L/16 + SegFormer head (final)     Student SegFormer-B3 (RS-MUCA, final)     FP16 (autocast)  336.643           47.229            7.1                3235.95 ± 5.90      1941.33 ± 3.23      1.67     
+Teacher DINOv3 ViT-L/16 + SegFormer head (final V2)  Student SegFormer-B3 (RS-MUCA, final V2)  FP32             336.643           47.229            7.1                12800.14 ± 24.69    3037.95 ± 26.11     4.21     
+Teacher DINOv3 ViT-L/16 + SegFormer head (final V2)  Student SegFormer-B3 (RS-MUCA, final V2)  FP16 (autocast)  336.643           47.229            7.1                3237.60 ± 6.15      1942.53 ± 2.15      1.67     
+
+-> <PROJECT_ROOT>/outputs/final_v2_efficiency/teacher_student_benchmark.csv
+-> <PROJECT_ROOT>/outputs/final_v2_efficiency/teacher_vs_student_efficiency.csv
+===== exit 0

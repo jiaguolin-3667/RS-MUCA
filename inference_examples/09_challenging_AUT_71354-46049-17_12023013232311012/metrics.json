@@ -1,0 +1,43 @@
+{
+  "index": 9,
+  "dir": "09_challenging_AUT_71354-46049-17_12023013232311012",
+  "category": "challenging",
+  "reason": "low tile mIoU (T 0.10 / S 0.23)",
+  "country": "AUT",
+  "tile": "71354-46049-17_12023013232311012.png",
+  "gt_class_pixels": {
+    "background": 4108971,
+    "jersey_barrier": 66058,
+    "wall_flat": 19275
+  },
+  "teacher": {
+    "per_class_iou": {
+      "guardrail": 0.0,
+      "jersey_barrier": 0.16989131576183975,
+      "wall_flat": 0.036354752015636455,
+      "overpass_fence": 0.0,
+      "unknown_barrier": 0.0
+    },
+    "tile_fg_miou": 0.1031230338887381,
+    "barrier_f1": 0.7717620091907916,
+    "pixel_acc": 0.9766905307769775,
+    "gt_fg_px": 85333,
+    "pred_fg_px": 96153,
+    "fp_px": 26121
+  },
+  "student": {
+    "per_class_iou": {
+      "guardrail": 0.0,
+      "jersey_barrier": 0.46261688423335845,
+      "wall_flat": 0.0,
+      "overpass_fence": 0.0,
+      "unknown_barrier": 0.0
+    },
+    "tile_fg_miou": 0.23130844211667922,
+    "barrier_f1": 0.7884015818878032,
+    "pixel_acc": 0.9807288646697998,
+    "gt_fg_px": 85333,
+    "pred_fg_px": 105831,
+    "fp_px": 30474
+  }
+}

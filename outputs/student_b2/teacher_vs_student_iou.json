@@ -1,0 +1,220 @@
+{
+  "rows": [
+    {
+      "Country": "DEU",
+      "\u0394 guardrail": -0.0016126675014463965,
+      "\u0394 double_guardrail": -0.045383481672747805,
+      "\u0394 jersey_barrier": -0.009870852432583177,
+      "\u0394 wall_flat": 0.04593469950147752,
+      "\u0394 tunnel_wall": null,
+      "\u0394 overpass_fence": 0.003810203743887408,
+      "\u0394 unknown_barrier": 0.030823611541236418,
+      "Teacher Foreground mIoU": 0.33544382999937034,
+      "Student Foreground mIoU": 0.3393940821960076,
+      "\u0394 Foreground mIoU": 0.0039502521966372495
+    },
+    {
+      "Country": "AUT",
+      "\u0394 guardrail": -0.012090109106234925,
+      "\u0394 double_guardrail": 0.042731042652894194,
+      "\u0394 jersey_barrier": 0.0026838169727682604,
+      "\u0394 wall_flat": -0.0070894192978396,
+      "\u0394 tunnel_wall": null,
+      "\u0394 overpass_fence": -0.053967807384234734,
+      "\u0394 unknown_barrier": 0.015647047284873324,
+      "Teacher Foreground mIoU": 0.2836752821938403,
+      "Student Foreground mIoU": 0.2816610440475447,
+      "\u0394 Foreground mIoU": -0.0020142381462955883
+    },
+    {
+      "Country": "BEL",
+      "\u0394 guardrail": 0.011234792727963905,
+      "\u0394 double_guardrail": -0.10781709399163453,
+      "\u0394 jersey_barrier": 0.07658483633883112,
+      "\u0394 wall_flat": -0.017889115796598378,
+      "\u0394 tunnel_wall": null,
+      "\u0394 overpass_fence": 0.028426117913393,
+      "\u0394 unknown_barrier": 0.08287136432212559,
+      "Teacher Foreground mIoU": 0.26581203464735886,
+      "Student Foreground mIoU": 0.27804718489970565,
+      "\u0394 Foreground mIoU": 0.012235150252346783
+    },
+    {
+      "Country": "FRA",
+      "\u0394 guardrail": -0.007975551736175146,
+      "\u0394 double_guardrail": -0.020728235544477558,
+      "\u0394 jersey_barrier": 0.0015053750440551794,
+      "\u0394 wall_flat": 0.030201625327818858,
+      "\u0394 tunnel_wall": null,
+      "\u0394 overpass_fence": -0.06463871119516745,
+      "\u0394 unknown_barrier": -0.03266534087317806,
+      "Teacher Foreground mIoU": 0.340580375151092,
+      "Student Foreground mIoU": 0.3248635686549046,
+      "\u0394 Foreground mIoU": -0.015716806496187397
+    },
+    {
+      "Country": "NLD",
+      "\u0394 guardrail": 0.050169894991562214,
+      "\u0394 double_guardrail": 0.1822059755537478,
+      "\u0394 jersey_barrier": 0.0,
+      "\u0394 wall_flat": 0.017341432396056018,
+      "\u0394 tunnel_wall": null,
+      "\u0394 overpass_fence": -0.034451970600794246,
+      "\u0394 unknown_barrier": -0.005104456694901741,
+      "Teacher Foreground mIoU": 0.2129545219611817,
+      "Student Foreground mIoU": 0.24798133456879334,
+      "\u0394 Foreground mIoU": 0.035026812607611646
+    },
+    {
+      "Country": "Overall",
+      "\u0394 guardrail": 0.0013589613636380005,
+      "\u0394 double_guardrail": 0.037532254494824335,
+      "\u0394 jersey_barrier": 0.011770844466832686,
+      "\u0394 wall_flat": 0.02962678629150242,
+      "\u0394 tunnel_wall": null,
+      "\u0394 overpass_fence": -0.011566712730320727,
+      "\u0394 unknown_barrier": 0.019109705861324586,
+      "Teacher Foreground mIoU": 0.31643087393251207,
+      "Student Foreground mIoU": 0.33106951389047895,
+      "\u0394 Foreground mIoU": 0.014638639957966881
+    }
+  ],
+  "teacher": [
+    {
+      "Country": "DEU",
+      "guardrail": 0.5445639788030313,
+      "double_guardrail": 0.4303720260189484,
+      "jersey_barrier": 0.287738737269351,
+      "wall_flat": 0.18521511288764786,
+      "tunnel_wall": null,
+      "overpass_fence": 0.47228416632907655,
+      "unknown_barrier": 0.09248895868816681,
+      "Foreground mIoU": 0.33544382999937034
+    },
+    {
+      "Country": "AUT",
+      "guardrail": 0.4942745039807189,
+      "double_guardrail": 0.1075969186447047,
+      "jersey_barrier": 0.47823905637047776,
+      "wall_flat": 0.15850723976268513,
+      "tunnel_wall": null,
+      "overpass_fence": 0.45841350118190316,
+      "unknown_barrier": 0.005020473222552042,
+      "Foreground mIoU": 0.2836752821938403
+    },
+    {
+      "Country": "BEL",
+      "guardrail": 0.452941934305702,
+      "double_guardrail": 0.44365012615643395,
+      "jersey_barrier": 0.298490731934585,
+      "wall_flat": 0.018264621284755513,
+      "tunnel_wall": null,
+      "overpass_fence": 0.3585265150246223,
+      "unknown_barrier": 0.02299827917805446,
+      "Foreground mIoU": 0.26581203464735886
+    },
+    {
+      "Country": "FRA",
+      "guardrail": 0.5001749182603379,
+      "double_guardrail": 0.5647166294270866,
+      "jersey_barrier": 0.38029835995672245,
+      "wall_flat": 0.05147023609980365,
+      "tunnel_wall": null,
+      "overpass_fence": 0.4086278799480413,
+      "unknown_barrier": 0.13819422721455993,
+      "Foreground mIoU": 0.340580375151092
+    },
+    {
+      "Country": "NLD",
+      "guardrail": 0.5623148001096079,
+      "double_guardrail": 0.24461241789948335,
+      "jersey_barrier": 0.0,
+      "wall_flat": 0.0015160239356856,
+      "tunnel_wall": null,
+      "overpass_fence": 0.4163176376020646,
+      "unknown_barrier": 0.052966252220248665,
+      "Foreground mIoU": 0.2129545219611817
+    },
+    {
+      "Country": "Overall",
+      "guardrail": 0.5262874377238665,
+      "double_guardrail": 0.36610830440788045,
+      "jersey_barrier": 0.3484556346251509,
+      "wall_flat": 0.12910937485537935,
+      "tunnel_wall": null,
+      "overpass_fence": 0.44161002865449256,
+      "unknown_barrier": 0.0870144633283025,
+      "Foreground mIoU": 0.31643087393251207
+    }
+  ],
+  "student": [
+    {
+      "Country": "DEU",
+      "guardrail": 0.5429513113015849,
+      "double_guardrail": 0.3849885443462006,
+      "jersey_barrier": 0.27786788483676783,
+      "wall_flat": 0.23114981238912538,
+      "tunnel_wall": null,
+      "overpass_fence": 0.47609437007296396,
+      "unknown_barrier": 0.12331257022940323,
+      "Foreground mIoU": 0.3393940821960076
+    },
+    {
+      "Country": "AUT",
+      "guardrail": 0.482184394874484,
+      "double_guardrail": 0.1503279612975989,
+      "jersey_barrier": 0.480922873343246,
+      "wall_flat": 0.15141782046484553,
+      "tunnel_wall": null,
+      "overpass_fence": 0.4044456937976684,
+      "unknown_barrier": 0.020667520507425364,
+      "Foreground mIoU": 0.2816610440475447
+    },
+    {
+      "Country": "BEL",
+      "guardrail": 0.4641767270336659,
+      "double_guardrail": 0.3358330321647994,
+      "jersey_barrier": 0.3750755682734161,
+      "wall_flat": 0.0003755054881571346,
+      "tunnel_wall": null,
+      "overpass_fence": 0.3869526329380153,
+      "unknown_barrier": 0.10586964350018005,
+      "Foreground mIoU": 0.27804718489970565
+    },
+    {
+      "Country": "FRA",
+      "guardrail": 0.49219936652416274,
+      "double_guardrail": 0.543988393882609,
+      "jersey_barrier": 0.38180373500077763,
+      "wall_flat": 0.0816718614276225,
+      "tunnel_wall": null,
+      "overpass_fence": 0.34398916875287383,
+      "unknown_barrier": 0.10552888634138187,
+      "Foreground mIoU": 0.3248635686549046
+    },
+    {
+      "Country": "NLD",
+      "guardrail": 0.6124846951011701,
+      "double_guardrail": 0.42681839345323114,
+      "jersey_barrier": 0.0,
+      "wall_flat": 0.01885745633174162,
+      "tunnel_wall": null,
+      "overpass_fence": 0.38186566700127034,
+      "unknown_barrier": 0.047861795525346924,
+      "Foreground mIoU": 0.24798133456879334
+    },
+    {
+      "Country": "Overall",
+      "guardrail": 0.5276463990875045,
+      "double_guardrail": 0.4036405589027048,
+      "jersey_barrier": 0.3602264790919836,
+      "wall_flat": 0.15873616114688177,
+      "tunnel_wall": null,
+      "overpass_fence": 0.43004331592417183,
+      "unknown_barrier": 0.10612416918962708,
+      "Foreground mIoU": 0.33106951389047895
+    }
+  ],
+  "definition": "\u0394 = Student IoU \u2212 Teacher IoU (same evaluation set).",
+  "banner": null
+}

@@ -1,0 +1,44 @@
+{
+  "index": 11,
+  "dir": "11_challenging_FRA_65379-47142-17_03133311101300231",
+  "category": "challenging",
+  "reason": "rare class tunnel_wall (S class IoU 0.00)",
+  "country": "FRA",
+  "tile": "65379-47142-17_03133311101300231.jpeg",
+  "gt_class_pixels": {
+    "background": 4024578,
+    "guardrail": 148982,
+    "jersey_barrier": 473,
+    "tunnel_wall": 1380,
+    "unknown_barrier": 4078
+  },
+  "teacher": {
+    "per_class_iou": {
+      "guardrail": 0.5992434965683767,
+      "jersey_barrier": 0.0,
+      "tunnel_wall": 0.670075349838536,
+      "unknown_barrier": 0.0
+    },
+    "tile_fg_miou": 0.3173297116017282,
+    "barrier_f1": 0.877200156008203,
+    "pixel_acc": 0.9817001639673347,
+    "gt_fg_px": 154913,
+    "pred_fg_px": 163019,
+    "fp_px": 23574
+  },
+  "student": {
+    "per_class_iou": {
+      "guardrail": 0.6608701494292128,
+      "jersey_barrier": 0.0,
+      "wall_flat": 0.0,
+      "tunnel_wall": 0.0,
+      "unknown_barrier": 0.0
+    },
+    "tile_fg_miou": 0.1652175373573032,
+    "barrier_f1": 0.8489574143144855,
+    "pixel_acc": 0.9829799848833267,
+    "gt_fg_px": 154913,
+    "pred_fg_px": 173789,
+    "fp_px": 34262
+  }
+}

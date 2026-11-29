@@ -1,0 +1,54 @@
+# FINAL MODEL, Stage 1: supervised DINOv3 ViT-L/16 Teacher on the 20% labeled subset only.
+# Same data, split (splits/), palette, losses, class weights, validation and sliding-window
+# protocol as configs/teacher.yaml (SegFormer-B5); differences: backbone, 1024 crops,
+# 50/50 uniform / foreground-guided crops, schedule. Outputs: outputs/final_teacher/.
+seed: 42
+
+paths:
+  data_root: fulldata/data            # full upload (data.zip); subdata/subdata is a byte-identical subset of it
+  splits_dir: splits_full             # scripts/prepare_splits.py, same method + seed as splits/ (kept for B5/B0/B2)
+  palette: configs/palette.yaml
+  output_dir: final_teacher
+
+model:
+  arch: dinov3
+  variant: vitl16
+  pretrained: pretrained_weights/dinov3-vitl16-pretrain-lvd1689m   # official Meta release (Google Drive copy, sha256 8aa4cbdd...) converted to HF by scripts/convert_dinov3_checkpoint.py
+  out_indices: [5, 11, 17, 23]      # ViT blocks feeding the stride 4 / 8 / 16 / 32 pyramid levels
+  pyramid_channels: [256, 512, 1024, 1024]
+  decoder_hidden_size: 768          # SegFormer all-MLP decoder (B5 uses 768 too)
+  drop_path_rate: 0.1
+  grad_checkpointing: true          # per ViT block; needed for 1024 crops on a 16 GB T4
+
+train:
+  crop_size: 1024                   # native-resolution crops from the 2048x2048 tiles (no resizing)
+  batch_size: 2                     # micro-batch (11.5 GB peak on the T4, measured 2026-10-30)
+  grad_accum: 2                     # effective batch 4 crops of 1024^2 (= 16 crops of 512^2)
+  iterations: 6000
+  lr: 2.0e-5                        # pretrained ViT backbone (AdamW)
+  head_lr_mult: 10.0                # neck + decoder (random init): 2e-4
+  weight_decay: 0.05
+  warmup_iters: 300
+  poly_power: 1.0
+  amp: true
+  grad_clip: 1.0
+  fg_crop_prob: 0.5                 # 50% foreground-guided crop, 50% uniform crop
+  max_nonfinite_skips: 20           # skip (and log) a step with a non-finite loss/grad; abort after 20
+  num_workers: 6
+  log_interval: 20
+  val_interval: 1000                # full 729-tile val set (sliding window) costs ~40 min (Teacher) / ~17 min (Student) on the T4
+  ckpt_interval: 100
+
+loss:
+  ce_weight: 1.0
+  dice_weight: 1.0
+  class_weights: auto
+  class_weight_max: 10.0
+
+eval:
+  window: 1024                      # identical protocol to all previous experiments
+  overlap: 0.25
+  batch_windows: 2
+  amp: true
+  num_workers: 2
+  val_max_images: null

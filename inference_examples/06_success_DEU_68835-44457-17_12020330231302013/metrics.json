@@ -1,0 +1,40 @@
+{
+  "index": 6,
+  "dir": "06_success_DEU_68835-44457-17_12020330231302013",
+  "category": "success",
+  "reason": "well-predicted overpass_fence (class IoU T 0.82 / S 0.72, 30344 GT px)",
+  "country": "DEU",
+  "tile": "68835-44457-17_12020330231302013.png",
+  "gt_class_pixels": {
+    "background": 4079296,
+    "guardrail": 30793,
+    "double_guardrail": 53871,
+    "overpass_fence": 30344
+  },
+  "teacher": {
+    "per_class_iou": {
+      "guardrail": 0.18600715994974146,
+      "double_guardrail": 0.0010766460618885857,
+      "overpass_fence": 0.8209522224995147
+    },
+    "tile_fg_miou": 0.3360120095037149,
+    "barrier_f1": 0.7377073175491724,
+    "pixel_acc": 0.9678337574005127,
+    "gt_fg_px": 115008,
+    "pred_fg_px": 192431,
+    "fp_px": 79031
+  },
+  "student": {
+    "per_class_iou": {
+      "guardrail": 0.18678551891490047,
+      "double_guardrail": 0.2823767288544534,
+      "overpass_fence": 0.7167888474942915
+    },
+    "tile_fg_miou": 0.39531703175454846,
+    "barrier_f1": 0.6920874733881861,
+    "pixel_acc": 0.9681344032287598,
+    "gt_fg_px": 115008,
+    "pred_fg_px": 201111,
+    "fp_px": 91720
+  }
+}

@@ -1,0 +1,44 @@
+# RGB mask palette -> internal class-ID mapping.
+#
+# VERIFIED against the dataset's readme.txt ("Color Code" and "Class_vs_Label"
+# sections). The colour list order below is the palette-index order used by the
+# cached split statistics (splits/train_mask_stats.csv, px_<k> columns); keep the
+# order fixed and edit only `class_id` if the mapping ever needs to change.
+# Training and real-data evaluation refuse to start while `verified: false`.
+
+verified: true
+verified_by: "user (from dataset readme.txt), 2026-10-21"
+verification_source: "Dataset readme.txt - Color Code and Class_vs_Label"
+
+ignore_index: 255
+
+# Internal class IDs (fixed by the project specification).
+classes:
+  0: background
+  1: guardrail
+  2: double_guardrail
+  3: jersey_barrier
+  4: wall_flat
+  5: tunnel_wall
+  6: overpass_fence
+  7: unknown_barrier
+
+# One entry per palette colour (palette-index order). Source: dataset readme.txt.
+colors:
+  - {rgb: [0, 0, 0],       class_id: 0}   # background
+  - {rgb: [0, 206, 209],   class_id: 1}   # guardrail
+  - {rgb: [255, 215, 0],   class_id: 3}   # jersey_barrier
+  - {rgb: [128, 0, 128],   class_id: 6}   # overpass_fence
+  - {rgb: [0, 255, 0],     class_id: 7}   # unknown_barrier
+  - {rgb: [0, 0, 255],     class_id: 4}   # wall_flat
+  - {rgb: [220, 20, 60],   class_id: 2}   # double_guardrail
+  - {rgb: [124, 252, 0],   class_id: 5}   # tunnel_wall
+
+# Nearest-palette decoding (used for every mask; PNG masks decode exactly).
+decode:
+  # A pixel is set to ignore_index if its distance (Euclidean, RGB) to the
+  # nearest palette colour exceeds max_distance ...
+  max_distance: 60.0
+  # ... or if the nearest colour is not clearly closer than the runner-up:
+  # (d2 - d1) < min_margin. This catches blended pixels on JPEG edges.
+  min_margin: 20.0

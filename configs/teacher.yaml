@@ -1,0 +1,47 @@
+# Stage 1: supervised SegFormer-B5 Teacher on the 20% labeled subset.
+# Relative paths: `paths.*` are relative to the project root, except `output_dir`,
+# which is relative to the output root (<project>/outputs or $RSMUCA_OUTPUT_ROOT).
+seed: 42
+
+paths:
+  data_root: subdata/subdata
+  splits_dir: splits
+  palette: configs/palette.yaml
+  output_dir: teacher
+
+model:
+  variant: b5
+  pretrained: pretrained/mit-b5     # local copy of nvidia/mit-b5 (ImageNet-1k encoder)
+  grad_checkpointing: false         # true = activation checkpointing (~2x less VRAM, ~15% slower)
+
+train:
+  crop_size: 512                    # native-resolution random crops (no image resizing)
+  batch_size: 4                     # physical batch per micro-step (~9 GB peak on a T4 at 512)
+  grad_accum: 2                     # effective batch = 8
+  iterations: 8000                  # optimizer steps
+  lr: 6.0e-5                        # encoder LR (AdamW); head uses lr * head_lr_mult
+  head_lr_mult: 10.0
+  weight_decay: 0.01
+  warmup_iters: 300
+  poly_power: 1.0
+  amp: true
+  grad_clip: 1.0
+  fg_crop_prob: 0.6                 # share of crops centred on a barrier pixel
+  num_workers: 6
+  log_interval: 20
+  val_interval: 1000                # optimizer steps between validations (~7 min each, 181 images)
+  ckpt_interval: 250                # optimizer steps between latest.pt saves
+
+loss:
+  ce_weight: 1.0
+  dice_weight: 1.0                  # soft Dice over present foreground classes (thin structures)
+  class_weights: auto               # auto | none | list of 8 floats
+  class_weight_max: 10.0
+
+eval:
+  window: 1024                      # sliding-window size at native resolution
+  overlap: 0.25
+  batch_windows: 2
+  amp: true
+  num_workers: 2
+  val_max_images: null              # null = all validation images

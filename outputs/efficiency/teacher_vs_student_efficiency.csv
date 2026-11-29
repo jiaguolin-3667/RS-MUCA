@@ -1,0 +1,5 @@
+student_model,precision,teacher_params_M,student_params_M,param_reduction_x,teacher_latency_ms,student_latency_ms,speedup_x
+Student SegFormer-B0 (RS-MUCA),FP32,84.599,3.716,22.8,5207.34 ± 76.29,801.94 ± 32.40,6.49
+Student SegFormer-B0 (RS-MUCA),FP16 (autocast),84.599,3.716,22.8,3155.07 ± 14.63,606.34 ± 7.20,5.20
+Student SegFormer-B2 (RS-MUCA),FP32,84.599,27.353,3.1,5207.34 ± 76.29,2363.80 ± 50.50,2.20
+Student SegFormer-B2 (RS-MUCA),FP16 (autocast),84.599,27.353,3.1,3155.07 ± 14.63,1465.14 ± 13.96,2.15

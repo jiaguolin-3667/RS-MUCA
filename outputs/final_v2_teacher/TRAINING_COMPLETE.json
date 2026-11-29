@@ -1,0 +1,9 @@
+{
+  "best_step": 16000,
+  "best_val_fg_miou": 0.41375498052041276,
+  "last_step": 16000,
+  "scheduled_steps": 16000,
+  "early_stopped": false,
+  "early_stop": null,
+  "time": "2026-11-27 04:57:30"
+}

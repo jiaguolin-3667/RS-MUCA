@@ -1,0 +1,1476 @@
+
+===== 2026-11-25 09:25:38 $ <PROJECT_ROOT>/.venv-final/bin/python scripts/train_teacher.py --config configs/final_v2_teacher.yaml --resume
+early stopping: patience 5000 updates, min_delta 0.002, not before step 10000
+Teacher DINOv3-VITL16 | 16000 steps | crop 1024 | batch 2x2 | class weights [ 1. 10. 10. 10. 10. 10. 10. 10.]
+[teacher] step 20/16000 loss 2.7080 (ce 1.7509 dice 0.9571) lr 8.00e-07 gnorm 7.61 mem 11.9GB elapsed 2m26s
+[teacher] step 40/16000 loss 2.5716 (ce 1.6025 dice 0.9691) lr 1.60e-06 gnorm 15.83 mem 11.9GB elapsed 4m44s
+[teacher] step 60/16000 loss 2.3762 (ce 1.4261 dice 0.9501) lr 2.40e-06 gnorm 8.21 mem 11.9GB elapsed 7m02s
+[teacher] step 80/16000 loss 2.1347 (ce 1.1939 dice 0.9408) lr 3.20e-06 gnorm 5.48 mem 11.9GB elapsed 9m20s
+[teacher] step 100/16000 loss 1.7879 (ce 0.8631 dice 0.9248) lr 4.00e-06 gnorm 4.58 mem 11.9GB elapsed 11m38s
+[teacher] step 120/16000 loss 1.6229 (ce 0.6851 dice 0.9378) lr 4.80e-06 gnorm 4.05 mem 11.9GB elapsed 14m03s
+[teacher] step 140/16000 loss 1.4480 (ce 0.5253 dice 0.9227) lr 5.60e-06 gnorm 2.06 mem 11.9GB elapsed 16m21s
+[teacher] step 160/16000 loss 1.4525 (ce 0.5155 dice 0.9370) lr 6.40e-06 gnorm 2.09 mem 11.9GB elapsed 18m39s
+[teacher] step 180/16000 loss 1.2159 (ce 0.3720 dice 0.8439) lr 7.20e-06 gnorm 6.90 mem 11.9GB elapsed 20m57s
+[teacher] step 200/16000 loss 1.3835 (ce 0.4727 dice 0.9108) lr 8.00e-06 gnorm 4.84 mem 11.9GB elapsed 23m15s
+[teacher] step 220/16000 loss 1.2683 (ce 0.4073 dice 0.8610) lr 8.80e-06 gnorm 1.69 mem 11.9GB elapsed 25m48s
+[teacher] step 240/16000 loss 1.2036 (ce 0.3656 dice 0.8381) lr 9.60e-06 gnorm 12.14 mem 11.9GB elapsed 28m06s
+[teacher] step 260/16000 loss 1.2384 (ce 0.3997 dice 0.8387) lr 1.04e-05 gnorm 1.87 mem 11.9GB elapsed 30m24s
+[teacher] step 280/16000 loss 1.2669 (ce 0.3953 dice 0.8716) lr 1.12e-05 gnorm 3.77 mem 11.9GB elapsed 32m42s
+[teacher] step 300/16000 loss 1.1509 (ce 0.3142 dice 0.8367) lr 1.20e-05 gnorm 2.53 mem 11.9GB elapsed 35m00s
+[teacher] step 320/16000 loss 1.1473 (ce 0.3765 dice 0.7708) lr 1.28e-05 gnorm 2.30 mem 11.9GB elapsed 37m34s
+[teacher] step 340/16000 loss 1.1876 (ce 0.3363 dice 0.8513) lr 1.36e-05 gnorm 2.65 mem 11.9GB elapsed 39m52s
+[teacher] step 360/16000 loss 1.1618 (ce 0.3488 dice 0.8130) lr 1.44e-05 gnorm 3.86 mem 11.9GB elapsed 42m10s
+[teacher] step 380/16000 loss 1.0909 (ce 0.2900 dice 0.8009) lr 1.52e-05 gnorm 7.58 mem 11.9GB elapsed 44m27s
+[teacher] step 400/16000 loss 1.0760 (ce 0.2818 dice 0.7942) lr 1.60e-05 gnorm 3.87 mem 11.9GB elapsed 46m45s
+[teacher] step 420/16000 loss 1.0478 (ce 0.3087 dice 0.7391) lr 1.68e-05 gnorm 4.17 mem 11.9GB elapsed 49m19s
+[teacher] step 440/16000 loss 1.1222 (ce 0.3110 dice 0.8112) lr 1.76e-05 gnorm 4.83 mem 11.9GB elapsed 51m37s
+[teacher] step 460/16000 loss 1.0383 (ce 0.2964 dice 0.7419) lr 1.84e-05 gnorm 10.71 mem 11.9GB elapsed 53m55s
+[teacher] step 480/16000 loss 1.0087 (ce 0.2935 dice 0.7153) lr 1.92e-05 gnorm 4.76 mem 11.9GB elapsed 56m12s
+[teacher] step 500/16000 loss 1.0409 (ce 0.3150 dice 0.7259) lr 2.00e-05 gnorm 5.26 mem 11.9GB elapsed 58m30s
+[teacher] step 520/16000 loss 1.0385 (ce 0.2751 dice 0.7635) lr 2.00e-05 gnorm 3.65 mem 11.9GB elapsed 1h01m
+[teacher] step 540/16000 loss 0.9771 (ce 0.2492 dice 0.7279) lr 1.99e-05 gnorm 6.48 mem 11.9GB elapsed 1h03m
+[teacher] step 560/16000 loss 1.0072 (ce 0.2709 dice 0.7363) lr 1.99e-05 gnorm 5.71 mem 11.9GB elapsed 1h05m
+[teacher] step 580/16000 loss 1.0719 (ce 0.3137 dice 0.7583) lr 1.99e-05 gnorm 2.64 mem 11.9GB elapsed 1h07m
+[teacher] step 600/16000 loss 0.9892 (ce 0.3112 dice 0.6780) lr 1.99e-05 gnorm 2.67 mem 11.9GB elapsed 1h10m
+[teacher] step 620/16000 loss 0.9642 (ce 0.2642 dice 0.7000) lr 1.98e-05 gnorm 2.54 mem 11.9GB elapsed 1h12m
+[teacher] step 640/16000 loss 1.0305 (ce 0.3146 dice 0.7159) lr 1.98e-05 gnorm 4.90 mem 11.9GB elapsed 1h15m
+[teacher] step 660/16000 loss 1.0401 (ce 0.3041 dice 0.7360) lr 1.98e-05 gnorm 4.65 mem 11.9GB elapsed 1h17m
+[teacher] step 680/16000 loss 0.9438 (ce 0.2525 dice 0.6913) lr 1.98e-05 gnorm 2.92 mem 11.9GB elapsed 1h19m
+[teacher] step 700/16000 loss 0.9254 (ce 0.2430 dice 0.6824) lr 1.97e-05 gnorm 3.97 mem 11.9GB elapsed 1h22m
+[teacher] step 720/16000 loss 0.9142 (ce 0.2278 dice 0.6864) lr 1.97e-05 gnorm 2.95 mem 11.9GB elapsed 1h24m
+[teacher] step 740/16000 loss 0.8523 (ce 0.2469 dice 0.6054) lr 1.97e-05 gnorm 3.15 mem 11.9GB elapsed 1h26m
+[teacher] step 760/16000 loss 0.9425 (ce 0.2767 dice 0.6658) lr 1.97e-05 gnorm 3.48 mem 11.9GB elapsed 1h29m
+[teacher] step 780/16000 loss 0.9291 (ce 0.2824 dice 0.6467) lr 1.96e-05 gnorm 7.15 mem 11.9GB elapsed 1h31m
+[teacher] step 800/16000 loss 0.9254 (ce 0.2551 dice 0.6703) lr 1.96e-05 gnorm 9.87 mem 11.9GB elapsed 1h33m
+[teacher] step 820/16000 loss 0.8293 (ce 0.2048 dice 0.6245) lr 1.96e-05 gnorm 1.62 mem 11.9GB elapsed 1h36m
+[teacher] step 840/16000 loss 0.9193 (ce 0.2691 dice 0.6502) lr 1.96e-05 gnorm 3.97 mem 11.9GB elapsed 1h38m
+[teacher] step 860/16000 loss 0.8802 (ce 0.2409 dice 0.6393) lr 1.95e-05 gnorm 3.30 mem 11.9GB elapsed 1h40m
+[teacher] step 880/16000 loss 0.8528 (ce 0.2326 dice 0.6202) lr 1.95e-05 gnorm 2.53 mem 11.9GB elapsed 1h43m
+[teacher] step 900/16000 loss 0.8960 (ce 0.2502 dice 0.6459) lr 1.95e-05 gnorm 4.36 mem 11.9GB elapsed 1h45m
+[teacher] step 920/16000 loss 0.8686 (ce 0.2353 dice 0.6332) lr 1.95e-05 gnorm 6.44 mem 11.9GB elapsed 1h48m
+[teacher] step 940/16000 loss 0.8626 (ce 0.2387 dice 0.6239) lr 1.94e-05 gnorm 2.47 mem 11.9GB elapsed 1h50m
+[teacher] step 960/16000 loss 0.8170 (ce 0.2358 dice 0.5811) lr 1.94e-05 gnorm 3.23 mem 11.9GB elapsed 1h52m
+[teacher] step 980/16000 loss 0.8148 (ce 0.2144 dice 0.6004) lr 1.94e-05 gnorm 4.46 mem 11.9GB elapsed 1h54m
+[teacher] step 1000/16000 loss 0.8160 (ce 0.2123 dice 0.6037) lr 1.94e-05 gnorm 4.28 mem 11.9GB elapsed 1h57m
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+  [val] 20/729 images
+  [val] 40/729 images
+  [val] 60/729 images
+  [val] 80/729 images
+  [val] 100/729 images
+  [val] 120/729 images
+  [val] 140/729 images
+  [val] 160/729 images
+  [val] 180/729 images
+  [val] 200/729 images
+  [val] 220/729 images
+  [val] 240/729 images
+  [val] 260/729 images
+  [val] 280/729 images
+  [val] 300/729 images
+  [val] 320/729 images
+  [val] 340/729 images
+  [val] 360/729 images
+  [val] 380/729 images
+  [val] 400/729 images
+  [val] 420/729 images
+  [val] 440/729 images
+  [val] 460/729 images
+  [val] 480/729 images
+  [val] 500/729 images
+  [val] 520/729 images
+  [val] 540/729 images
+  [val] 560/729 images
+  [val] 580/729 images
+  [val] 600/729 images
+  [val] 620/729 images
+  [val] 640/729 images
+  [val] 660/729 images
+  [val] 680/729 images
+  [val] 700/729 images
+  [val] 720/729 images
+[teacher] VAL step 1000: loss 0.0455 mIoU 0.3227 FG mIoU 0.2277
+[teacher] new best FG mIoU 0.2277 -> <PROJECT_ROOT>/outputs/final_v2_teacher/best.pt
+[teacher] step 1020/16000 loss 0.7157 (ce 0.1902 dice 0.5255) lr 1.93e-05 gnorm 2.36 mem 11.9GB elapsed 2h45m
+[teacher] step 1040/16000 loss 0.8312 (ce 0.2345 dice 0.5967) lr 1.93e-05 gnorm 3.14 mem 11.9GB elapsed 2h47m
+[teacher] step 1060/16000 loss 0.8386 (ce 0.2246 dice 0.6140) lr 1.93e-05 gnorm 3.63 mem 11.9GB elapsed 2h49m
+[teacher] step 1080/16000 loss 0.8336 (ce 0.2165 dice 0.6171) lr 1.93e-05 gnorm 3.33 mem 11.9GB elapsed 2h52m
+[teacher] step 1100/16000 loss 0.8159 (ce 0.2585 dice 0.5574) lr 1.92e-05 gnorm 5.55 mem 11.9GB elapsed 2h54m
+[teacher] step 1120/16000 loss 0.7269 (ce 0.2071 dice 0.5198) lr 1.92e-05 gnorm 3.43 mem 11.9GB elapsed 2h57m
+[teacher] step 1140/16000 loss 0.8064 (ce 0.2231 dice 0.5833) lr 1.92e-05 gnorm 2.82 mem 11.9GB elapsed 2h59m
+[teacher] step 1160/16000 loss 0.8613 (ce 0.2451 dice 0.6163) lr 1.91e-05 gnorm 9.99 mem 11.9GB elapsed 3h01m
+[teacher] step 1180/16000 loss 0.8262 (ce 0.2355 dice 0.5906) lr 1.91e-05 gnorm 4.13 mem 11.9GB elapsed 3h03m
+[teacher] step 1200/16000 loss 0.8126 (ce 0.2527 dice 0.5599) lr 1.91e-05 gnorm 6.30 mem 11.9GB elapsed 3h06m
+[teacher] step 1220/16000 loss 0.7931 (ce 0.2255 dice 0.5676) lr 1.91e-05 gnorm 3.21 mem 11.9GB elapsed 3h08m
+[teacher] step 1240/16000 loss 0.7857 (ce 0.2072 dice 0.5785) lr 1.90e-05 gnorm 4.01 mem 11.9GB elapsed 3h11m
+[teacher] step 1260/16000 loss 0.8822 (ce 0.2635 dice 0.6187) lr 1.90e-05 gnorm 11.11 mem 11.9GB elapsed 3h13m
+[teacher] step 1280/16000 loss 0.8327 (ce 0.2364 dice 0.5963) lr 1.90e-05 gnorm 4.98 mem 11.9GB elapsed 3h15m
+[teacher] step 1300/16000 loss 0.7927 (ce 0.2217 dice 0.5710) lr 1.90e-05 gnorm 4.79 mem 11.9GB elapsed 3h17m
+[teacher] step 1320/16000 loss 0.8944 (ce 0.2904 dice 0.6040) lr 1.89e-05 gnorm 6.85 mem 11.9GB elapsed 3h20m
+[teacher] step 1340/16000 loss 0.7278 (ce 0.1984 dice 0.5294) lr 1.89e-05 gnorm 3.39 mem 11.9GB elapsed 3h22m
+[teacher] step 1360/16000 loss 0.7565 (ce 0.2013 dice 0.5552) lr 1.89e-05 gnorm 6.57 mem 11.9GB elapsed 3h25m
+[teacher] step 1380/16000 loss 0.8336 (ce 0.2195 dice 0.6142) lr 1.89e-05 gnorm 4.09 mem 11.9GB elapsed 3h27m
+[teacher] step 1400/16000 loss 0.7356 (ce 0.2095 dice 0.5262) lr 1.88e-05 gnorm 3.69 mem 11.9GB elapsed 3h29m
+[teacher] step 1420/16000 loss 0.7280 (ce 0.2024 dice 0.5256) lr 1.88e-05 gnorm 2.50 mem 11.9GB elapsed 3h32m
+[teacher] step 1440/16000 loss 0.7344 (ce 0.2036 dice 0.5308) lr 1.88e-05 gnorm 5.93 mem 11.9GB elapsed 3h34m
+[teacher] step 1460/16000 loss 0.7025 (ce 0.1826 dice 0.5200) lr 1.88e-05 gnorm 2.27 mem 11.9GB elapsed 3h36m
+[teacher] step 1480/16000 loss 0.7409 (ce 0.2103 dice 0.5306) lr 1.87e-05 gnorm 7.59 mem 11.9GB elapsed 3h39m
+[teacher] step 1500/16000 loss 0.7415 (ce 0.2248 dice 0.5167) lr 1.87e-05 gnorm 2.83 mem 11.9GB elapsed 3h41m
+[teacher] step 1520/16000 loss 0.7638 (ce 0.2020 dice 0.5618) lr 1.87e-05 gnorm 3.42 mem 11.9GB elapsed 3h44m
+[teacher] step 1540/16000 loss 0.8229 (ce 0.2538 dice 0.5691) lr 1.87e-05 gnorm 5.29 mem 11.9GB elapsed 3h46m
+[teacher] step 1560/16000 loss 0.7598 (ce 0.2296 dice 0.5302) lr 1.86e-05 gnorm 2.57 mem 11.9GB elapsed 3h48m
+[teacher] step 1580/16000 loss 0.6934 (ce 0.1976 dice 0.4958) lr 1.86e-05 gnorm 3.13 mem 11.9GB elapsed 3h50m
+[teacher] step 1600/16000 loss 0.7862 (ce 0.2067 dice 0.5795) lr 1.86e-05 gnorm 3.90 mem 11.9GB elapsed 3h53m
+[teacher] step 1620/16000 loss 0.6995 (ce 0.1636 dice 0.5359) lr 1.86e-05 gnorm 4.47 mem 11.9GB elapsed 3h55m
+[teacher] step 1640/16000 loss 0.6448 (ce 0.1796 dice 0.4652) lr 1.85e-05 gnorm 9.62 mem 11.9GB elapsed 3h58m
+[teacher] step 1660/16000 loss 0.7532 (ce 0.2144 dice 0.5388) lr 1.85e-05 gnorm 2.44 mem 11.9GB elapsed 4h00m
+[teacher] step 1680/16000 loss 0.7620 (ce 0.2196 dice 0.5424) lr 1.85e-05 gnorm 2.70 mem 11.9GB elapsed 4h02m
+[teacher] step 1700/16000 loss 0.6807 (ce 0.1705 dice 0.5102) lr 1.85e-05 gnorm 3.68 mem 11.9GB elapsed 4h04m
+[teacher] step 1720/16000 loss 0.7140 (ce 0.2247 dice 0.4893) lr 1.84e-05 gnorm 8.48 mem 11.9GB elapsed 4h07m
+[teacher] step 1740/16000 loss 0.6536 (ce 0.1737 dice 0.4800) lr 1.84e-05 gnorm 2.33 mem 11.9GB elapsed 4h09m
+[teacher] step 1760/16000 loss 0.7491 (ce 0.2022 dice 0.5469) lr 1.84e-05 gnorm 3.27 mem 11.9GB elapsed 4h12m
+[teacher] step 1780/16000 loss 0.7300 (ce 0.1882 dice 0.5418) lr 1.83e-05 gnorm 3.54 mem 11.9GB elapsed 4h14m
+[teacher] step 1800/16000 loss 0.7098 (ce 0.1899 dice 0.5198) lr 1.83e-05 gnorm 4.73 mem 11.9GB elapsed 4h16m
+[teacher] step 1820/16000 loss 0.7105 (ce 0.1980 dice 0.5125) lr 1.83e-05 gnorm 3.10 mem 11.9GB elapsed 4h19m
+[teacher] step 1840/16000 loss 0.7042 (ce 0.1880 dice 0.5162) lr 1.83e-05 gnorm 5.51 mem 11.9GB elapsed 4h21m
+[teacher] step 1860/16000 loss 0.7230 (ce 0.1846 dice 0.5384) lr 1.82e-05 gnorm 8.58 mem 11.9GB elapsed 4h23m
+[teacher] step 1880/16000 loss 0.7516 (ce 0.2172 dice 0.5344) lr 1.82e-05 gnorm 2.32 mem 11.9GB elapsed 4h26m
+[teacher] step 1900/16000 loss 0.7210 (ce 0.1939 dice 0.5272) lr 1.82e-05 gnorm 3.78 mem 11.9GB elapsed 4h28m
+[teacher] step 1920/16000 loss 0.7468 (ce 0.2167 dice 0.5300) lr 1.82e-05 gnorm 4.48 mem 11.9GB elapsed 4h30m
+[teacher] step 1940/16000 loss 0.7354 (ce 0.2132 dice 0.5223) lr 1.81e-05 gnorm 7.21 mem 11.9GB elapsed 4h33m
+[teacher] step 1960/16000 loss 0.6961 (ce 0.1949 dice 0.5011) lr 1.81e-05 gnorm 6.67 mem 11.9GB elapsed 4h35m
+[teacher] step 1980/16000 loss 0.6924 (ce 0.1898 dice 0.5026) lr 1.81e-05 gnorm 2.41 mem 11.9GB elapsed 4h37m
+[teacher] step 2000/16000 loss 0.6428 (ce 0.1750 dice 0.4678) lr 1.81e-05 gnorm 2.58 mem 11.9GB elapsed 4h40m
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+  [val] 20/729 images
+  [val] 40/729 images
+  [val] 60/729 images
+  [val] 80/729 images
+  [val] 100/729 images
+  [val] 120/729 images
+  [val] 140/729 images
+  [val] 160/729 images
+  [val] 180/729 images
+  [val] 200/729 images
+  [val] 220/729 images
+  [val] 240/729 images
+  [val] 260/729 images
+  [val] 280/729 images
+  [val] 300/729 images
+  [val] 320/729 images
+  [val] 340/729 images
+  [val] 360/729 images
+  [val] 380/729 images
+  [val] 400/729 images
+  [val] 420/729 images
+  [val] 440/729 images
+  [val] 460/729 images
+  [val] 480/729 images
+  [val] 500/729 images
+  [val] 520/729 images
+  [val] 540/729 images
+  [val] 560/729 images
+  [val] 580/729 images
+  [val] 600/729 images
+  [val] 620/729 images
+  [val] 640/729 images
+  [val] 660/729 images
+  [val] 680/729 images
+  [val] 700/729 images
+  [val] 720/729 images
+[teacher] VAL step 2000: loss 0.0432 mIoU 0.3680 FG mIoU 0.2794
+[teacher] new best FG mIoU 0.2794 -> <PROJECT_ROOT>/outputs/final_v2_teacher/best.pt
+[teacher] step 2020/16000 loss 0.5801 (ce 0.1375 dice 0.4426) lr 1.80e-05 gnorm 2.41 mem 11.9GB elapsed 5h28m
+[teacher] step 2040/16000 loss 0.7231 (ce 0.2195 dice 0.5036) lr 1.80e-05 gnorm 1.80 mem 11.9GB elapsed 5h30m
+[teacher] step 2060/16000 loss 0.6664 (ce 0.1522 dice 0.5143) lr 1.80e-05 gnorm 3.34 mem 11.9GB elapsed 5h32m
+[teacher] step 2080/16000 loss 0.6879 (ce 0.1756 dice 0.5123) lr 1.80e-05 gnorm 4.14 mem 11.9GB elapsed 5h35m
+[teacher] step 2100/16000 loss 0.6732 (ce 0.1667 dice 0.5065) lr 1.79e-05 gnorm 3.66 mem 11.9GB elapsed 5h37m
+[teacher] step 2120/16000 loss 0.6918 (ce 0.2001 dice 0.4917) lr 1.79e-05 gnorm 2.63 mem 11.9GB elapsed 5h40m
+[teacher] step 2140/16000 loss 0.6849 (ce 0.1789 dice 0.5061) lr 1.79e-05 gnorm 3.99 mem 11.9GB elapsed 5h42m
+[teacher] step 2160/16000 loss 0.6314 (ce 0.1721 dice 0.4593) lr 1.79e-05 gnorm 2.96 mem 11.9GB elapsed 5h44m
+[teacher] step 2180/16000 loss 0.7731 (ce 0.2721 dice 0.5011) lr 1.78e-05 gnorm 4.43 mem 11.9GB elapsed 5h47m
+[teacher] step 2200/16000 loss 0.7475 (ce 0.2181 dice 0.5295) lr 1.78e-05 gnorm 2.63 mem 11.9GB elapsed 5h49m
+[teacher] step 2220/16000 loss 0.7420 (ce 0.2225 dice 0.5195) lr 1.78e-05 gnorm 1.77 mem 11.9GB elapsed 5h51m
+[teacher] step 2240/16000 loss 0.6003 (ce 0.1704 dice 0.4299) lr 1.78e-05 gnorm 2.52 mem 11.9GB elapsed 5h54m
+[teacher] step 2260/16000 loss 0.7105 (ce 0.1944 dice 0.5162) lr 1.77e-05 gnorm 4.14 mem 11.9GB elapsed 5h56m
+[teacher] step 2280/16000 loss 0.6293 (ce 0.1940 dice 0.4353) lr 1.77e-05 gnorm 5.96 mem 11.9GB elapsed 5h58m
+[teacher] step 2300/16000 loss 0.7331 (ce 0.1968 dice 0.5363) lr 1.77e-05 gnorm 3.13 mem 11.9GB elapsed 6h01m
+[teacher] step 2320/16000 loss 0.6652 (ce 0.1823 dice 0.4829) lr 1.77e-05 gnorm 2.56 mem 11.9GB elapsed 6h03m
+[teacher] step 2340/16000 loss 0.5967 (ce 0.1450 dice 0.4517) lr 1.76e-05 gnorm 2.82 mem 11.9GB elapsed 6h05m
+[teacher] step 2360/16000 loss 0.7052 (ce 0.2093 dice 0.4959) lr 1.76e-05 gnorm 3.93 mem 11.9GB elapsed 6h08m
+[teacher] step 2380/16000 loss 0.6008 (ce 0.1757 dice 0.4251) lr 1.76e-05 gnorm 10.02 mem 11.9GB elapsed 6h10m
+[teacher] step 2400/16000 loss 0.7900 (ce 0.2601 dice 0.5299) lr 1.75e-05 gnorm 3.21 mem 11.9GB elapsed 6h12m
+[teacher] step 2420/16000 loss 0.6709 (ce 0.1868 dice 0.4841) lr 1.75e-05 gnorm 5.62 mem 11.9GB elapsed 6h15m
+[teacher] step 2440/16000 loss 0.6336 (ce 0.1648 dice 0.4688) lr 1.75e-05 gnorm 2.95 mem 11.9GB elapsed 6h17m
+[teacher] step 2460/16000 loss 0.7412 (ce 0.2223 dice 0.5189) lr 1.75e-05 gnorm 5.68 mem 11.9GB elapsed 6h19m
+[teacher] step 2480/16000 loss 0.7274 (ce 0.1909 dice 0.5365) lr 1.74e-05 gnorm 1.04 mem 11.9GB elapsed 6h22m
+[teacher] step 2500/16000 loss 0.6313 (ce 0.1769 dice 0.4544) lr 1.74e-05 gnorm 5.01 mem 11.9GB elapsed 6h24m
+[teacher] step 2520/16000 loss 0.7163 (ce 0.2206 dice 0.4957) lr 1.74e-05 gnorm 2.11 mem 11.9GB elapsed 6h27m
+[teacher] step 2540/16000 loss 0.6977 (ce 0.1838 dice 0.5139) lr 1.74e-05 gnorm 3.69 mem 11.9GB elapsed 6h29m
+[teacher] step 2560/16000 loss 0.5863 (ce 0.1417 dice 0.4445) lr 1.73e-05 gnorm 6.39 mem 11.9GB elapsed 6h31m
+[teacher] step 2580/16000 loss 0.6280 (ce 0.1594 dice 0.4686) lr 1.73e-05 gnorm 7.27 mem 11.9GB elapsed 6h34m
+[teacher] step 2600/16000 loss 0.6378 (ce 0.1881 dice 0.4498) lr 1.73e-05 gnorm 5.13 mem 11.9GB elapsed 6h36m
+[teacher] step 2620/16000 loss 0.6738 (ce 0.1760 dice 0.4978) lr 1.73e-05 gnorm 1.87 mem 11.9GB elapsed 6h38m
+[teacher] step 2640/16000 loss 0.6275 (ce 0.1701 dice 0.4574) lr 1.72e-05 gnorm 2.71 mem 11.9GB elapsed 6h41m
+[teacher] step 2660/16000 loss 0.6132 (ce 0.1970 dice 0.4161) lr 1.72e-05 gnorm 2.08 mem 11.9GB elapsed 6h43m
+[teacher] step 2680/16000 loss 0.5715 (ce 0.1536 dice 0.4180) lr 1.72e-05 gnorm 4.65 mem 11.9GB elapsed 6h45m
+[teacher] step 2700/16000 loss 0.6805 (ce 0.1746 dice 0.5058) lr 1.72e-05 gnorm 5.78 mem 11.9GB elapsed 6h48m
+[teacher] step 2720/16000 loss 0.6516 (ce 0.1834 dice 0.4682) lr 1.71e-05 gnorm 3.80 mem 11.9GB elapsed 6h50m
+[teacher] step 2740/16000 loss 0.6663 (ce 0.1851 dice 0.4812) lr 1.71e-05 gnorm 4.32 mem 11.9GB elapsed 6h52m
+[teacher] step 2760/16000 loss 0.6347 (ce 0.1821 dice 0.4527) lr 1.71e-05 gnorm 8.40 mem 11.9GB elapsed 6h55m
+[teacher] step 2780/16000 loss 0.6647 (ce 0.1984 dice 0.4663) lr 1.71e-05 gnorm 2.71 mem 11.9GB elapsed 6h57m
+[teacher] step 2800/16000 loss 0.6889 (ce 0.1927 dice 0.4962) lr 1.70e-05 gnorm 3.11 mem 11.9GB elapsed 6h59m
+[teacher] step 2820/16000 loss 0.5955 (ce 0.1607 dice 0.4349) lr 1.70e-05 gnorm 5.94 mem 11.9GB elapsed 7h02m
+[teacher] step 2840/16000 loss 0.6155 (ce 0.1588 dice 0.4567) lr 1.70e-05 gnorm 4.61 mem 11.9GB elapsed 7h04m
+[teacher] step 2860/16000 loss 0.6867 (ce 0.2046 dice 0.4821) lr 1.70e-05 gnorm 5.08 mem 11.9GB elapsed 7h06m
+[teacher] step 2880/16000 loss 0.6176 (ce 0.1715 dice 0.4460) lr 1.69e-05 gnorm 3.78 mem 11.9GB elapsed 7h09m
+[teacher] step 2900/16000 loss 0.6294 (ce 0.1532 dice 0.4762) lr 1.69e-05 gnorm 6.89 mem 11.9GB elapsed 7h11m
+[teacher] step 2920/16000 loss 0.6541 (ce 0.1740 dice 0.4801) lr 1.69e-05 gnorm 2.79 mem 11.9GB elapsed 7h14m
+[teacher] step 2940/16000 loss 0.6176 (ce 0.1509 dice 0.4668) lr 1.69e-05 gnorm 3.92 mem 11.9GB elapsed 7h16m
+[teacher] step 2960/16000 loss 0.6464 (ce 0.1573 dice 0.4891) lr 1.68e-05 gnorm 3.88 mem 11.9GB elapsed 7h18m
+[teacher] step 2980/16000 loss 0.6070 (ce 0.1926 dice 0.4145) lr 1.68e-05 gnorm 2.94 mem 11.9GB elapsed 7h21m
+[teacher] step 3000/16000 loss 0.6666 (ce 0.1884 dice 0.4783) lr 1.68e-05 gnorm 3.33 mem 11.9GB elapsed 7h23m
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+  [val] 20/729 images
+  [val] 40/729 images
+  [val] 60/729 images
+  [val] 80/729 images
+  [val] 100/729 images
+  [val] 120/729 images
+  [val] 140/729 images
+  [val] 160/729 images
+  [val] 180/729 images
+  [val] 200/729 images
+  [val] 220/729 images
+  [val] 240/729 images
+  [val] 260/729 images
+  [val] 280/729 images
+  [val] 300/729 images
+  [val] 320/729 images
+  [val] 340/729 images
+  [val] 360/729 images
+  [val] 380/729 images
+  [val] 400/729 images
+  [val] 420/729 images
+  [val] 440/729 images
+  [val] 460/729 images
+  [val] 480/729 images
+  [val] 500/729 images
+  [val] 520/729 images
+  [val] 540/729 images
+  [val] 560/729 images
+  [val] 580/729 images
+  [val] 600/729 images
+  [val] 620/729 images
+  [val] 640/729 images
+  [val] 660/729 images
+  [val] 680/729 images
+  [val] 700/729 images
+  [val] 720/729 images
+[teacher] VAL step 3000: loss 0.0439 mIoU 0.3839 FG mIoU 0.2976
+[teacher] new best FG mIoU 0.2976 -> <PROJECT_ROOT>/outputs/final_v2_teacher/best.pt
+[teacher] step 3020/16000 loss 0.6085 (ce 0.1689 dice 0.4396) lr 1.67e-05 gnorm 2.87 mem 11.9GB elapsed 8h11m
+[teacher] step 3040/16000 loss 0.5991 (ce 0.1615 dice 0.4376) lr 1.67e-05 gnorm 3.91 mem 11.9GB elapsed 8h13m
+[teacher] step 3060/16000 loss 0.7129 (ce 0.2107 dice 0.5022) lr 1.67e-05 gnorm 0.72 mem 11.9GB elapsed 8h16m
+[teacher] step 3080/16000 loss 0.6539 (ce 0.1796 dice 0.4743) lr 1.67e-05 gnorm 2.47 mem 11.9GB elapsed 8h18m
+[teacher] step 3100/16000 loss 0.6553 (ce 0.1785 dice 0.4767) lr 1.66e-05 gnorm 3.96 mem 11.9GB elapsed 8h20m
+[teacher] step 3120/16000 loss 0.6332 (ce 0.1590 dice 0.4742) lr 1.66e-05 gnorm 3.78 mem 11.9GB elapsed 8h23m
+[teacher] step 3140/16000 loss 0.6130 (ce 0.1622 dice 0.4508) lr 1.66e-05 gnorm 7.05 mem 11.9GB elapsed 8h25m
+[teacher] step 3160/16000 loss 0.5386 (ce 0.1415 dice 0.3971) lr 1.66e-05 gnorm 1.76 mem 11.9GB elapsed 8h27m
+[teacher] step 3180/16000 loss 0.5925 (ce 0.1486 dice 0.4440) lr 1.65e-05 gnorm 2.82 mem 11.9GB elapsed 8h30m
+[teacher] step 3200/16000 loss 0.6339 (ce 0.1877 dice 0.4462) lr 1.65e-05 gnorm 2.15 mem 11.9GB elapsed 8h32m
+[teacher] step 3220/16000 loss 0.5807 (ce 0.1562 dice 0.4245) lr 1.65e-05 gnorm 9.12 mem 11.9GB elapsed 8h35m
+[teacher] step 3240/16000 loss 0.6306 (ce 0.1736 dice 0.4570) lr 1.65e-05 gnorm 2.51 mem 11.9GB elapsed 8h37m
+[teacher] step 3260/16000 loss 0.6026 (ce 0.1799 dice 0.4227) lr 1.64e-05 gnorm 3.99 mem 11.9GB elapsed 8h39m
+[teacher] step 3280/16000 loss 0.5662 (ce 0.1397 dice 0.4265) lr 1.64e-05 gnorm 4.30 mem 11.9GB elapsed 8h41m
+[teacher] step 3300/16000 loss 0.5749 (ce 0.1450 dice 0.4299) lr 1.64e-05 gnorm 5.13 mem 11.9GB elapsed 8h44m
+[teacher] step 3320/16000 loss 0.6072 (ce 0.1795 dice 0.4277) lr 1.64e-05 gnorm 2.11 mem 11.9GB elapsed 8h46m
+[teacher] step 3340/16000 loss 0.5565 (ce 0.1621 dice 0.3945) lr 1.63e-05 gnorm 3.72 mem 11.9GB elapsed 8h49m
+[teacher] step 3360/16000 loss 0.5908 (ce 0.1510 dice 0.4398) lr 1.63e-05 gnorm 11.72 mem 11.9GB elapsed 8h51m
+[teacher] step 3380/16000 loss 0.6605 (ce 0.1839 dice 0.4766) lr 1.63e-05 gnorm 2.90 mem 11.9GB elapsed 8h53m
+[teacher] step 3400/16000 loss 0.6238 (ce 0.1739 dice 0.4499) lr 1.63e-05 gnorm 1.88 mem 11.9GB elapsed 8h55m
+[teacher] step 3420/16000 loss 0.5988 (ce 0.1641 dice 0.4347) lr 1.62e-05 gnorm 1.88 mem 11.9GB elapsed 8h58m
+[teacher] step 3440/16000 loss 0.6075 (ce 0.1489 dice 0.4586) lr 1.62e-05 gnorm 12.55 mem 11.9GB elapsed 9h00m
+[teacher] step 3460/16000 loss 0.5607 (ce 0.1376 dice 0.4230) lr 1.62e-05 gnorm 6.01 mem 11.9GB elapsed 9h03m
+[teacher] step 3480/16000 loss 0.5642 (ce 0.1593 dice 0.4049) lr 1.62e-05 gnorm 3.75 mem 11.9GB elapsed 9h05m
+[teacher] step 3500/16000 loss 0.5870 (ce 0.1715 dice 0.4155) lr 1.61e-05 gnorm 1.33 mem 11.9GB elapsed 9h07m
+[teacher] step 3520/16000 loss 0.5930 (ce 0.1749 dice 0.4181) lr 1.61e-05 gnorm 3.85 mem 11.9GB elapsed 9h10m
+[teacher] step 3540/16000 loss 0.5692 (ce 0.1665 dice 0.4027) lr 1.61e-05 gnorm 5.30 mem 11.9GB elapsed 9h12m
+[teacher] step 3560/16000 loss 0.5511 (ce 0.1466 dice 0.4045) lr 1.61e-05 gnorm 2.85 mem 11.9GB elapsed 9h14m
+[teacher] step 3580/16000 loss 0.6150 (ce 0.1606 dice 0.4545) lr 1.60e-05 gnorm 2.15 mem 11.9GB elapsed 9h17m
+[teacher] step 3600/16000 loss 0.5800 (ce 0.1500 dice 0.4301) lr 1.60e-05 gnorm 2.25 mem 11.9GB elapsed 9h19m
+[teacher] step 3620/16000 loss 0.5875 (ce 0.1509 dice 0.4366) lr 1.60e-05 gnorm 6.46 mem 11.9GB elapsed 9h22m
+[teacher] step 3640/16000 loss 0.6261 (ce 0.1531 dice 0.4730) lr 1.59e-05 gnorm 7.88 mem 11.9GB elapsed 9h24m
+[teacher] step 3660/16000 loss 0.5870 (ce 0.1434 dice 0.4437) lr 1.59e-05 gnorm 3.28 mem 11.9GB elapsed 9h26m
+[teacher] step 3680/16000 loss 0.6599 (ce 0.2058 dice 0.4541) lr 1.59e-05 gnorm 3.68 mem 11.9GB elapsed 9h28m
+[teacher] step 3700/16000 loss 0.5789 (ce 0.1498 dice 0.4292) lr 1.59e-05 gnorm 3.40 mem 11.9GB elapsed 9h31m
+[teacher] step 3720/16000 loss 0.5057 (ce 0.1094 dice 0.3963) lr 1.58e-05 gnorm 3.22 mem 11.9GB elapsed 9h33m
+[teacher] step 3740/16000 loss 0.6375 (ce 0.1667 dice 0.4708) lr 1.58e-05 gnorm 3.72 mem 11.9GB elapsed 9h36m
+[teacher] step 3760/16000 loss 0.6008 (ce 0.2004 dice 0.4005) lr 1.58e-05 gnorm 8.83 mem 11.9GB elapsed 9h38m
+[teacher] step 3780/16000 loss 0.6031 (ce 0.1649 dice 0.4383) lr 1.58e-05 gnorm 15.18 mem 11.9GB elapsed 9h40m
+[teacher] step 3800/16000 loss 0.5431 (ce 0.1500 dice 0.3931) lr 1.57e-05 gnorm 0.92 mem 11.9GB elapsed 9h43m
+[teacher] step 3820/16000 loss 0.5300 (ce 0.1254 dice 0.4046) lr 1.57e-05 gnorm 5.98 mem 11.9GB elapsed 9h45m
+[teacher] step 3840/16000 loss 0.6417 (ce 0.1723 dice 0.4694) lr 1.57e-05 gnorm 3.19 mem 11.9GB elapsed 9h47m
+[teacher] step 3860/16000 loss 0.5507 (ce 0.1399 dice 0.4108) lr 1.57e-05 gnorm 0.90 mem 11.9GB elapsed 9h50m
+[teacher] step 3880/16000 loss 0.5210 (ce 0.1297 dice 0.3912) lr 1.56e-05 gnorm 3.29 mem 11.9GB elapsed 9h52m
+[teacher] step 3900/16000 loss 0.5435 (ce 0.1430 dice 0.4005) lr 1.56e-05 gnorm 6.20 mem 11.9GB elapsed 9h54m
+[teacher] step 3920/16000 loss 0.6160 (ce 0.1653 dice 0.4507) lr 1.56e-05 gnorm 2.88 mem 11.9GB elapsed 9h57m
+[teacher] step 3940/16000 loss 0.5651 (ce 0.1622 dice 0.4029) lr 1.56e-05 gnorm 1.67 mem 11.9GB elapsed 9h59m
+[teacher] step 3960/16000 loss 0.6519 (ce 0.1883 dice 0.4636) lr 1.55e-05 gnorm 2.52 mem 11.9GB elapsed 10h01m
+[teacher] step 3980/16000 loss 0.5700 (ce 0.1712 dice 0.3988) lr 1.55e-05 gnorm 4.58 mem 11.9GB elapsed 10h04m
+[teacher] step 4000/16000 loss 0.5877 (ce 0.1672 dice 0.4205) lr 1.55e-05 gnorm 3.39 mem 11.9GB elapsed 10h06m
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+  [val] 20/729 images
+  [val] 40/729 images
+  [val] 60/729 images
+  [val] 80/729 images
+  [val] 100/729 images
+  [val] 120/729 images
+  [val] 140/729 images
+  [val] 160/729 images
+  [val] 180/729 images
+  [val] 200/729 images
+  [val] 220/729 images
+  [val] 240/729 images
+  [val] 260/729 images
+  [val] 280/729 images
+  [val] 300/729 images
+  [val] 320/729 images
+  [val] 340/729 images
+  [val] 360/729 images
+  [val] 380/729 images
+  [val] 400/729 images
+  [val] 420/729 images
+  [val] 440/729 images
+  [val] 460/729 images
+  [val] 480/729 images
+  [val] 500/729 images
+  [val] 520/729 images
+  [val] 540/729 images
+  [val] 560/729 images
+  [val] 580/729 images
+  [val] 600/729 images
+  [val] 620/729 images
+  [val] 640/729 images
+  [val] 660/729 images
+  [val] 680/729 images
+  [val] 700/729 images
+  [val] 720/729 images
+[teacher] VAL step 4000: loss 0.0364 mIoU 0.4270 FG mIoU 0.3464
+[teacher] new best FG mIoU 0.3464 -> <PROJECT_ROOT>/outputs/final_v2_teacher/best.pt
+[teacher] step 4020/16000 loss 0.5398 (ce 0.1327 dice 0.4071) lr 1.55e-05 gnorm 3.48 mem 11.9GB elapsed 10h54m
+[teacher] step 4040/16000 loss 0.5859 (ce 0.1608 dice 0.4251) lr 1.54e-05 gnorm 2.31 mem 11.9GB elapsed 10h57m
+[teacher] step 4060/16000 loss 0.5318 (ce 0.1357 dice 0.3962) lr 1.54e-05 gnorm 5.88 mem 11.9GB elapsed 10h59m
+[teacher] step 4080/16000 loss 0.6190 (ce 0.1829 dice 0.4361) lr 1.54e-05 gnorm 3.39 mem 11.9GB elapsed 11h01m
+[teacher] step 4100/16000 loss 0.5486 (ce 0.1399 dice 0.4087) lr 1.54e-05 gnorm 5.81 mem 11.9GB elapsed 11h03m
+[teacher] step 4120/16000 loss 0.5862 (ce 0.1740 dice 0.4122) lr 1.53e-05 gnorm 5.74 mem 11.9GB elapsed 11h06m
+[teacher] step 4140/16000 loss 0.5383 (ce 0.1336 dice 0.4047) lr 1.53e-05 gnorm 2.85 mem 11.9GB elapsed 11h08m
+[teacher] step 4160/16000 loss 0.5742 (ce 0.1648 dice 0.4094) lr 1.53e-05 gnorm 2.51 mem 11.9GB elapsed 11h11m
+[teacher] step 4180/16000 loss 0.6000 (ce 0.1568 dice 0.4432) lr 1.53e-05 gnorm 1.97 mem 11.9GB elapsed 11h13m
+[teacher] step 4200/16000 loss 0.6634 (ce 0.1908 dice 0.4725) lr 1.52e-05 gnorm 3.91 mem 11.9GB elapsed 11h15m
+[teacher] step 4220/16000 loss 0.5180 (ce 0.1166 dice 0.4015) lr 1.52e-05 gnorm 2.39 mem 11.9GB elapsed 11h18m
+[teacher] step 4240/16000 loss 0.5321 (ce 0.1524 dice 0.3796) lr 1.52e-05 gnorm 2.22 mem 11.9GB elapsed 11h20m
+[teacher] step 4260/16000 loss 0.5572 (ce 0.1538 dice 0.4034) lr 1.51e-05 gnorm 2.18 mem 11.9GB elapsed 11h22m
+[teacher] step 4280/16000 loss 0.5557 (ce 0.1674 dice 0.3883) lr 1.51e-05 gnorm 4.50 mem 11.9GB elapsed 11h25m
+[teacher] step 4300/16000 loss 0.5042 (ce 0.1356 dice 0.3686) lr 1.51e-05 gnorm 2.47 mem 11.9GB elapsed 11h27m
+[teacher] step 4320/16000 loss 0.5614 (ce 0.1495 dice 0.4119) lr 1.51e-05 gnorm 2.81 mem 11.9GB elapsed 11h30m
+[teacher] step 4340/16000 loss 0.5311 (ce 0.1541 dice 0.3769) lr 1.50e-05 gnorm 2.73 mem 11.9GB elapsed 11h32m
+[teacher] step 4360/16000 loss 0.5776 (ce 0.1368 dice 0.4408) lr 1.50e-05 gnorm 1.81 mem 11.9GB elapsed 11h34m
+[teacher] step 4380/16000 loss 0.4862 (ce 0.1204 dice 0.3658) lr 1.50e-05 gnorm 4.94 mem 11.9GB elapsed 11h37m
+[teacher] step 4400/16000 loss 0.5386 (ce 0.1601 dice 0.3785) lr 1.50e-05 gnorm 4.30 mem 11.9GB elapsed 11h39m
+[teacher] step 4420/16000 loss 0.5694 (ce 0.1413 dice 0.4281) lr 1.49e-05 gnorm 3.28 mem 11.9GB elapsed 11h41m
+[teacher] step 4440/16000 loss 0.4878 (ce 0.1227 dice 0.3651) lr 1.49e-05 gnorm 7.00 mem 11.9GB elapsed 11h44m
+[teacher] step 4460/16000 loss 0.5414 (ce 0.1331 dice 0.4082) lr 1.49e-05 gnorm 6.82 mem 11.9GB elapsed 11h46m
+[teacher] step 4480/16000 loss 0.5511 (ce 0.1590 dice 0.3921) lr 1.49e-05 gnorm 3.26 mem 11.9GB elapsed 11h48m
+[teacher] step 4500/16000 loss 0.5192 (ce 0.1471 dice 0.3721) lr 1.48e-05 gnorm 1.79 mem 11.9GB elapsed 11h51m
+[teacher] step 4520/16000 loss 0.5504 (ce 0.1618 dice 0.3886) lr 1.48e-05 gnorm 10.87 mem 11.9GB elapsed 11h53m
+[teacher] step 4540/16000 loss 0.5223 (ce 0.1565 dice 0.3658) lr 1.48e-05 gnorm 2.72 mem 11.9GB elapsed 11h55m
+[teacher] step 4560/16000 loss 0.5139 (ce 0.1454 dice 0.3685) lr 1.48e-05 gnorm 4.97 mem 11.9GB elapsed 11h58m
+[teacher] step 4580/16000 loss 0.6367 (ce 0.1853 dice 0.4514) lr 1.47e-05 gnorm 9.00 mem 11.9GB elapsed 12h00m
+[teacher] step 4600/16000 loss 0.5836 (ce 0.1707 dice 0.4130) lr 1.47e-05 gnorm 1.98 mem 11.9GB elapsed 12h02m
+[teacher] step 4620/16000 loss 0.5345 (ce 0.1394 dice 0.3951) lr 1.47e-05 gnorm 1.87 mem 11.9GB elapsed 12h05m
+[teacher] step 4640/16000 loss 0.5617 (ce 0.1566 dice 0.4051) lr 1.47e-05 gnorm 3.32 mem 11.9GB elapsed 12h07m
+[teacher] step 4660/16000 loss 0.6060 (ce 0.1818 dice 0.4242) lr 1.46e-05 gnorm 3.19 mem 11.9GB elapsed 12h10m
+[teacher] step 4680/16000 loss 0.4862 (ce 0.1127 dice 0.3736) lr 1.46e-05 gnorm 3.10 mem 11.9GB elapsed 12h12m
+[teacher] step 4700/16000 loss 0.5031 (ce 0.1272 dice 0.3759) lr 1.46e-05 gnorm 7.23 mem 11.9GB elapsed 12h14m
+[teacher] step 4720/16000 loss 0.5776 (ce 0.1674 dice 0.4102) lr 1.46e-05 gnorm 3.55 mem 11.9GB elapsed 12h17m
+[teacher] step 4740/16000 loss 0.5541 (ce 0.1714 dice 0.3826) lr 1.45e-05 gnorm 4.15 mem 11.9GB elapsed 12h19m
+[teacher] step 4760/16000 loss 0.5391 (ce 0.1414 dice 0.3977) lr 1.45e-05 gnorm 1.40 mem 11.9GB elapsed 12h21m
+[teacher] step 4780/16000 loss 0.5981 (ce 0.1659 dice 0.4322) lr 1.45e-05 gnorm 2.67 mem 11.9GB elapsed 12h24m
+[teacher] step 4800/16000 loss 0.4884 (ce 0.1108 dice 0.3776) lr 1.45e-05 gnorm 2.58 mem 11.9GB elapsed 12h26m
+[teacher] step 4820/16000 loss 0.5143 (ce 0.1395 dice 0.3748) lr 1.44e-05 gnorm 4.32 mem 11.9GB elapsed 12h28m
+[teacher] step 4840/16000 loss 0.5933 (ce 0.1768 dice 0.4164) lr 1.44e-05 gnorm 8.57 mem 11.9GB elapsed 12h31m
+[teacher] step 4860/16000 loss 0.4938 (ce 0.1221 dice 0.3717) lr 1.44e-05 gnorm 1.60 mem 11.9GB elapsed 12h33m
+[teacher] step 4880/16000 loss 0.5496 (ce 0.1491 dice 0.4004) lr 1.43e-05 gnorm 7.74 mem 11.9GB elapsed 12h35m
+[teacher] step 4900/16000 loss 0.5325 (ce 0.1416 dice 0.3908) lr 1.43e-05 gnorm 11.45 mem 11.9GB elapsed 12h38m
+[teacher] step 4920/16000 loss 0.5043 (ce 0.1334 dice 0.3709) lr 1.43e-05 gnorm 3.01 mem 11.9GB elapsed 12h40m
+[teacher] step 4940/16000 loss 0.5917 (ce 0.1842 dice 0.4075) lr 1.43e-05 gnorm 1.97 mem 11.9GB elapsed 12h43m
+[teacher] step 4960/16000 loss 0.4460 (ce 0.1174 dice 0.3287) lr 1.42e-05 gnorm 1.14 mem 11.9GB elapsed 12h45m
+[teacher] step 4980/16000 loss 0.5695 (ce 0.1677 dice 0.4018) lr 1.42e-05 gnorm 2.68 mem 11.9GB elapsed 12h47m
+[teacher] step 5000/16000 loss 0.5360 (ce 0.1446 dice 0.3914) lr 1.42e-05 gnorm 4.81 mem 11.9GB elapsed 12h49m
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+  [val] 20/729 images
+  [val] 40/729 images
+  [val] 60/729 images
+  [val] 80/729 images
+  [val] 100/729 images
+  [val] 120/729 images
+  [val] 140/729 images
+  [val] 160/729 images
+  [val] 180/729 images
+  [val] 200/729 images
+  [val] 220/729 images
+  [val] 240/729 images
+  [val] 260/729 images
+  [val] 280/729 images
+  [val] 300/729 images
+  [val] 320/729 images
+  [val] 340/729 images
+  [val] 360/729 images
+  [val] 380/729 images
+  [val] 400/729 images
+  [val] 420/729 images
+  [val] 440/729 images
+  [val] 460/729 images
+  [val] 480/729 images
+  [val] 500/729 images
+  [val] 520/729 images
+  [val] 540/729 images
+  [val] 560/729 images
+  [val] 580/729 images
+  [val] 600/729 images
+  [val] 620/729 images
+  [val] 640/729 images
+  [val] 660/729 images
+  [val] 680/729 images
+  [val] 700/729 images
+  [val] 720/729 images
+[teacher] VAL step 5000: loss 0.0380 mIoU 0.4326 FG mIoU 0.3529
+[teacher] new best FG mIoU 0.3529 -> <PROJECT_ROOT>/outputs/final_v2_teacher/best.pt
+[teacher] step 5020/16000 loss 0.5514 (ce 0.1508 dice 0.4007) lr 1.42e-05 gnorm 1.12 mem 11.9GB elapsed 13h38m
+[teacher] step 5040/16000 loss 0.5523 (ce 0.1379 dice 0.4144) lr 1.41e-05 gnorm 10.88 mem 11.9GB elapsed 13h40m
+[teacher] step 5060/16000 loss 0.5322 (ce 0.1354 dice 0.3969) lr 1.41e-05 gnorm 4.20 mem 11.9GB elapsed 13h42m
+[teacher] step 5080/16000 loss 0.5010 (ce 0.1379 dice 0.3630) lr 1.41e-05 gnorm 2.32 mem 11.9GB elapsed 13h45m
+[teacher] step 5100/16000 loss 0.6066 (ce 0.1785 dice 0.4281) lr 1.41e-05 gnorm 2.62 mem 11.9GB elapsed 13h47m
+[teacher] step 5120/16000 loss 0.5393 (ce 0.1339 dice 0.4054) lr 1.40e-05 gnorm 3.59 mem 11.9GB elapsed 13h50m
+[teacher] step 5140/16000 loss 0.4947 (ce 0.1504 dice 0.3443) lr 1.40e-05 gnorm 3.84 mem 11.9GB elapsed 13h52m
+[teacher] step 5160/16000 loss 0.4535 (ce 0.1065 dice 0.3471) lr 1.40e-05 gnorm 4.66 mem 11.9GB elapsed 13h54m
+[teacher] step 5180/16000 loss 0.4836 (ce 0.1434 dice 0.3402) lr 1.40e-05 gnorm 2.84 mem 11.9GB elapsed 13h56m
+[teacher] step 5200/16000 loss 0.6001 (ce 0.1692 dice 0.4308) lr 1.39e-05 gnorm 4.25 mem 11.9GB elapsed 13h59m
+[teacher] step 5220/16000 loss 0.5473 (ce 0.1700 dice 0.3773) lr 1.39e-05 gnorm 3.38 mem 11.9GB elapsed 14h01m
+[teacher] step 5240/16000 loss 0.4701 (ce 0.1182 dice 0.3519) lr 1.39e-05 gnorm 3.01 mem 11.9GB elapsed 14h04m
+[teacher] step 5260/16000 loss 0.5220 (ce 0.1507 dice 0.3713) lr 1.39e-05 gnorm 3.90 mem 11.9GB elapsed 14h06m
+[teacher] step 5280/16000 loss 0.4946 (ce 0.1462 dice 0.3484) lr 1.38e-05 gnorm 5.41 mem 11.9GB elapsed 14h08m
+[teacher] step 5300/16000 loss 0.5127 (ce 0.1428 dice 0.3699) lr 1.38e-05 gnorm 2.64 mem 11.9GB elapsed 14h10m
+[teacher] step 5320/16000 loss 0.5663 (ce 0.1427 dice 0.4237) lr 1.38e-05 gnorm 4.00 mem 11.9GB elapsed 14h13m
+[teacher] step 5340/16000 loss 0.5244 (ce 0.1382 dice 0.3861) lr 1.38e-05 gnorm 1.99 mem 11.9GB elapsed 14h15m
+[teacher] step 5360/16000 loss 0.4914 (ce 0.1397 dice 0.3518) lr 1.37e-05 gnorm 3.90 mem 11.9GB elapsed 14h18m
+[teacher] step 5380/16000 loss 0.5153 (ce 0.1330 dice 0.3823) lr 1.37e-05 gnorm 3.57 mem 11.9GB elapsed 14h20m
+[teacher] step 5400/16000 loss 0.4596 (ce 0.1256 dice 0.3340) lr 1.37e-05 gnorm 2.84 mem 11.9GB elapsed 14h22m
+[teacher] step 5420/16000 loss 0.5099 (ce 0.1578 dice 0.3520) lr 1.37e-05 gnorm 2.19 mem 11.9GB elapsed 14h25m
+[teacher] step 5440/16000 loss 0.4764 (ce 0.1312 dice 0.3452) lr 1.36e-05 gnorm 3.17 mem 11.9GB elapsed 14h27m
+[teacher] step 5460/16000 loss 0.4789 (ce 0.1260 dice 0.3530) lr 1.36e-05 gnorm 14.97 mem 11.9GB elapsed 14h29m
+[teacher] step 5480/16000 loss 0.5093 (ce 0.1343 dice 0.3750) lr 1.36e-05 gnorm 6.76 mem 11.9GB elapsed 14h32m
+[teacher] step 5500/16000 loss 0.5833 (ce 0.1615 dice 0.4218) lr 1.35e-05 gnorm 4.03 mem 11.9GB elapsed 14h34m
+[teacher] step 5520/16000 loss 0.4709 (ce 0.1455 dice 0.3254) lr 1.35e-05 gnorm 5.64 mem 11.9GB elapsed 14h37m
+[teacher] step 5540/16000 loss 0.5207 (ce 0.1552 dice 0.3655) lr 1.35e-05 gnorm 5.23 mem 11.9GB elapsed 14h39m
+[teacher] step 5560/16000 loss 0.5391 (ce 0.1361 dice 0.4030) lr 1.35e-05 gnorm 2.86 mem 11.9GB elapsed 14h41m
+[teacher] step 5580/16000 loss 0.4464 (ce 0.1152 dice 0.3312) lr 1.34e-05 gnorm 3.12 mem 11.9GB elapsed 14h43m
+[teacher] step 5600/16000 loss 0.4023 (ce 0.0916 dice 0.3107) lr 1.34e-05 gnorm 10.53 mem 11.9GB elapsed 14h46m
+[teacher] step 5620/16000 loss 0.4988 (ce 0.1337 dice 0.3651) lr 1.34e-05 gnorm 2.43 mem 11.9GB elapsed 14h48m
+[teacher] step 5640/16000 loss 0.4469 (ce 0.1375 dice 0.3094) lr 1.34e-05 gnorm 3.55 mem 11.9GB elapsed 14h51m
+[teacher] step 5660/16000 loss 0.5036 (ce 0.1380 dice 0.3656) lr 1.33e-05 gnorm 2.96 mem 11.9GB elapsed 14h53m
+[teacher] step 5680/16000 loss 0.5141 (ce 0.1332 dice 0.3809) lr 1.33e-05 gnorm 3.00 mem 11.9GB elapsed 14h55m
+[teacher] step 5700/16000 loss 0.5212 (ce 0.1554 dice 0.3658) lr 1.33e-05 gnorm 10.14 mem 11.9GB elapsed 14h57m
+[teacher] step 5720/16000 loss 0.4656 (ce 0.1340 dice 0.3316) lr 1.33e-05 gnorm 2.22 mem 11.9GB elapsed 15h00m
+[teacher] step 5740/16000 loss 0.5052 (ce 0.1377 dice 0.3675) lr 1.32e-05 gnorm 6.92 mem 11.9GB elapsed 15h02m
+[teacher] step 5760/16000 loss 0.4526 (ce 0.1232 dice 0.3294) lr 1.32e-05 gnorm 1.49 mem 11.9GB elapsed 15h05m
+[teacher] step 5780/16000 loss 0.4985 (ce 0.1293 dice 0.3692) lr 1.32e-05 gnorm 5.08 mem 11.9GB elapsed 15h07m
+[teacher] step 5800/16000 loss 0.5301 (ce 0.1388 dice 0.3914) lr 1.32e-05 gnorm 3.39 mem 11.9GB elapsed 15h09m
+[teacher] step 5820/16000 loss 0.4771 (ce 0.1175 dice 0.3595) lr 1.31e-05 gnorm 2.36 mem 11.9GB elapsed 15h12m
+[teacher] step 5840/16000 loss 0.5046 (ce 0.1344 dice 0.3702) lr 1.31e-05 gnorm 3.43 mem 11.9GB elapsed 15h14m
+[teacher] step 5860/16000 loss 0.5193 (ce 0.1462 dice 0.3731) lr 1.31e-05 gnorm 2.63 mem 11.9GB elapsed 15h16m
+[teacher] step 5880/16000 loss 0.4523 (ce 0.1099 dice 0.3424) lr 1.31e-05 gnorm 8.59 mem 11.9GB elapsed 15h19m
+[teacher] step 5900/16000 loss 0.5099 (ce 0.1329 dice 0.3770) lr 1.30e-05 gnorm 1.87 mem 11.9GB elapsed 15h21m
+[teacher] step 5920/16000 loss 0.5563 (ce 0.1314 dice 0.4250) lr 1.30e-05 gnorm 3.29 mem 11.9GB elapsed 15h24m
+[teacher] step 5940/16000 loss 0.4628 (ce 0.1085 dice 0.3543) lr 1.30e-05 gnorm 1.27 mem 11.9GB elapsed 15h26m
+[teacher] step 5960/16000 loss 0.6098 (ce 0.1739 dice 0.4358) lr 1.30e-05 gnorm 3.84 mem 11.9GB elapsed 15h28m
+[teacher] step 5980/16000 loss 0.5218 (ce 0.1323 dice 0.3895) lr 1.29e-05 gnorm 3.12 mem 11.9GB elapsed 15h30m
+[teacher] step 6000/16000 loss 0.4909 (ce 0.1397 dice 0.3512) lr 1.29e-05 gnorm 5.02 mem 11.9GB elapsed 15h33m
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+  [val] 20/729 images
+  [val] 40/729 images
+  [val] 60/729 images
+  [val] 80/729 images
+  [val] 100/729 images
+  [val] 120/729 images
+  [val] 140/729 images
+  [val] 160/729 images
+  [val] 180/729 images
+  [val] 200/729 images
+  [val] 220/729 images
+  [val] 240/729 images
+  [val] 260/729 images
+  [val] 280/729 images
+  [val] 300/729 images
+  [val] 320/729 images
+  [val] 340/729 images
+  [val] 360/729 images
+  [val] 380/729 images
+  [val] 400/729 images
+  [val] 420/729 images
+  [val] 440/729 images
+  [val] 460/729 images
+  [val] 480/729 images
+  [val] 500/729 images
+  [val] 520/729 images
+  [val] 540/729 images
+  [val] 560/729 images
+  [val] 580/729 images
+  [val] 600/729 images
+  [val] 620/729 images
+  [val] 640/729 images
+  [val] 660/729 images
+  [val] 680/729 images
+  [val] 700/729 images
+  [val] 720/729 images
+[teacher] VAL step 6000: loss 0.0367 mIoU 0.4443 FG mIoU 0.3662
+[teacher] new best FG mIoU 0.3662 -> <PROJECT_ROOT>/outputs/final_v2_teacher/best.pt
+[teacher] step 6020/16000 loss 0.5106 (ce 0.1386 dice 0.3720) lr 1.29e-05 gnorm 1.80 mem 11.9GB elapsed 16h21m
+[teacher] step 6040/16000 loss 0.5371 (ce 0.1474 dice 0.3897) lr 1.29e-05 gnorm 2.25 mem 11.9GB elapsed 16h23m
+[teacher] step 6060/16000 loss 0.5639 (ce 0.1538 dice 0.4101) lr 1.28e-05 gnorm 3.72 mem 11.9GB elapsed 16h26m
+[teacher] step 6080/16000 loss 0.5024 (ce 0.1432 dice 0.3592) lr 1.28e-05 gnorm 6.03 mem 11.9GB elapsed 16h28m
+[teacher] step 6100/16000 loss 0.5460 (ce 0.1364 dice 0.4096) lr 1.28e-05 gnorm 0.98 mem 11.9GB elapsed 16h30m
+[teacher] step 6120/16000 loss 0.5341 (ce 0.1537 dice 0.3804) lr 1.27e-05 gnorm 5.88 mem 11.9GB elapsed 16h33m
+[teacher] step 6140/16000 loss 0.4686 (ce 0.1417 dice 0.3269) lr 1.27e-05 gnorm 3.91 mem 11.9GB elapsed 16h35m
+[teacher] step 6160/16000 loss 0.4521 (ce 0.1154 dice 0.3367) lr 1.27e-05 gnorm 3.15 mem 11.9GB elapsed 16h37m
+[teacher] step 6180/16000 loss 0.5203 (ce 0.1487 dice 0.3717) lr 1.27e-05 gnorm 4.64 mem 11.9GB elapsed 16h40m
+[teacher] step 6200/16000 loss 0.4689 (ce 0.1136 dice 0.3553) lr 1.26e-05 gnorm 3.83 mem 11.9GB elapsed 16h42m
+[teacher] step 6220/16000 loss 0.4374 (ce 0.1021 dice 0.3353) lr 1.26e-05 gnorm 4.94 mem 11.9GB elapsed 16h45m
+[teacher] step 6240/16000 loss 0.5646 (ce 0.1538 dice 0.4108) lr 1.26e-05 gnorm 6.50 mem 11.9GB elapsed 16h47m
+[teacher] step 6260/16000 loss 0.5378 (ce 0.1479 dice 0.3899) lr 1.26e-05 gnorm 7.69 mem 11.9GB elapsed 16h49m
+[teacher] step 6280/16000 loss 0.4917 (ce 0.1146 dice 0.3771) lr 1.25e-05 gnorm 3.00 mem 11.9GB elapsed 16h51m
+[teacher] step 6300/16000 loss 0.5646 (ce 0.1781 dice 0.3864) lr 1.25e-05 gnorm 2.01 mem 11.9GB elapsed 16h54m
+[teacher] step 6320/16000 loss 0.5181 (ce 0.1423 dice 0.3757) lr 1.25e-05 gnorm 2.35 mem 11.9GB elapsed 16h56m
+[teacher] step 6340/16000 loss 0.5447 (ce 0.1481 dice 0.3966) lr 1.25e-05 gnorm 3.35 mem 11.9GB elapsed 16h59m
+[teacher] step 6360/16000 loss 0.4905 (ce 0.1350 dice 0.3555) lr 1.24e-05 gnorm 5.65 mem 11.9GB elapsed 17h01m
+[teacher] step 6380/16000 loss 0.5116 (ce 0.1604 dice 0.3512) lr 1.24e-05 gnorm 4.88 mem 11.9GB elapsed 17h03m
+[teacher] step 6400/16000 loss 0.5005 (ce 0.1264 dice 0.3740) lr 1.24e-05 gnorm 3.32 mem 11.9GB elapsed 17h06m
+[teacher] step 6420/16000 loss 0.4398 (ce 0.1236 dice 0.3162) lr 1.24e-05 gnorm 3.44 mem 11.9GB elapsed 17h08m
+[teacher] step 6440/16000 loss 0.4961 (ce 0.1230 dice 0.3731) lr 1.23e-05 gnorm 5.02 mem 11.9GB elapsed 17h10m
+[teacher] step 6460/16000 loss 0.4986 (ce 0.1243 dice 0.3743) lr 1.23e-05 gnorm 7.77 mem 11.9GB elapsed 17h13m
+[teacher] step 6480/16000 loss 0.4669 (ce 0.1218 dice 0.3451) lr 1.23e-05 gnorm 4.38 mem 11.9GB elapsed 17h15m
+[teacher] step 6500/16000 loss 0.4797 (ce 0.1260 dice 0.3537) lr 1.23e-05 gnorm 3.65 mem 11.9GB elapsed 17h17m
+[teacher] step 6520/16000 loss 0.5473 (ce 0.1377 dice 0.4096) lr 1.22e-05 gnorm 4.59 mem 11.9GB elapsed 17h20m
+[teacher] step 6540/16000 loss 0.4883 (ce 0.1274 dice 0.3609) lr 1.22e-05 gnorm 1.78 mem 11.9GB elapsed 17h22m
+[teacher] step 6560/16000 loss 0.5166 (ce 0.1321 dice 0.3845) lr 1.22e-05 gnorm 2.65 mem 11.9GB elapsed 17h24m
+[teacher] step 6580/16000 loss 0.5018 (ce 0.1272 dice 0.3745) lr 1.22e-05 gnorm 1.94 mem 11.9GB elapsed 17h27m
+[teacher] step 6600/16000 loss 0.5192 (ce 0.1522 dice 0.3670) lr 1.21e-05 gnorm 3.98 mem 11.9GB elapsed 17h29m
+[teacher] step 6620/16000 loss 0.4772 (ce 0.1259 dice 0.3513) lr 1.21e-05 gnorm 7.08 mem 11.9GB elapsed 17h32m
+[teacher] step 6640/16000 loss 0.4413 (ce 0.1159 dice 0.3254) lr 1.21e-05 gnorm 6.66 mem 11.9GB elapsed 17h34m
+[teacher] step 6660/16000 loss 0.5627 (ce 0.1458 dice 0.4169) lr 1.21e-05 gnorm 4.23 mem 11.9GB elapsed 17h36m
+[teacher] step 6680/16000 loss 0.4993 (ce 0.1396 dice 0.3596) lr 1.20e-05 gnorm 4.18 mem 11.9GB elapsed 17h39m
+[teacher] step 6700/16000 loss 0.5109 (ce 0.1348 dice 0.3761) lr 1.20e-05 gnorm 35.44 mem 11.9GB elapsed 17h41m
+[teacher] step 6720/16000 loss 0.4257 (ce 0.1081 dice 0.3177) lr 1.20e-05 gnorm 5.86 mem 11.9GB elapsed 17h43m
+[teacher] step 6740/16000 loss 0.5030 (ce 0.1374 dice 0.3656) lr 1.19e-05 gnorm 12.25 mem 11.9GB elapsed 17h46m
+[teacher] step 6760/16000 loss 0.4829 (ce 0.1505 dice 0.3324) lr 1.19e-05 gnorm 3.05 mem 11.9GB elapsed 17h48m
+[teacher] step 6780/16000 loss 0.5018 (ce 0.1285 dice 0.3733) lr 1.19e-05 gnorm 2.61 mem 11.9GB elapsed 17h50m
+[teacher] step 6800/16000 loss 0.5279 (ce 0.1483 dice 0.3797) lr 1.19e-05 gnorm 1.85 mem 11.9GB elapsed 17h53m
+[teacher] step 6820/16000 loss 0.4928 (ce 0.1218 dice 0.3710) lr 1.18e-05 gnorm 3.90 mem 11.9GB elapsed 17h55m
+[teacher] step 6840/16000 loss 0.4695 (ce 0.1323 dice 0.3373) lr 1.18e-05 gnorm 4.57 mem 11.9GB elapsed 17h57m
+[teacher] step 6860/16000 loss 0.5264 (ce 0.1346 dice 0.3918) lr 1.18e-05 gnorm 3.25 mem 11.9GB elapsed 18h00m
+[teacher] step 6880/16000 loss 0.4799 (ce 0.1220 dice 0.3579) lr 1.18e-05 gnorm 5.95 mem 11.9GB elapsed 18h02m
+[teacher] step 6900/16000 loss 0.4915 (ce 0.1204 dice 0.3712) lr 1.17e-05 gnorm 12.97 mem 11.9GB elapsed 18h04m
+[teacher] step 6920/16000 loss 0.4304 (ce 0.1178 dice 0.3126) lr 1.17e-05 gnorm 4.06 mem 11.9GB elapsed 18h07m
+[teacher] step 6940/16000 loss 0.4600 (ce 0.1182 dice 0.3418) lr 1.17e-05 gnorm 2.34 mem 11.9GB elapsed 18h09m
+[teacher] step 6960/16000 loss 0.5104 (ce 0.1310 dice 0.3794) lr 1.17e-05 gnorm 1.90 mem 11.9GB elapsed 18h12m
+[teacher] step 6980/16000 loss 0.4844 (ce 0.1230 dice 0.3613) lr 1.16e-05 gnorm 1.54 mem 11.9GB elapsed 18h14m
+[teacher] step 7000/16000 loss 0.3934 (ce 0.0943 dice 0.2991) lr 1.16e-05 gnorm 2.47 mem 11.9GB elapsed 18h16m
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+  [val] 20/729 images
+  [val] 40/729 images
+  [val] 60/729 images
+  [val] 80/729 images
+  [val] 100/729 images
+  [val] 120/729 images
+  [val] 140/729 images
+  [val] 160/729 images
+  [val] 180/729 images
+  [val] 200/729 images
+  [val] 220/729 images
+  [val] 240/729 images
+  [val] 260/729 images
+  [val] 280/729 images
+  [val] 300/729 images
+  [val] 320/729 images
+  [val] 340/729 images
+  [val] 360/729 images
+  [val] 380/729 images
+  [val] 400/729 images
+  [val] 420/729 images
+  [val] 440/729 images
+  [val] 460/729 images
+  [val] 480/729 images
+  [val] 500/729 images
+  [val] 520/729 images
+  [val] 540/729 images
+  [val] 560/729 images
+  [val] 580/729 images
+  [val] 600/729 images
+  [val] 620/729 images
+  [val] 640/729 images
+  [val] 660/729 images
+  [val] 680/729 images
+  [val] 700/729 images
+  [val] 720/729 images
+[teacher] VAL step 7000: loss 0.0366 mIoU 0.4487 FG mIoU 0.3712
+[teacher] new best FG mIoU 0.3712 -> <PROJECT_ROOT>/outputs/final_v2_teacher/best.pt
+[teacher] step 7020/16000 loss 0.5127 (ce 0.1476 dice 0.3651) lr 1.16e-05 gnorm 3.44 mem 11.9GB elapsed 19h04m
+[teacher] step 7040/16000 loss 0.4763 (ce 0.1301 dice 0.3462) lr 1.16e-05 gnorm 2.94 mem 11.9GB elapsed 19h07m
+[teacher] step 7060/16000 loss 0.4370 (ce 0.1187 dice 0.3183) lr 1.15e-05 gnorm 1.53 mem 11.9GB elapsed 19h09m
+[teacher] step 7080/16000 loss 0.4842 (ce 0.1293 dice 0.3549) lr 1.15e-05 gnorm 2.71 mem 11.9GB elapsed 19h11m
+[teacher] step 7100/16000 loss 0.4664 (ce 0.1318 dice 0.3346) lr 1.15e-05 gnorm 3.91 mem 11.9GB elapsed 19h14m
+[teacher] step 7120/16000 loss 0.4623 (ce 0.1195 dice 0.3429) lr 1.15e-05 gnorm 4.42 mem 11.9GB elapsed 19h16m
+[teacher] step 7140/16000 loss 0.4771 (ce 0.1237 dice 0.3534) lr 1.14e-05 gnorm 3.45 mem 11.9GB elapsed 19h18m
+[teacher] step 7160/16000 loss 0.4705 (ce 0.1014 dice 0.3691) lr 1.14e-05 gnorm 1.54 mem 11.9GB elapsed 19h21m
+[teacher] step 7180/16000 loss 0.4337 (ce 0.1043 dice 0.3294) lr 1.14e-05 gnorm 2.12 mem 11.9GB elapsed 19h23m
+[teacher] step 7200/16000 loss 0.4500 (ce 0.1172 dice 0.3327) lr 1.14e-05 gnorm 2.64 mem 11.9GB elapsed 19h25m
+[teacher] step 7220/16000 loss 0.4637 (ce 0.1318 dice 0.3319) lr 1.13e-05 gnorm 7.69 mem 11.9GB elapsed 19h28m
+[teacher] step 7240/16000 loss 0.4969 (ce 0.1461 dice 0.3508) lr 1.13e-05 gnorm 1.47 mem 11.9GB elapsed 19h30m
+[teacher] step 7260/16000 loss 0.4492 (ce 0.1236 dice 0.3256) lr 1.13e-05 gnorm 1.40 mem 11.9GB elapsed 19h32m
+[teacher] step 7280/16000 loss 0.4721 (ce 0.1136 dice 0.3586) lr 1.13e-05 gnorm 2.83 mem 11.9GB elapsed 19h35m
+[teacher] step 7300/16000 loss 0.4462 (ce 0.1106 dice 0.3357) lr 1.12e-05 gnorm 5.18 mem 11.9GB elapsed 19h37m
+[teacher] step 7320/16000 loss 0.4571 (ce 0.1077 dice 0.3494) lr 1.12e-05 gnorm 4.58 mem 11.9GB elapsed 19h40m
+[teacher] step 7340/16000 loss 0.4696 (ce 0.1305 dice 0.3391) lr 1.12e-05 gnorm 7.02 mem 11.9GB elapsed 19h42m
+[teacher] step 7360/16000 loss 0.4382 (ce 0.1107 dice 0.3275) lr 1.11e-05 gnorm 3.15 mem 11.9GB elapsed 19h44m
+[teacher] step 7380/16000 loss 0.4447 (ce 0.0994 dice 0.3453) lr 1.11e-05 gnorm 4.85 mem 11.9GB elapsed 19h47m
+[teacher] step 7400/16000 loss 0.4493 (ce 0.1152 dice 0.3341) lr 1.11e-05 gnorm 2.53 mem 11.9GB elapsed 19h49m
+[teacher] step 7420/16000 loss 0.5177 (ce 0.1400 dice 0.3777) lr 1.11e-05 gnorm 4.43 mem 11.9GB elapsed 19h51m
+[teacher] step 7440/16000 loss 0.4943 (ce 0.1330 dice 0.3613) lr 1.10e-05 gnorm 1.53 mem 11.9GB elapsed 19h54m
+[teacher] step 7460/16000 loss 0.4555 (ce 0.1248 dice 0.3307) lr 1.10e-05 gnorm 7.05 mem 11.9GB elapsed 19h56m
+[teacher] step 7480/16000 loss 0.4866 (ce 0.1322 dice 0.3544) lr 1.10e-05 gnorm 2.75 mem 11.9GB elapsed 19h58m
+[teacher] step 7500/16000 loss 0.3986 (ce 0.1007 dice 0.2979) lr 1.10e-05 gnorm 1.76 mem 11.9GB elapsed 20h01m
+[teacher] step 7520/16000 loss 0.5215 (ce 0.1461 dice 0.3754) lr 1.09e-05 gnorm 3.29 mem 11.9GB elapsed 20h03m
+[teacher] step 7540/16000 loss 0.4520 (ce 0.1226 dice 0.3294) lr 1.09e-05 gnorm 3.42 mem 11.9GB elapsed 20h05m
+[teacher] step 7560/16000 loss 0.4893 (ce 0.1180 dice 0.3713) lr 1.09e-05 gnorm 2.24 mem 11.9GB elapsed 20h08m
+[teacher] step 7580/16000 loss 0.5086 (ce 0.1308 dice 0.3778) lr 1.09e-05 gnorm 6.93 mem 11.9GB elapsed 20h10m
+[teacher] step 7600/16000 loss 0.4262 (ce 0.1211 dice 0.3051) lr 1.08e-05 gnorm 5.92 mem 11.9GB elapsed 20h12m
+[teacher] step 7620/16000 loss 0.3853 (ce 0.0922 dice 0.2931) lr 1.08e-05 gnorm 4.51 mem 11.9GB elapsed 20h15m
+[teacher] step 7640/16000 loss 0.4416 (ce 0.1150 dice 0.3266) lr 1.08e-05 gnorm 4.99 mem 11.9GB elapsed 20h17m
+[teacher] step 7660/16000 loss 0.4575 (ce 0.1210 dice 0.3365) lr 1.08e-05 gnorm 9.31 mem 11.9GB elapsed 20h20m
+[teacher] step 7680/16000 loss 0.4844 (ce 0.1155 dice 0.3689) lr 1.07e-05 gnorm 3.35 mem 11.9GB elapsed 20h22m
+[teacher] step 7700/16000 loss 0.3985 (ce 0.1040 dice 0.2946) lr 1.07e-05 gnorm 2.85 mem 11.9GB elapsed 20h24m
+[teacher] step 7720/16000 loss 0.4816 (ce 0.1201 dice 0.3615) lr 1.07e-05 gnorm 1.79 mem 11.9GB elapsed 20h27m
+[teacher] step 7740/16000 loss 0.4866 (ce 0.1362 dice 0.3504) lr 1.07e-05 gnorm 1.37 mem 11.9GB elapsed 20h29m
+[teacher] step 7760/16000 loss 0.4948 (ce 0.1488 dice 0.3460) lr 1.06e-05 gnorm 3.70 mem 11.9GB elapsed 20h31m
+[teacher] step 7780/16000 loss 0.3991 (ce 0.1005 dice 0.2986) lr 1.06e-05 gnorm 2.72 mem 11.9GB elapsed 20h34m
+[teacher] step 7800/16000 loss 0.4962 (ce 0.1348 dice 0.3614) lr 1.06e-05 gnorm 7.84 mem 11.9GB elapsed 20h36m
+[teacher] step 7820/16000 loss 0.5120 (ce 0.1476 dice 0.3644) lr 1.06e-05 gnorm 5.15 mem 11.9GB elapsed 20h39m
+[teacher] step 7840/16000 loss 0.4530 (ce 0.1246 dice 0.3284) lr 1.05e-05 gnorm 1.85 mem 11.9GB elapsed 20h41m
+[teacher] step 7860/16000 loss 0.4573 (ce 0.1210 dice 0.3364) lr 1.05e-05 gnorm 4.44 mem 11.9GB elapsed 20h43m
+[teacher] step 7880/16000 loss 0.4871 (ce 0.1252 dice 0.3619) lr 1.05e-05 gnorm 2.60 mem 11.9GB elapsed 20h45m
+[teacher] step 7900/16000 loss 0.3918 (ce 0.1020 dice 0.2898) lr 1.05e-05 gnorm 3.63 mem 11.9GB elapsed 20h48m
+[teacher] step 7920/16000 loss 0.3880 (ce 0.0941 dice 0.2939) lr 1.04e-05 gnorm 1.18 mem 11.9GB elapsed 20h50m
+[teacher] step 7940/16000 loss 0.5013 (ce 0.1409 dice 0.3603) lr 1.04e-05 gnorm 4.34 mem 11.9GB elapsed 20h53m
+[teacher] step 7960/16000 loss 0.4181 (ce 0.1008 dice 0.3173) lr 1.04e-05 gnorm 1.49 mem 11.9GB elapsed 20h55m
+[teacher] step 7980/16000 loss 0.4628 (ce 0.1208 dice 0.3420) lr 1.03e-05 gnorm 3.49 mem 11.9GB elapsed 20h57m
+[teacher] step 8000/16000 loss 0.4980 (ce 0.1240 dice 0.3740) lr 1.03e-05 gnorm 1.67 mem 11.9GB elapsed 21h00m
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+  [val] 20/729 images
+  [val] 40/729 images
+  [val] 60/729 images
+  [val] 80/729 images
+  [val] 100/729 images
+  [val] 120/729 images
+  [val] 140/729 images
+  [val] 160/729 images
+  [val] 180/729 images
+  [val] 200/729 images
+  [val] 220/729 images
+  [val] 240/729 images
+  [val] 260/729 images
+  [val] 280/729 images
+  [val] 300/729 images
+  [val] 320/729 images
+  [val] 340/729 images
+  [val] 360/729 images
+  [val] 380/729 images
+  [val] 400/729 images
+  [val] 420/729 images
+  [val] 440/729 images
+  [val] 460/729 images
+  [val] 480/729 images
+  [val] 500/729 images
+  [val] 520/729 images
+  [val] 540/729 images
+  [val] 560/729 images
+  [val] 580/729 images
+  [val] 600/729 images
+  [val] 620/729 images
+  [val] 640/729 images
+  [val] 660/729 images
+  [val] 680/729 images
+  [val] 700/729 images
+  [val] 720/729 images
+[teacher] VAL step 8000: loss 0.0353 mIoU 0.4487 FG mIoU 0.3712
+[teacher] step 8020/16000 loss 0.4591 (ce 0.1170 dice 0.3421) lr 1.03e-05 gnorm 2.48 mem 11.9GB elapsed 21h48m
+[teacher] step 8040/16000 loss 0.4536 (ce 0.1179 dice 0.3357) lr 1.03e-05 gnorm 4.16 mem 11.9GB elapsed 21h50m
+[teacher] step 8060/16000 loss 0.4482 (ce 0.1249 dice 0.3233) lr 1.02e-05 gnorm 10.00 mem 11.9GB elapsed 21h52m
+[teacher] step 8080/16000 loss 0.4453 (ce 0.1142 dice 0.3310) lr 1.02e-05 gnorm 1.46 mem 11.9GB elapsed 21h54m
+[teacher] step 8100/16000 loss 0.4397 (ce 0.0976 dice 0.3421) lr 1.02e-05 gnorm 3.53 mem 11.9GB elapsed 21h57m
+[teacher] step 8120/16000 loss 0.4557 (ce 0.1040 dice 0.3518) lr 1.02e-05 gnorm 4.32 mem 11.9GB elapsed 21h59m
+[teacher] step 8140/16000 loss 0.4329 (ce 0.1041 dice 0.3288) lr 1.01e-05 gnorm 2.42 mem 11.9GB elapsed 22h02m
+[teacher] step 8160/16000 loss 0.4686 (ce 0.1171 dice 0.3515) lr 1.01e-05 gnorm 2.20 mem 11.9GB elapsed 22h04m
+[teacher] step 8180/16000 loss 0.4252 (ce 0.0990 dice 0.3262) lr 1.01e-05 gnorm 3.92 mem 11.9GB elapsed 22h06m
+[teacher] step 8200/16000 loss 0.4646 (ce 0.1226 dice 0.3420) lr 1.01e-05 gnorm 1.53 mem 11.9GB elapsed 22h08m
+[teacher] step 8220/16000 loss 0.4869 (ce 0.1340 dice 0.3529) lr 1.00e-05 gnorm 2.33 mem 11.9GB elapsed 22h11m
+[teacher] step 8240/16000 loss 0.4926 (ce 0.1542 dice 0.3384) lr 1.00e-05 gnorm 2.22 mem 11.9GB elapsed 22h13m
+[teacher] step 8260/16000 loss 0.4239 (ce 0.1207 dice 0.3033) lr 9.99e-06 gnorm 2.58 mem 11.9GB elapsed 22h16m
+[teacher] step 8280/16000 loss 0.4367 (ce 0.1050 dice 0.3317) lr 9.96e-06 gnorm 4.25 mem 11.9GB elapsed 22h18m
+[teacher] step 8300/16000 loss 0.3682 (ce 0.0938 dice 0.2744) lr 9.94e-06 gnorm 3.60 mem 11.9GB elapsed 22h20m
+[teacher] step 8320/16000 loss 0.4186 (ce 0.1192 dice 0.2994) lr 9.91e-06 gnorm 5.66 mem 11.9GB elapsed 22h23m
+[teacher] step 8340/16000 loss 0.4368 (ce 0.0993 dice 0.3375) lr 9.89e-06 gnorm 1.11 mem 11.9GB elapsed 22h25m
+[teacher] step 8360/16000 loss 0.4252 (ce 0.1118 dice 0.3134) lr 9.86e-06 gnorm 2.01 mem 11.9GB elapsed 22h27m
+[teacher] step 8380/16000 loss 0.4654 (ce 0.1162 dice 0.3492) lr 9.83e-06 gnorm 1.37 mem 11.9GB elapsed 22h30m
+[teacher] step 8400/16000 loss 0.4467 (ce 0.1200 dice 0.3268) lr 9.81e-06 gnorm 4.04 mem 11.9GB elapsed 22h32m
+[teacher] step 8420/16000 loss 0.4322 (ce 0.1136 dice 0.3186) lr 9.78e-06 gnorm 2.32 mem 11.9GB elapsed 22h35m
+[teacher] step 8440/16000 loss 0.4972 (ce 0.1207 dice 0.3765) lr 9.76e-06 gnorm 2.63 mem 11.9GB elapsed 22h37m
+[teacher] step 8460/16000 loss 0.4374 (ce 0.1203 dice 0.3171) lr 9.73e-06 gnorm 9.50 mem 11.9GB elapsed 22h39m
+[teacher] step 8480/16000 loss 0.3981 (ce 0.0801 dice 0.3180) lr 9.70e-06 gnorm 2.18 mem 11.9GB elapsed 22h42m
+[teacher] step 8500/16000 loss 0.4884 (ce 0.1368 dice 0.3516) lr 9.68e-06 gnorm 2.83 mem 11.9GB elapsed 22h44m
+[teacher] step 8520/16000 loss 0.4752 (ce 0.1335 dice 0.3417) lr 9.65e-06 gnorm 5.72 mem 11.9GB elapsed 22h46m
+[teacher] step 8540/16000 loss 0.4561 (ce 0.1235 dice 0.3326) lr 9.63e-06 gnorm 3.21 mem 11.9GB elapsed 22h49m
+[teacher] step 8560/16000 loss 0.3967 (ce 0.0934 dice 0.3032) lr 9.60e-06 gnorm 4.11 mem 11.9GB elapsed 22h51m
+[teacher] step 8580/16000 loss 0.4659 (ce 0.1382 dice 0.3277) lr 9.58e-06 gnorm 6.22 mem 11.9GB elapsed 22h53m
+[teacher] step 8600/16000 loss 0.4212 (ce 0.0995 dice 0.3217) lr 9.55e-06 gnorm 1.04 mem 11.9GB elapsed 22h56m
+[teacher] step 8620/16000 loss 0.4473 (ce 0.1060 dice 0.3413) lr 9.52e-06 gnorm 4.63 mem 11.9GB elapsed 22h58m
+[teacher] step 8640/16000 loss 0.5214 (ce 0.1692 dice 0.3522) lr 9.50e-06 gnorm 3.63 mem 11.9GB elapsed 23h00m
+[teacher] step 8660/16000 loss 0.3878 (ce 0.0924 dice 0.2954) lr 9.47e-06 gnorm 2.39 mem 11.9GB elapsed 23h03m
+[teacher] step 8680/16000 loss 0.4332 (ce 0.1160 dice 0.3173) lr 9.45e-06 gnorm 4.99 mem 11.9GB elapsed 23h05m
+[teacher] step 8700/16000 loss 0.4757 (ce 0.1267 dice 0.3490) lr 9.42e-06 gnorm 1.99 mem 11.9GB elapsed 23h07m
+[teacher] step 8720/16000 loss 0.4296 (ce 0.1026 dice 0.3270) lr 9.39e-06 gnorm 2.03 mem 11.9GB elapsed 23h10m
+[teacher] step 8740/16000 loss 0.4118 (ce 0.1112 dice 0.3006) lr 9.37e-06 gnorm 2.78 mem 11.9GB elapsed 23h12m
+[teacher] step 8760/16000 loss 0.4524 (ce 0.1082 dice 0.3442) lr 9.34e-06 gnorm 1.65 mem 11.9GB elapsed 23h15m
+[teacher] step 8780/16000 loss 0.5124 (ce 0.1247 dice 0.3877) lr 9.32e-06 gnorm 3.68 mem 11.9GB elapsed 23h17m
+[teacher] step 8800/16000 loss 0.4671 (ce 0.1238 dice 0.3434) lr 9.29e-06 gnorm 2.39 mem 11.9GB elapsed 23h19m
+[teacher] step 8820/16000 loss 0.4039 (ce 0.0947 dice 0.3092) lr 9.27e-06 gnorm 3.95 mem 11.9GB elapsed 23h22m
+[teacher] step 8840/16000 loss 0.4293 (ce 0.1128 dice 0.3164) lr 9.24e-06 gnorm 6.35 mem 11.9GB elapsed 23h24m
+[teacher] step 8860/16000 loss 0.4020 (ce 0.0976 dice 0.3044) lr 9.21e-06 gnorm 2.49 mem 11.9GB elapsed 23h26m
+[teacher] step 8880/16000 loss 0.4424 (ce 0.1218 dice 0.3206) lr 9.19e-06 gnorm 2.99 mem 11.9GB elapsed 23h29m
+[teacher] step 8900/16000 loss 0.4370 (ce 0.1063 dice 0.3308) lr 9.16e-06 gnorm 6.12 mem 11.9GB elapsed 23h31m
+[teacher] step 8920/16000 loss 0.4729 (ce 0.1275 dice 0.3453) lr 9.14e-06 gnorm 4.28 mem 11.9GB elapsed 23h33m
+[teacher] step 8940/16000 loss 0.3765 (ce 0.0983 dice 0.2782) lr 9.11e-06 gnorm 4.57 mem 11.9GB elapsed 23h36m
+[teacher] step 8960/16000 loss 0.3824 (ce 0.0968 dice 0.2856) lr 9.09e-06 gnorm 2.20 mem 11.9GB elapsed 23h38m
+[teacher] step 8980/16000 loss 0.4113 (ce 0.1083 dice 0.3031) lr 9.06e-06 gnorm 1.53 mem 11.9GB elapsed 23h40m
+[teacher] step 9000/16000 loss 0.4429 (ce 0.1121 dice 0.3308) lr 9.03e-06 gnorm 4.55 mem 11.9GB elapsed 23h43m
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+  [val] 20/729 images
+  [val] 40/729 images
+  [val] 60/729 images
+  [val] 80/729 images
+  [val] 100/729 images
+  [val] 120/729 images
+  [val] 140/729 images
+  [val] 160/729 images
+  [val] 180/729 images
+  [val] 200/729 images
+  [val] 220/729 images
+  [val] 240/729 images
+  [val] 260/729 images
+  [val] 280/729 images
+  [val] 300/729 images
+  [val] 320/729 images
+  [val] 340/729 images
+  [val] 360/729 images
+  [val] 380/729 images
+  [val] 400/729 images
+  [val] 420/729 images
+  [val] 440/729 images
+  [val] 460/729 images
+  [val] 480/729 images
+  [val] 500/729 images
+  [val] 520/729 images
+  [val] 540/729 images
+  [val] 560/729 images
+  [val] 580/729 images
+  [val] 600/729 images
+  [val] 620/729 images
+  [val] 640/729 images
+  [val] 660/729 images
+  [val] 680/729 images
+  [val] 700/729 images
+  [val] 720/729 images
+[teacher] VAL step 9000: loss 0.0361 mIoU 0.4561 FG mIoU 0.3796
+[teacher] new best FG mIoU 0.3796 -> <PROJECT_ROOT>/outputs/final_v2_teacher/best.pt
+[teacher] step 9020/16000 loss 0.3800 (ce 0.0990 dice 0.2810) lr 9.01e-06 gnorm 4.58 mem 11.9GB elapsed 24h31m
+[teacher] step 9040/16000 loss 0.4583 (ce 0.1339 dice 0.3245) lr 8.98e-06 gnorm 4.49 mem 11.9GB elapsed 24h33m
+[teacher] step 9060/16000 loss 0.4175 (ce 0.1145 dice 0.3030) lr 8.96e-06 gnorm 4.68 mem 11.9GB elapsed 24h36m
+[teacher] step 9080/16000 loss 0.4234 (ce 0.0974 dice 0.3260) lr 8.93e-06 gnorm 4.32 mem 11.9GB elapsed 24h38m
+[teacher] step 9100/16000 loss 0.4649 (ce 0.1243 dice 0.3406) lr 8.90e-06 gnorm 11.51 mem 11.9GB elapsed 24h40m
+[teacher] step 9120/16000 loss 0.4668 (ce 0.1187 dice 0.3480) lr 8.88e-06 gnorm 2.58 mem 11.9GB elapsed 24h43m
+[teacher] step 9140/16000 loss 0.4253 (ce 0.1069 dice 0.3184) lr 8.85e-06 gnorm 4.72 mem 11.9GB elapsed 24h45m
+[teacher] step 9160/16000 loss 0.4257 (ce 0.1005 dice 0.3252) lr 8.83e-06 gnorm 1.85 mem 11.9GB elapsed 24h47m
+[teacher] step 9180/16000 loss 0.4545 (ce 0.0994 dice 0.3551) lr 8.80e-06 gnorm 4.47 mem 11.9GB elapsed 24h50m
+[teacher] step 9200/16000 loss 0.4162 (ce 0.1191 dice 0.2971) lr 8.78e-06 gnorm 2.80 mem 11.9GB elapsed 24h52m
+[teacher] step 9220/16000 loss 0.3719 (ce 0.0868 dice 0.2850) lr 8.75e-06 gnorm 3.61 mem 11.9GB elapsed 24h54m
+[teacher] step 9240/16000 loss 0.4175 (ce 0.1225 dice 0.2951) lr 8.72e-06 gnorm 2.59 mem 11.9GB elapsed 24h57m
+[teacher] step 9260/16000 loss 0.5229 (ce 0.1522 dice 0.3708) lr 8.70e-06 gnorm 2.91 mem 11.9GB elapsed 24h59m
+[teacher] step 9280/16000 loss 0.4337 (ce 0.1239 dice 0.3098) lr 8.67e-06 gnorm 1.91 mem 11.9GB elapsed 25h01m
+[teacher] step 9300/16000 loss 0.4076 (ce 0.0981 dice 0.3096) lr 8.65e-06 gnorm 4.76 mem 11.9GB elapsed 25h04m
+[teacher] step 9320/16000 loss 0.4248 (ce 0.1115 dice 0.3132) lr 8.62e-06 gnorm 1.94 mem 11.9GB elapsed 25h06m
+[teacher] step 9340/16000 loss 0.4238 (ce 0.0995 dice 0.3242) lr 8.59e-06 gnorm 3.98 mem 11.9GB elapsed 25h09m
+[teacher] step 9360/16000 loss 0.4726 (ce 0.1228 dice 0.3498) lr 8.57e-06 gnorm 4.80 mem 11.9GB elapsed 25h11m
+[teacher] step 9380/16000 loss 0.4303 (ce 0.1212 dice 0.3091) lr 8.54e-06 gnorm 5.62 mem 11.9GB elapsed 25h13m
+[teacher] step 9400/16000 loss 0.4290 (ce 0.1106 dice 0.3184) lr 8.52e-06 gnorm 4.84 mem 11.9GB elapsed 25h15m
+[teacher] step 9420/16000 loss 0.4019 (ce 0.0900 dice 0.3119) lr 8.49e-06 gnorm 5.95 mem 11.9GB elapsed 25h18m
+[teacher] step 9440/16000 loss 0.4713 (ce 0.1209 dice 0.3504) lr 8.47e-06 gnorm 2.14 mem 11.9GB elapsed 25h20m
+[teacher] step 9460/16000 loss 0.4630 (ce 0.1212 dice 0.3418) lr 8.44e-06 gnorm 2.31 mem 11.9GB elapsed 25h23m
+[teacher] step 9480/16000 loss 0.3908 (ce 0.1003 dice 0.2905) lr 8.41e-06 gnorm 4.10 mem 11.9GB elapsed 25h25m
+[teacher] step 9500/16000 loss 0.4382 (ce 0.1087 dice 0.3295) lr 8.39e-06 gnorm 1.89 mem 11.9GB elapsed 25h27m
+[teacher] step 9520/16000 loss 0.3969 (ce 0.0939 dice 0.3030) lr 8.36e-06 gnorm 4.16 mem 11.9GB elapsed 25h30m
+[teacher] step 9540/16000 loss 0.4221 (ce 0.1085 dice 0.3135) lr 8.34e-06 gnorm 2.80 mem 11.9GB elapsed 25h32m
+[teacher] step 9560/16000 loss 0.4664 (ce 0.1277 dice 0.3386) lr 8.31e-06 gnorm 7.41 mem 11.9GB elapsed 25h34m
+[teacher] step 9580/16000 loss 0.4149 (ce 0.1099 dice 0.3050) lr 8.29e-06 gnorm 7.15 mem 11.9GB elapsed 25h37m
+[teacher] step 9600/16000 loss 0.4383 (ce 0.0935 dice 0.3448) lr 8.26e-06 gnorm 4.84 mem 11.9GB elapsed 25h39m
+[teacher] step 9620/16000 loss 0.4115 (ce 0.0990 dice 0.3125) lr 8.23e-06 gnorm 3.25 mem 11.9GB elapsed 25h42m
+[teacher] step 9640/16000 loss 0.3920 (ce 0.1009 dice 0.2912) lr 8.21e-06 gnorm 4.10 mem 11.9GB elapsed 25h44m
+[teacher] step 9660/16000 loss 0.4476 (ce 0.1050 dice 0.3426) lr 8.18e-06 gnorm 2.93 mem 11.9GB elapsed 25h46m
+[teacher] step 9680/16000 loss 0.4220 (ce 0.1069 dice 0.3151) lr 8.16e-06 gnorm 2.99 mem 11.9GB elapsed 25h48m
+[teacher] step 9700/16000 loss 0.4265 (ce 0.0964 dice 0.3301) lr 8.13e-06 gnorm 1.64 mem 11.9GB elapsed 25h51m
+[teacher] step 9720/16000 loss 0.3876 (ce 0.0933 dice 0.2943) lr 8.10e-06 gnorm 1.63 mem 11.9GB elapsed 25h53m
+[teacher] step 9740/16000 loss 0.4071 (ce 0.1088 dice 0.2983) lr 8.08e-06 gnorm 2.75 mem 11.9GB elapsed 25h56m
+[teacher] step 9760/16000 loss 0.4656 (ce 0.1187 dice 0.3468) lr 8.05e-06 gnorm 7.25 mem 11.9GB elapsed 25h58m
+[teacher] step 9780/16000 loss 0.3629 (ce 0.0957 dice 0.2673) lr 8.03e-06 gnorm 2.48 mem 11.9GB elapsed 26h00m
+[teacher] step 9800/16000 loss 0.4475 (ce 0.1141 dice 0.3333) lr 8.00e-06 gnorm 3.88 mem 11.9GB elapsed 26h03m
+[teacher] step 9820/16000 loss 0.3906 (ce 0.0889 dice 0.3017) lr 7.98e-06 gnorm 2.94 mem 11.9GB elapsed 26h05m
+[teacher] step 9840/16000 loss 0.4032 (ce 0.0996 dice 0.3036) lr 7.95e-06 gnorm 2.52 mem 11.9GB elapsed 26h07m
+[teacher] step 9860/16000 loss 0.4654 (ce 0.1190 dice 0.3465) lr 7.92e-06 gnorm 4.54 mem 11.9GB elapsed 26h10m
+[teacher] step 9880/16000 loss 0.4612 (ce 0.1241 dice 0.3371) lr 7.90e-06 gnorm 4.68 mem 11.9GB elapsed 26h12m
+[teacher] step 9900/16000 loss 0.3804 (ce 0.0911 dice 0.2894) lr 7.87e-06 gnorm 1.95 mem 11.9GB elapsed 26h14m
+[teacher] step 9920/16000 loss 0.4241 (ce 0.1052 dice 0.3190) lr 7.85e-06 gnorm 1.77 mem 11.9GB elapsed 26h17m
+[teacher] step 9940/16000 loss 0.4312 (ce 0.0913 dice 0.3399) lr 7.82e-06 gnorm 4.09 mem 11.9GB elapsed 26h19m
+[teacher] step 9960/16000 loss 0.4130 (ce 0.1033 dice 0.3096) lr 7.79e-06 gnorm 2.41 mem 11.9GB elapsed 26h22m
+[teacher] step 9980/16000 loss 0.4228 (ce 0.1108 dice 0.3121) lr 7.77e-06 gnorm 1.78 mem 11.9GB elapsed 26h24m
+[teacher] step 10000/16000 loss 0.4186 (ce 0.1087 dice 0.3099) lr 7.74e-06 gnorm 2.69 mem 11.9GB elapsed 26h26m
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+  [val] 20/729 images
+  [val] 40/729 images
+  [val] 60/729 images
+  [val] 80/729 images
+  [val] 100/729 images
+  [val] 120/729 images
+  [val] 140/729 images
+  [val] 160/729 images
+  [val] 180/729 images
+  [val] 200/729 images
+  [val] 220/729 images
+  [val] 240/729 images
+  [val] 260/729 images
+  [val] 280/729 images
+  [val] 300/729 images
+  [val] 320/729 images
+  [val] 340/729 images
+  [val] 360/729 images
+  [val] 380/729 images
+  [val] 400/729 images
+  [val] 420/729 images
+  [val] 440/729 images
+  [val] 460/729 images
+  [val] 480/729 images
+  [val] 500/729 images
+  [val] 520/729 images
+  [val] 540/729 images
+  [val] 560/729 images
+  [val] 580/729 images
+  [val] 600/729 images
+  [val] 620/729 images
+  [val] 640/729 images
+  [val] 660/729 images
+  [val] 680/729 images
+  [val] 700/729 images
+  [val] 720/729 images
+[teacher] VAL step 10000: loss 0.0376 mIoU 0.4576 FG mIoU 0.3814
+[teacher] new best FG mIoU 0.3814 -> <PROJECT_ROOT>/outputs/final_v2_teacher/best.pt
+[teacher] step 10020/16000 loss 0.3910 (ce 0.0927 dice 0.2983) lr 7.72e-06 gnorm 8.28 mem 11.9GB elapsed 27h14m
+[teacher] step 10040/16000 loss 0.4577 (ce 0.1223 dice 0.3354) lr 7.69e-06 gnorm 1.20 mem 11.9GB elapsed 27h17m
+[teacher] step 10060/16000 loss 0.3455 (ce 0.0822 dice 0.2633) lr 7.67e-06 gnorm 7.52 mem 11.9GB elapsed 27h19m
+[teacher] step 10080/16000 loss 0.3887 (ce 0.1138 dice 0.2749) lr 7.64e-06 gnorm 2.12 mem 11.9GB elapsed 27h21m
+[teacher] step 10100/16000 loss 0.4113 (ce 0.0980 dice 0.3134) lr 7.61e-06 gnorm 3.74 mem 11.9GB elapsed 27h24m
+[teacher] step 10120/16000 loss 0.4307 (ce 0.0969 dice 0.3337) lr 7.59e-06 gnorm 1.59 mem 11.9GB elapsed 27h26m
+[teacher] step 10140/16000 loss 0.3893 (ce 0.0940 dice 0.2952) lr 7.56e-06 gnorm 1.07 mem 11.9GB elapsed 27h28m
+[teacher] step 10160/16000 loss 0.4371 (ce 0.1051 dice 0.3320) lr 7.54e-06 gnorm 5.91 mem 11.9GB elapsed 27h31m
+[teacher] step 10180/16000 loss 0.3672 (ce 0.1048 dice 0.2624) lr 7.51e-06 gnorm 1.66 mem 11.9GB elapsed 27h33m
+[teacher] step 10200/16000 loss 0.4306 (ce 0.1261 dice 0.3046) lr 7.49e-06 gnorm 2.32 mem 11.9GB elapsed 27h35m
+[teacher] step 10220/16000 loss 0.4096 (ce 0.0987 dice 0.3108) lr 7.46e-06 gnorm 2.11 mem 11.9GB elapsed 27h38m
+[teacher] step 10240/16000 loss 0.4499 (ce 0.1321 dice 0.3178) lr 7.43e-06 gnorm 2.18 mem 11.9GB elapsed 27h40m
+[teacher] step 10260/16000 loss 0.4142 (ce 0.1180 dice 0.2963) lr 7.41e-06 gnorm 3.03 mem 11.9GB elapsed 27h43m
+[teacher] step 10280/16000 loss 0.4413 (ce 0.1192 dice 0.3221) lr 7.38e-06 gnorm 2.23 mem 11.9GB elapsed 27h45m
+[teacher] step 10300/16000 loss 0.4237 (ce 0.1006 dice 0.3231) lr 7.36e-06 gnorm 4.24 mem 11.9GB elapsed 27h47m
+[teacher] step 10320/16000 loss 0.3998 (ce 0.0815 dice 0.3182) lr 7.33e-06 gnorm 2.34 mem 11.9GB elapsed 27h50m
+[teacher] step 10340/16000 loss 0.4097 (ce 0.1044 dice 0.3053) lr 7.30e-06 gnorm 2.29 mem 11.9GB elapsed 27h52m
+[teacher] step 10360/16000 loss 0.4031 (ce 0.1084 dice 0.2947) lr 7.28e-06 gnorm 5.02 mem 11.9GB elapsed 27h54m
+[teacher] step 10380/16000 loss 0.3753 (ce 0.0768 dice 0.2985) lr 7.25e-06 gnorm 3.09 mem 11.9GB elapsed 27h57m
+[teacher] step 10400/16000 loss 0.4097 (ce 0.0996 dice 0.3101) lr 7.23e-06 gnorm 3.47 mem 11.9GB elapsed 27h59m
+[teacher] step 10420/16000 loss 0.3951 (ce 0.1105 dice 0.2846) lr 7.20e-06 gnorm 2.86 mem 11.9GB elapsed 28h01m
+[teacher] step 10440/16000 loss 0.4263 (ce 0.1287 dice 0.2975) lr 7.18e-06 gnorm 9.58 mem 11.9GB elapsed 28h04m
+[teacher] step 10460/16000 loss 0.3592 (ce 0.0877 dice 0.2715) lr 7.15e-06 gnorm 3.22 mem 11.9GB elapsed 28h06m
+[teacher] step 10480/16000 loss 0.3681 (ce 0.0874 dice 0.2807) lr 7.12e-06 gnorm 3.97 mem 11.9GB elapsed 28h08m
+[teacher] step 10500/16000 loss 0.3590 (ce 0.0853 dice 0.2738) lr 7.10e-06 gnorm 4.34 mem 11.9GB elapsed 28h11m
+[teacher] step 10520/16000 loss 0.3876 (ce 0.0879 dice 0.2996) lr 7.07e-06 gnorm 10.38 mem 11.9GB elapsed 28h13m
+[teacher] step 10540/16000 loss 0.3660 (ce 0.0841 dice 0.2820) lr 7.05e-06 gnorm 3.72 mem 11.9GB elapsed 28h16m
+[teacher] step 10560/16000 loss 0.4156 (ce 0.1084 dice 0.3072) lr 7.02e-06 gnorm 5.77 mem 11.9GB elapsed 28h18m
+[teacher] step 10580/16000 loss 0.3783 (ce 0.0971 dice 0.2811) lr 6.99e-06 gnorm 2.48 mem 11.9GB elapsed 28h20m
+[teacher] step 10600/16000 loss 0.4122 (ce 0.1065 dice 0.3057) lr 6.97e-06 gnorm 2.71 mem 11.9GB elapsed 28h22m
+[teacher] step 10620/16000 loss 0.4567 (ce 0.1344 dice 0.3223) lr 6.94e-06 gnorm 2.78 mem 11.9GB elapsed 28h25m
+[teacher] step 10640/16000 loss 0.4551 (ce 0.1136 dice 0.3415) lr 6.92e-06 gnorm 7.03 mem 11.9GB elapsed 28h27m
+[teacher] step 10660/16000 loss 0.3983 (ce 0.0997 dice 0.2987) lr 6.89e-06 gnorm 3.51 mem 11.9GB elapsed 28h30m
+[teacher] step 10680/16000 loss 0.4162 (ce 0.1028 dice 0.3133) lr 6.87e-06 gnorm 4.78 mem 11.9GB elapsed 28h32m
+[teacher] step 10700/16000 loss 0.4402 (ce 0.1312 dice 0.3090) lr 6.84e-06 gnorm 10.64 mem 11.9GB elapsed 28h34m
+[teacher] step 10720/16000 loss 0.3702 (ce 0.1006 dice 0.2697) lr 6.81e-06 gnorm 3.29 mem 11.9GB elapsed 28h37m
+[teacher] step 10740/16000 loss 0.3785 (ce 0.0991 dice 0.2794) lr 6.79e-06 gnorm 4.05 mem 11.9GB elapsed 28h39m
+[teacher] step 10760/16000 loss 0.4455 (ce 0.1127 dice 0.3328) lr 6.76e-06 gnorm 3.14 mem 11.9GB elapsed 28h41m
+[teacher] step 10780/16000 loss 0.4220 (ce 0.1089 dice 0.3132) lr 6.74e-06 gnorm 9.77 mem 11.9GB elapsed 28h44m
+[teacher] step 10800/16000 loss 0.4276 (ce 0.1201 dice 0.3074) lr 6.71e-06 gnorm 2.94 mem 11.9GB elapsed 28h46m
+[teacher] step 10820/16000 loss 0.3816 (ce 0.0993 dice 0.2823) lr 6.69e-06 gnorm 31.32 mem 11.9GB elapsed 28h49m
+[teacher] step 10840/16000 loss 0.3029 (ce 0.0665 dice 0.2363) lr 6.66e-06 gnorm 1.38 mem 11.9GB elapsed 28h51m
+[teacher] step 10860/16000 loss 0.4075 (ce 0.1111 dice 0.2964) lr 6.63e-06 gnorm 4.93 mem 11.9GB elapsed 28h53m
+[teacher] step 10880/16000 loss 0.4453 (ce 0.1177 dice 0.3277) lr 6.61e-06 gnorm 2.51 mem 11.9GB elapsed 28h55m
+[teacher] step 10900/16000 loss 0.4001 (ce 0.1067 dice 0.2933) lr 6.58e-06 gnorm 2.82 mem 11.9GB elapsed 28h58m
+[teacher] step 10920/16000 loss 0.4159 (ce 0.0927 dice 0.3232) lr 6.56e-06 gnorm 1.72 mem 11.9GB elapsed 29h00m
+[teacher] step 10940/16000 loss 0.3326 (ce 0.0774 dice 0.2553) lr 6.53e-06 gnorm 8.25 mem 11.9GB elapsed 29h03m
+[teacher] step 10960/16000 loss 0.4387 (ce 0.1146 dice 0.3241) lr 6.50e-06 gnorm 8.69 mem 11.9GB elapsed 29h05m
+[teacher] step 10980/16000 loss 0.3486 (ce 0.0873 dice 0.2614) lr 6.48e-06 gnorm 0.64 mem 11.9GB elapsed 29h07m
+[teacher] step 11000/16000 loss 0.4364 (ce 0.1177 dice 0.3187) lr 6.45e-06 gnorm 4.38 mem 11.9GB elapsed 29h09m
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+  [val] 20/729 images
+  [val] 40/729 images
+  [val] 60/729 images
+  [val] 80/729 images
+  [val] 100/729 images
+  [val] 120/729 images
+  [val] 140/729 images
+  [val] 160/729 images
+  [val] 180/729 images
+  [val] 200/729 images
+  [val] 220/729 images
+  [val] 240/729 images
+  [val] 260/729 images
+  [val] 280/729 images
+  [val] 300/729 images
+  [val] 320/729 images
+  [val] 340/729 images
+  [val] 360/729 images
+  [val] 380/729 images
+  [val] 400/729 images
+  [val] 420/729 images
+  [val] 440/729 images
+  [val] 460/729 images
+  [val] 480/729 images
+  [val] 500/729 images
+  [val] 520/729 images
+  [val] 540/729 images
+  [val] 560/729 images
+  [val] 580/729 images
+  [val] 600/729 images
+  [val] 620/729 images
+  [val] 640/729 images
+  [val] 660/729 images
+  [val] 680/729 images
+  [val] 700/729 images
+  [val] 720/729 images
+[teacher] VAL step 11000: loss 0.0358 mIoU 0.4642 FG mIoU 0.3888
+[teacher] new best FG mIoU 0.3888 -> <PROJECT_ROOT>/outputs/final_v2_teacher/best.pt
+[teacher] step 11020/16000 loss 0.3461 (ce 0.0821 dice 0.2640) lr 6.43e-06 gnorm 1.58 mem 11.9GB elapsed 29h58m
+[teacher] step 11040/16000 loss 0.4051 (ce 0.0974 dice 0.3077) lr 6.40e-06 gnorm 1.69 mem 11.9GB elapsed 30h00m
+[teacher] step 11060/16000 loss 0.4321 (ce 0.1030 dice 0.3291) lr 6.38e-06 gnorm 4.03 mem 11.9GB elapsed 30h02m
+[teacher] step 11080/16000 loss 0.3214 (ce 0.0744 dice 0.2470) lr 6.35e-06 gnorm 2.50 mem 11.9GB elapsed 30h05m
+[teacher] step 11100/16000 loss 0.3508 (ce 0.0860 dice 0.2648) lr 6.32e-06 gnorm 10.27 mem 11.9GB elapsed 30h07m
+[teacher] step 11120/16000 loss 0.4111 (ce 0.1056 dice 0.3055) lr 6.30e-06 gnorm 6.31 mem 11.9GB elapsed 30h09m
+[teacher] step 11140/16000 loss 0.3919 (ce 0.1062 dice 0.2857) lr 6.27e-06 gnorm 2.63 mem 11.9GB elapsed 30h12m
+[teacher] step 11160/16000 loss 0.4272 (ce 0.1096 dice 0.3176) lr 6.25e-06 gnorm 13.55 mem 11.9GB elapsed 30h14m
+[teacher] step 11180/16000 loss 0.4175 (ce 0.1119 dice 0.3057) lr 6.22e-06 gnorm 6.13 mem 11.9GB elapsed 30h16m
+[teacher] step 11200/16000 loss 0.4585 (ce 0.1278 dice 0.3307) lr 6.19e-06 gnorm 2.95 mem 11.9GB elapsed 30h19m
+[teacher] step 11220/16000 loss 0.4020 (ce 0.0996 dice 0.3024) lr 6.17e-06 gnorm 3.32 mem 11.9GB elapsed 30h21m
+[teacher] step 11240/16000 loss 0.3997 (ce 0.1003 dice 0.2994) lr 6.14e-06 gnorm 9.97 mem 11.9GB elapsed 30h24m
+[teacher] step 11260/16000 loss 0.3615 (ce 0.0855 dice 0.2760) lr 6.12e-06 gnorm 3.70 mem 11.9GB elapsed 30h26m
+[teacher] step 11280/16000 loss 0.5025 (ce 0.1271 dice 0.3754) lr 6.09e-06 gnorm 2.76 mem 11.9GB elapsed 30h28m
+[teacher] step 11300/16000 loss 0.4023 (ce 0.1059 dice 0.2964) lr 6.07e-06 gnorm 2.62 mem 11.9GB elapsed 30h30m
+[teacher] step 11320/16000 loss 0.4056 (ce 0.1027 dice 0.3028) lr 6.04e-06 gnorm 5.02 mem 11.9GB elapsed 30h33m
+[teacher] step 11340/16000 loss 0.3916 (ce 0.0976 dice 0.2940) lr 6.01e-06 gnorm 2.91 mem 11.9GB elapsed 30h35m
+[teacher] step 11360/16000 loss 0.3787 (ce 0.0869 dice 0.2918) lr 5.99e-06 gnorm 2.10 mem 11.9GB elapsed 30h38m
+[teacher] step 11380/16000 loss 0.4010 (ce 0.1018 dice 0.2992) lr 5.96e-06 gnorm 1.87 mem 11.9GB elapsed 30h40m
+[teacher] step 11400/16000 loss 0.3462 (ce 0.0761 dice 0.2701) lr 5.94e-06 gnorm 1.26 mem 11.9GB elapsed 30h42m
+[teacher] step 11420/16000 loss 0.5356 (ce 0.1584 dice 0.3772) lr 5.91e-06 gnorm 3.69 mem 11.9GB elapsed 30h45m
+[teacher] step 11440/16000 loss 0.3562 (ce 0.0828 dice 0.2734) lr 5.89e-06 gnorm 0.35 mem 11.9GB elapsed 30h47m
+[teacher] step 11460/16000 loss 0.4737 (ce 0.1242 dice 0.3495) lr 5.86e-06 gnorm 2.26 mem 11.9GB elapsed 30h49m
+[teacher] step 11480/16000 loss 0.3859 (ce 0.0876 dice 0.2983) lr 5.83e-06 gnorm 4.98 mem 11.9GB elapsed 30h52m
+[teacher] step 11500/16000 loss 0.3626 (ce 0.0844 dice 0.2782) lr 5.81e-06 gnorm 2.74 mem 11.9GB elapsed 30h54m
+[teacher] step 11520/16000 loss 0.4019 (ce 0.0969 dice 0.3049) lr 5.78e-06 gnorm 1.50 mem 11.9GB elapsed 30h57m
+[teacher] step 11540/16000 loss 0.4301 (ce 0.1280 dice 0.3022) lr 5.76e-06 gnorm 2.95 mem 11.9GB elapsed 30h59m
+[teacher] step 11560/16000 loss 0.3577 (ce 0.0840 dice 0.2737) lr 5.73e-06 gnorm 2.19 mem 11.9GB elapsed 31h01m
+[teacher] step 11580/16000 loss 0.4018 (ce 0.1063 dice 0.2955) lr 5.70e-06 gnorm 4.88 mem 11.9GB elapsed 31h03m
+[teacher] step 11600/16000 loss 0.4223 (ce 0.1057 dice 0.3165) lr 5.68e-06 gnorm 7.64 mem 11.9GB elapsed 31h06m
+[teacher] step 11620/16000 loss 0.4239 (ce 0.1178 dice 0.3061) lr 5.65e-06 gnorm 4.61 mem 11.9GB elapsed 31h08m
+[teacher] step 11640/16000 loss 0.3789 (ce 0.1139 dice 0.2649) lr 5.63e-06 gnorm 2.54 mem 11.9GB elapsed 31h11m
+[teacher] step 11660/16000 loss 0.4063 (ce 0.0873 dice 0.3191) lr 5.60e-06 gnorm 4.19 mem 11.9GB elapsed 31h13m
+[teacher] step 11680/16000 loss 0.4007 (ce 0.0778 dice 0.3229) lr 5.58e-06 gnorm 5.98 mem 11.9GB elapsed 31h15m
+[teacher] step 11700/16000 loss 0.4168 (ce 0.1145 dice 0.3024) lr 5.55e-06 gnorm 1.10 mem 11.9GB elapsed 31h17m
+[teacher] step 11720/16000 loss 0.3541 (ce 0.0855 dice 0.2685) lr 5.52e-06 gnorm 2.33 mem 11.9GB elapsed 31h20m
+[teacher] step 11740/16000 loss 0.3883 (ce 0.0878 dice 0.3005) lr 5.50e-06 gnorm 2.49 mem 11.9GB elapsed 31h22m
+[teacher] step 11760/16000 loss 0.3551 (ce 0.0750 dice 0.2801) lr 5.47e-06 gnorm 4.06 mem 11.9GB elapsed 31h25m
+[teacher] step 11780/16000 loss 0.3856 (ce 0.1121 dice 0.2735) lr 5.45e-06 gnorm 0.85 mem 11.9GB elapsed 31h27m
+[teacher] step 11800/16000 loss 0.4141 (ce 0.0998 dice 0.3143) lr 5.42e-06 gnorm 3.50 mem 11.9GB elapsed 31h29m
+[teacher] step 11820/16000 loss 0.3662 (ce 0.0859 dice 0.2803) lr 5.39e-06 gnorm 0.83 mem 11.9GB elapsed 31h32m
+[teacher] step 11840/16000 loss 0.3659 (ce 0.0849 dice 0.2810) lr 5.37e-06 gnorm 7.23 mem 11.9GB elapsed 31h34m
+[teacher] step 11860/16000 loss 0.3355 (ce 0.0742 dice 0.2613) lr 5.34e-06 gnorm 5.26 mem 11.9GB elapsed 31h36m
+[teacher] step 11880/16000 loss 0.3887 (ce 0.1049 dice 0.2838) lr 5.32e-06 gnorm 10.60 mem 11.9GB elapsed 31h39m
+[teacher] step 11900/16000 loss 0.3712 (ce 0.0798 dice 0.2914) lr 5.29e-06 gnorm 4.42 mem 11.9GB elapsed 31h41m
+[teacher] step 11920/16000 loss 0.3830 (ce 0.1103 dice 0.2727) lr 5.27e-06 gnorm 2.74 mem 11.9GB elapsed 31h44m
+[teacher] step 11940/16000 loss 0.3541 (ce 0.0830 dice 0.2711) lr 5.24e-06 gnorm 0.86 mem 11.9GB elapsed 31h46m
+[teacher] step 11960/16000 loss 0.3730 (ce 0.0941 dice 0.2790) lr 5.21e-06 gnorm 1.01 mem 11.9GB elapsed 31h48m
+[teacher] step 11980/16000 loss 0.3309 (ce 0.0896 dice 0.2414) lr 5.19e-06 gnorm 1.74 mem 11.9GB elapsed 31h51m
+[teacher] step 12000/16000 loss 0.3729 (ce 0.0841 dice 0.2888) lr 5.16e-06 gnorm 5.90 mem 11.9GB elapsed 31h53m
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+  [val] 20/729 images
+  [val] 40/729 images
+  [val] 60/729 images
+  [val] 80/729 images
+  [val] 100/729 images
+  [val] 120/729 images
+  [val] 140/729 images
+  [val] 160/729 images
+  [val] 180/729 images
+  [val] 200/729 images
+  [val] 220/729 images
+  [val] 240/729 images
+  [val] 260/729 images
+  [val] 280/729 images
+  [val] 300/729 images
+  [val] 320/729 images
+  [val] 340/729 images
+  [val] 360/729 images
+  [val] 380/729 images
+  [val] 400/729 images
+  [val] 420/729 images
+  [val] 440/729 images
+  [val] 460/729 images
+  [val] 480/729 images
+  [val] 500/729 images
+  [val] 520/729 images
+  [val] 540/729 images
+  [val] 560/729 images
+  [val] 580/729 images
+  [val] 600/729 images
+  [val] 620/729 images
+  [val] 640/729 images
+  [val] 660/729 images
+  [val] 680/729 images
+  [val] 700/729 images
+  [val] 720/729 images
+[teacher] VAL step 12000: loss 0.0338 mIoU 0.4697 FG mIoU 0.3951
+[teacher] new best FG mIoU 0.3951 -> <PROJECT_ROOT>/outputs/final_v2_teacher/best.pt
+[teacher] step 12020/16000 loss 0.4204 (ce 0.1090 dice 0.3113) lr 5.14e-06 gnorm 1.53 mem 11.9GB elapsed 32h41m
+[teacher] step 12040/16000 loss 0.3577 (ce 0.0858 dice 0.2718) lr 5.11e-06 gnorm 14.08 mem 11.9GB elapsed 32h43m
+[teacher] step 12060/16000 loss 0.3797 (ce 0.0858 dice 0.2938) lr 5.09e-06 gnorm 1.59 mem 11.9GB elapsed 32h46m
+[teacher] step 12080/16000 loss 0.3942 (ce 0.1015 dice 0.2927) lr 5.06e-06 gnorm 1.71 mem 11.9GB elapsed 32h48m
+[teacher] step 12100/16000 loss 0.3956 (ce 0.1066 dice 0.2890) lr 5.03e-06 gnorm 6.03 mem 11.9GB elapsed 32h50m
+[teacher] step 12120/16000 loss 0.3901 (ce 0.0757 dice 0.3144) lr 5.01e-06 gnorm 1.77 mem 11.9GB elapsed 32h53m
+[teacher] step 12140/16000 loss 0.3962 (ce 0.1051 dice 0.2911) lr 4.98e-06 gnorm 3.33 mem 11.9GB elapsed 32h55m
+[teacher] step 12160/16000 loss 0.3636 (ce 0.1026 dice 0.2611) lr 4.96e-06 gnorm 1.86 mem 11.9GB elapsed 32h57m
+[teacher] step 12180/16000 loss 0.4166 (ce 0.0892 dice 0.3274) lr 4.93e-06 gnorm 15.88 mem 11.9GB elapsed 33h00m
+[teacher] step 12200/16000 loss 0.4011 (ce 0.1077 dice 0.2934) lr 4.90e-06 gnorm 1.24 mem 11.9GB elapsed 33h02m
+[teacher] step 12220/16000 loss 0.3697 (ce 0.0834 dice 0.2864) lr 4.88e-06 gnorm 2.61 mem 11.9GB elapsed 33h05m
+[teacher] step 12240/16000 loss 0.3704 (ce 0.0874 dice 0.2830) lr 4.85e-06 gnorm 1.07 mem 11.9GB elapsed 33h07m
+[teacher] step 12260/16000 loss 0.4004 (ce 0.1150 dice 0.2854) lr 4.83e-06 gnorm 11.45 mem 11.9GB elapsed 33h09m
+[teacher] step 12280/16000 loss 0.3400 (ce 0.0830 dice 0.2570) lr 4.80e-06 gnorm 6.61 mem 11.9GB elapsed 33h11m
+[teacher] step 12300/16000 loss 0.3522 (ce 0.0884 dice 0.2638) lr 4.78e-06 gnorm 1.28 mem 11.9GB elapsed 33h14m
+[teacher] step 12320/16000 loss 0.4116 (ce 0.1054 dice 0.3062) lr 4.75e-06 gnorm 1.69 mem 11.9GB elapsed 33h16m
+[teacher] step 12340/16000 loss 0.4119 (ce 0.0996 dice 0.3123) lr 4.72e-06 gnorm 1.32 mem 11.9GB elapsed 33h19m
+[teacher] step 12360/16000 loss 0.3813 (ce 0.1130 dice 0.2683) lr 4.70e-06 gnorm 1.73 mem 11.9GB elapsed 33h21m
+[teacher] step 12380/16000 loss 0.3643 (ce 0.1016 dice 0.2627) lr 4.67e-06 gnorm 5.73 mem 11.9GB elapsed 33h23m
+[teacher] step 12400/16000 loss 0.3407 (ce 0.0827 dice 0.2579) lr 4.65e-06 gnorm 0.60 mem 11.9GB elapsed 33h26m
+[teacher] step 12420/16000 loss 0.4806 (ce 0.1245 dice 0.3562) lr 4.62e-06 gnorm 3.01 mem 11.9GB elapsed 33h28m
+[teacher] step 12440/16000 loss 0.4041 (ce 0.0970 dice 0.3071) lr 4.59e-06 gnorm 4.68 mem 11.9GB elapsed 33h30m
+[teacher] step 12460/16000 loss 0.3889 (ce 0.1034 dice 0.2855) lr 4.57e-06 gnorm 1.79 mem 11.9GB elapsed 33h33m
+[teacher] step 12480/16000 loss 0.3773 (ce 0.0836 dice 0.2937) lr 4.54e-06 gnorm 3.64 mem 11.9GB elapsed 33h35m
+[teacher] step 12500/16000 loss 0.3655 (ce 0.0910 dice 0.2745) lr 4.52e-06 gnorm 2.80 mem 11.9GB elapsed 33h37m
+[teacher] step 12520/16000 loss 0.3771 (ce 0.0989 dice 0.2782) lr 4.49e-06 gnorm 6.49 mem 11.9GB elapsed 33h40m
+[teacher] step 12540/16000 loss 0.3470 (ce 0.0875 dice 0.2595) lr 4.47e-06 gnorm 3.36 mem 11.9GB elapsed 33h42m
+[teacher] step 12560/16000 loss 0.3591 (ce 0.0907 dice 0.2684) lr 4.44e-06 gnorm 4.65 mem 11.9GB elapsed 33h44m
+[teacher] step 12580/16000 loss 0.3705 (ce 0.0963 dice 0.2742) lr 4.41e-06 gnorm 3.22 mem 11.9GB elapsed 33h47m
+[teacher] step 12600/16000 loss 0.3725 (ce 0.1089 dice 0.2636) lr 4.39e-06 gnorm 7.08 mem 11.9GB elapsed 33h49m
+[teacher] step 12620/16000 loss 0.3993 (ce 0.1080 dice 0.2913) lr 4.36e-06 gnorm 1.91 mem 11.9GB elapsed 33h52m
+[teacher] step 12640/16000 loss 0.3668 (ce 0.0851 dice 0.2817) lr 4.34e-06 gnorm 1.60 mem 11.9GB elapsed 33h54m
+[teacher] step 12660/16000 loss 0.3393 (ce 0.0842 dice 0.2550) lr 4.31e-06 gnorm 17.54 mem 11.9GB elapsed 33h56m
+[teacher] step 12680/16000 loss 0.4445 (ce 0.1145 dice 0.3300) lr 4.29e-06 gnorm 10.49 mem 11.9GB elapsed 33h58m
+[teacher] step 12700/16000 loss 0.4153 (ce 0.1084 dice 0.3069) lr 4.26e-06 gnorm 12.33 mem 11.9GB elapsed 34h01m
+[teacher] step 12720/16000 loss 0.4205 (ce 0.1091 dice 0.3113) lr 4.23e-06 gnorm 10.26 mem 11.9GB elapsed 34h03m
+[teacher] step 12740/16000 loss 0.4010 (ce 0.1117 dice 0.2892) lr 4.21e-06 gnorm 20.85 mem 11.9GB elapsed 34h06m
+[teacher] step 12760/16000 loss 0.3699 (ce 0.1023 dice 0.2676) lr 4.18e-06 gnorm 5.99 mem 11.9GB elapsed 34h08m
+[teacher] step 12780/16000 loss 0.4075 (ce 0.0924 dice 0.3151) lr 4.16e-06 gnorm 1.20 mem 11.9GB elapsed 34h10m
+[teacher] step 12800/16000 loss 0.3509 (ce 0.0825 dice 0.2683) lr 4.13e-06 gnorm 1.54 mem 11.9GB elapsed 34h13m
+[teacher] step 12820/16000 loss 0.3431 (ce 0.0868 dice 0.2563) lr 4.10e-06 gnorm 18.55 mem 11.9GB elapsed 34h15m
+[teacher] step 12840/16000 loss 0.3387 (ce 0.0724 dice 0.2662) lr 4.08e-06 gnorm 1.06 mem 11.9GB elapsed 34h17m
+[teacher] step 12860/16000 loss 0.3389 (ce 0.0855 dice 0.2534) lr 4.05e-06 gnorm 7.94 mem 11.9GB elapsed 34h20m
+[teacher] step 12880/16000 loss 0.3923 (ce 0.0855 dice 0.3068) lr 4.03e-06 gnorm 3.12 mem 11.9GB elapsed 34h22m
+[teacher] step 12900/16000 loss 0.4081 (ce 0.1030 dice 0.3051) lr 4.00e-06 gnorm 4.74 mem 11.9GB elapsed 34h24m
+[teacher] step 12920/16000 loss 0.3857 (ce 0.0803 dice 0.3055) lr 3.98e-06 gnorm 1.64 mem 11.9GB elapsed 34h27m
+[teacher] step 12940/16000 loss 0.3573 (ce 0.0876 dice 0.2697) lr 3.95e-06 gnorm 3.85 mem 11.9GB elapsed 34h29m
+[teacher] step 12960/16000 loss 0.3881 (ce 0.1115 dice 0.2767) lr 3.92e-06 gnorm 2.58 mem 11.9GB elapsed 34h31m
+[teacher] step 12980/16000 loss 0.3794 (ce 0.0983 dice 0.2812) lr 3.90e-06 gnorm 2.51 mem 11.9GB elapsed 34h34m
+[teacher] step 13000/16000 loss 0.3371 (ce 0.0815 dice 0.2555) lr 3.87e-06 gnorm 1.44 mem 11.9GB elapsed 34h36m
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+  [val] 20/729 images
+  [val] 40/729 images
+  [val] 60/729 images
+  [val] 80/729 images
+  [val] 100/729 images
+  [val] 120/729 images
+  [val] 140/729 images
+  [val] 160/729 images
+  [val] 180/729 images
+  [val] 200/729 images
+  [val] 220/729 images
+  [val] 240/729 images
+  [val] 260/729 images
+  [val] 280/729 images
+  [val] 300/729 images
+  [val] 320/729 images
+  [val] 340/729 images
+  [val] 360/729 images
+  [val] 380/729 images
+  [val] 400/729 images
+  [val] 420/729 images
+  [val] 440/729 images
+  [val] 460/729 images
+  [val] 480/729 images
+  [val] 500/729 images
+  [val] 520/729 images
+  [val] 540/729 images
+  [val] 560/729 images
+  [val] 580/729 images
+  [val] 600/729 images
+  [val] 620/729 images
+  [val] 640/729 images
+  [val] 660/729 images
+  [val] 680/729 images
+  [val] 700/729 images
+  [val] 720/729 images
+[teacher] VAL step 13000: loss 0.0344 mIoU 0.4792 FG mIoU 0.4059
+[teacher] new best FG mIoU 0.4059 -> <PROJECT_ROOT>/outputs/final_v2_teacher/best.pt
+[teacher] step 13020/16000 loss 0.3990 (ce 0.1005 dice 0.2984) lr 3.85e-06 gnorm 3.85 mem 11.9GB elapsed 35h24m
+[teacher] step 13040/16000 loss 0.3863 (ce 0.1056 dice 0.2807) lr 3.82e-06 gnorm 3.17 mem 11.9GB elapsed 35h27m
+[teacher] step 13060/16000 loss 0.4258 (ce 0.1096 dice 0.3162) lr 3.79e-06 gnorm 10.14 mem 11.9GB elapsed 35h29m
+[teacher] step 13080/16000 loss 0.3956 (ce 0.0957 dice 0.2998) lr 3.77e-06 gnorm 20.15 mem 11.9GB elapsed 35h31m
+[teacher] step 13100/16000 loss 0.3463 (ce 0.0932 dice 0.2532) lr 3.74e-06 gnorm 12.27 mem 11.9GB elapsed 35h33m
+[teacher] step 13120/16000 loss 0.3659 (ce 0.0986 dice 0.2673) lr 3.72e-06 gnorm 9.03 mem 11.9GB elapsed 35h36m
+[teacher] step 13140/16000 loss 0.3378 (ce 0.0970 dice 0.2408) lr 3.69e-06 gnorm 7.31 mem 11.9GB elapsed 35h38m
+[teacher] step 13160/16000 loss 0.3693 (ce 0.0926 dice 0.2767) lr 3.67e-06 gnorm 12.97 mem 11.9GB elapsed 35h41m
+[teacher] step 13180/16000 loss 0.3233 (ce 0.0797 dice 0.2436) lr 3.64e-06 gnorm 3.12 mem 11.9GB elapsed 35h43m
+[teacher] step 13200/16000 loss 0.3537 (ce 0.0786 dice 0.2751) lr 3.61e-06 gnorm 2.19 mem 11.9GB elapsed 35h45m
+[teacher] step 13220/16000 loss 0.3695 (ce 0.0931 dice 0.2764) lr 3.59e-06 gnorm 7.27 mem 11.9GB elapsed 35h48m
+[teacher] step 13240/16000 loss 0.3789 (ce 0.0962 dice 0.2826) lr 3.56e-06 gnorm 7.39 mem 11.9GB elapsed 35h50m
+[teacher] step 13260/16000 loss 0.4075 (ce 0.1016 dice 0.3058) lr 3.54e-06 gnorm 2.03 mem 11.9GB elapsed 35h52m
+[teacher] step 13280/16000 loss 0.4334 (ce 0.0987 dice 0.3348) lr 3.51e-06 gnorm 4.37 mem 11.9GB elapsed 35h55m
+[teacher] step 13300/16000 loss 0.3464 (ce 0.0825 dice 0.2638) lr 3.49e-06 gnorm 7.26 mem 11.9GB elapsed 35h57m
+[teacher] step 13320/16000 loss 0.3430 (ce 0.0890 dice 0.2540) lr 3.46e-06 gnorm 1.07 mem 11.9GB elapsed 35h59m
+[teacher] step 13340/16000 loss 0.3312 (ce 0.0837 dice 0.2476) lr 3.43e-06 gnorm 1.74 mem 11.9GB elapsed 36h02m
+[teacher] step 13360/16000 loss 0.3505 (ce 0.0792 dice 0.2713) lr 3.41e-06 gnorm 4.45 mem 11.9GB elapsed 36h04m
+[teacher] step 13380/16000 loss 0.3395 (ce 0.0793 dice 0.2602) lr 3.38e-06 gnorm 2.57 mem 11.9GB elapsed 36h06m
+[teacher] step 13400/16000 loss 0.3556 (ce 0.0841 dice 0.2715) lr 3.36e-06 gnorm 3.97 mem 11.9GB elapsed 36h09m
+[teacher] step 13420/16000 loss 0.3864 (ce 0.0979 dice 0.2885) lr 3.33e-06 gnorm 0.78 mem 11.9GB elapsed 36h11m
+[teacher] step 13440/16000 loss 0.3841 (ce 0.1061 dice 0.2779) lr 3.30e-06 gnorm 10.73 mem 11.9GB elapsed 36h14m
+[teacher] step 13460/16000 loss 0.4134 (ce 0.1139 dice 0.2995) lr 3.28e-06 gnorm 2.52 mem 11.9GB elapsed 36h16m
+[teacher] step 13480/16000 loss 0.4151 (ce 0.1157 dice 0.2994) lr 3.25e-06 gnorm 3.91 mem 11.9GB elapsed 36h18m
+[teacher] step 13500/16000 loss 0.3606 (ce 0.0890 dice 0.2715) lr 3.23e-06 gnorm 1.52 mem 11.9GB elapsed 36h20m
+[teacher] step 13520/16000 loss 0.4257 (ce 0.0996 dice 0.3262) lr 3.20e-06 gnorm 1.72 mem 11.9GB elapsed 36h23m
+[teacher] step 13540/16000 loss 0.3694 (ce 0.0783 dice 0.2911) lr 3.18e-06 gnorm 7.85 mem 11.9GB elapsed 36h25m
+[teacher] step 13560/16000 loss 0.3599 (ce 0.0876 dice 0.2723) lr 3.15e-06 gnorm 4.02 mem 11.9GB elapsed 36h28m
+[teacher] step 13580/16000 loss 0.3857 (ce 0.1044 dice 0.2813) lr 3.12e-06 gnorm 1.59 mem 11.9GB elapsed 36h30m
+[teacher] step 13600/16000 loss 0.3942 (ce 0.1112 dice 0.2830) lr 3.10e-06 gnorm 4.24 mem 11.9GB elapsed 36h32m
+[teacher] step 13620/16000 loss 0.3736 (ce 0.0977 dice 0.2759) lr 3.07e-06 gnorm 1.11 mem 11.9GB elapsed 36h35m
+[teacher] step 13640/16000 loss 0.4174 (ce 0.0943 dice 0.3231) lr 3.05e-06 gnorm 1.87 mem 11.9GB elapsed 36h37m
+[teacher] step 13660/16000 loss 0.3743 (ce 0.0967 dice 0.2775) lr 3.02e-06 gnorm 2.00 mem 11.9GB elapsed 36h39m
+[teacher] step 13680/16000 loss 0.4394 (ce 0.1309 dice 0.3085) lr 2.99e-06 gnorm 4.00 mem 11.9GB elapsed 36h42m
+[teacher] step 13700/16000 loss 0.3509 (ce 0.0850 dice 0.2659) lr 2.97e-06 gnorm 30.33 mem 11.9GB elapsed 36h44m
+[teacher] step 13720/16000 loss 0.3899 (ce 0.1125 dice 0.2774) lr 2.94e-06 gnorm 1.68 mem 11.9GB elapsed 36h46m
+[teacher] step 13740/16000 loss 0.3609 (ce 0.0872 dice 0.2737) lr 2.92e-06 gnorm 2.53 mem 11.9GB elapsed 36h49m
+[teacher] step 13760/16000 loss 0.4192 (ce 0.1063 dice 0.3129) lr 2.89e-06 gnorm 2.88 mem 11.9GB elapsed 36h51m
+[teacher] step 13780/16000 loss 0.3874 (ce 0.0938 dice 0.2936) lr 2.87e-06 gnorm 1.39 mem 11.9GB elapsed 36h53m
+[teacher] step 13800/16000 loss 0.3600 (ce 0.0901 dice 0.2699) lr 2.84e-06 gnorm 1.50 mem 11.9GB elapsed 36h56m
+[teacher] step 13820/16000 loss 0.3734 (ce 0.0983 dice 0.2751) lr 2.81e-06 gnorm 9.83 mem 11.9GB elapsed 36h58m
+[teacher] step 13840/16000 loss 0.3728 (ce 0.0955 dice 0.2773) lr 2.79e-06 gnorm 2.51 mem 11.9GB elapsed 37h00m
+[teacher] step 13860/16000 loss 0.3721 (ce 0.0861 dice 0.2861) lr 2.76e-06 gnorm 2.84 mem 11.9GB elapsed 37h03m
+[teacher] step 13880/16000 loss 0.3738 (ce 0.0951 dice 0.2787) lr 2.74e-06 gnorm 3.22 mem 11.9GB elapsed 37h05m
+[teacher] step 13900/16000 loss 0.3689 (ce 0.0887 dice 0.2802) lr 2.71e-06 gnorm 4.46 mem 11.9GB elapsed 37h07m
+[teacher] step 13920/16000 loss 0.4003 (ce 0.0942 dice 0.3061) lr 2.69e-06 gnorm 6.78 mem 11.9GB elapsed 37h10m
+[teacher] step 13940/16000 loss 0.4130 (ce 0.1020 dice 0.3110) lr 2.66e-06 gnorm 1.84 mem 11.9GB elapsed 37h12m
+[teacher] step 13960/16000 loss 0.3921 (ce 0.1062 dice 0.2859) lr 2.63e-06 gnorm 2.02 mem 11.9GB elapsed 37h15m
+[teacher] step 13980/16000 loss 0.4225 (ce 0.1125 dice 0.3100) lr 2.61e-06 gnorm 1.05 mem 11.9GB elapsed 37h17m
+[teacher] step 14000/16000 loss 0.3603 (ce 0.0939 dice 0.2664) lr 2.58e-06 gnorm 4.29 mem 11.9GB elapsed 37h19m
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+  [val] 20/729 images
+  [val] 40/729 images
+  [val] 60/729 images
+  [val] 80/729 images
+  [val] 100/729 images
+  [val] 120/729 images
+  [val] 140/729 images
+  [val] 160/729 images
+  [val] 180/729 images
+  [val] 200/729 images
+  [val] 220/729 images
+  [val] 240/729 images
+  [val] 260/729 images
+  [val] 280/729 images
+  [val] 300/729 images
+  [val] 320/729 images
+  [val] 340/729 images
+  [val] 360/729 images
+  [val] 380/729 images
+  [val] 400/729 images
+  [val] 420/729 images
+  [val] 440/729 images
+  [val] 460/729 images
+  [val] 480/729 images
+  [val] 500/729 images
+  [val] 520/729 images
+  [val] 540/729 images
+  [val] 560/729 images
+  [val] 580/729 images
+  [val] 600/729 images
+  [val] 620/729 images
+  [val] 640/729 images
+  [val] 660/729 images
+  [val] 680/729 images
+  [val] 700/729 images
+  [val] 720/729 images
+[teacher] VAL step 14000: loss 0.0340 mIoU 0.4784 FG mIoU 0.4049
+[teacher] step 14020/16000 loss 0.4132 (ce 0.1045 dice 0.3087) lr 2.56e-06 gnorm 6.02 mem 11.9GB elapsed 38h07m
+[teacher] step 14040/16000 loss 0.3624 (ce 0.0704 dice 0.2920) lr 2.53e-06 gnorm 2.40 mem 11.9GB elapsed 38h09m
+[teacher] step 14060/16000 loss 0.3649 (ce 0.0760 dice 0.2889) lr 2.50e-06 gnorm 1.44 mem 11.9GB elapsed 38h12m
+[teacher] step 14080/16000 loss 0.4363 (ce 0.1265 dice 0.3098) lr 2.48e-06 gnorm 2.53 mem 11.9GB elapsed 38h14m
+[teacher] step 14100/16000 loss 0.3864 (ce 0.1001 dice 0.2863) lr 2.45e-06 gnorm 0.97 mem 11.9GB elapsed 38h16m
+[teacher] step 14120/16000 loss 0.4273 (ce 0.0965 dice 0.3308) lr 2.43e-06 gnorm 5.82 mem 11.9GB elapsed 38h19m
+[teacher] step 14140/16000 loss 0.3226 (ce 0.0642 dice 0.2584) lr 2.40e-06 gnorm 0.89 mem 11.9GB elapsed 38h21m
+[teacher] step 14160/16000 loss 0.3899 (ce 0.1012 dice 0.2886) lr 2.38e-06 gnorm 4.04 mem 11.9GB elapsed 38h23m
+[teacher] step 14180/16000 loss 0.3733 (ce 0.0996 dice 0.2737) lr 2.35e-06 gnorm 0.83 mem 11.9GB elapsed 38h26m
+[teacher] step 14200/16000 loss 0.3554 (ce 0.0853 dice 0.2701) lr 2.32e-06 gnorm 1.69 mem 11.9GB elapsed 38h28m
+[teacher] step 14220/16000 loss 0.3301 (ce 0.0829 dice 0.2472) lr 2.30e-06 gnorm 4.11 mem 11.9GB elapsed 38h31m
+[teacher] step 14240/16000 loss 0.3552 (ce 0.0718 dice 0.2835) lr 2.27e-06 gnorm 2.13 mem 11.9GB elapsed 38h33m
+[teacher] step 14260/16000 loss 0.4315 (ce 0.1053 dice 0.3262) lr 2.25e-06 gnorm 5.27 mem 11.9GB elapsed 38h35m
+[teacher] step 14280/16000 loss 0.3375 (ce 0.0856 dice 0.2519) lr 2.22e-06 gnorm 4.32 mem 11.9GB elapsed 38h37m
+[teacher] step 14300/16000 loss 0.3121 (ce 0.0753 dice 0.2368) lr 2.19e-06 gnorm 1.76 mem 11.9GB elapsed 38h40m
+[teacher] step 14320/16000 loss 0.3801 (ce 0.1062 dice 0.2739) lr 2.17e-06 gnorm 1.98 mem 11.9GB elapsed 38h42m
+[teacher] step 14340/16000 loss 0.3968 (ce 0.0945 dice 0.3023) lr 2.14e-06 gnorm 6.20 mem 11.9GB elapsed 38h45m
+[teacher] step 14360/16000 loss 0.3931 (ce 0.1004 dice 0.2927) lr 2.12e-06 gnorm 1.92 mem 11.9GB elapsed 38h47m
+[teacher] step 14380/16000 loss 0.4273 (ce 0.1116 dice 0.3157) lr 2.09e-06 gnorm 34.69 mem 11.9GB elapsed 38h49m
+[teacher] step 14400/16000 loss 0.3958 (ce 0.0885 dice 0.3073) lr 2.07e-06 gnorm 1.91 mem 11.9GB elapsed 38h52m
+[teacher] step 14420/16000 loss 0.3913 (ce 0.0962 dice 0.2951) lr 2.04e-06 gnorm 0.99 mem 11.9GB elapsed 38h54m
+[teacher] step 14440/16000 loss 0.3602 (ce 0.0898 dice 0.2704) lr 2.01e-06 gnorm 6.06 mem 11.9GB elapsed 38h56m
+[teacher] step 14460/16000 loss 0.4034 (ce 0.0968 dice 0.3066) lr 1.99e-06 gnorm 0.79 mem 11.9GB elapsed 38h59m
+[teacher] step 14480/16000 loss 0.3522 (ce 0.0841 dice 0.2682) lr 1.96e-06 gnorm 6.24 mem 11.9GB elapsed 39h01m
+[teacher] step 14500/16000 loss 0.3419 (ce 0.0901 dice 0.2517) lr 1.94e-06 gnorm 1.01 mem 11.9GB elapsed 39h03m
+[teacher] step 14520/16000 loss 0.3545 (ce 0.0732 dice 0.2813) lr 1.91e-06 gnorm 1.21 mem 11.9GB elapsed 39h06m
+[teacher] step 14540/16000 loss 0.3457 (ce 0.1016 dice 0.2441) lr 1.89e-06 gnorm 1.20 mem 11.9GB elapsed 39h08m
+[teacher] step 14560/16000 loss 0.3143 (ce 0.0658 dice 0.2484) lr 1.86e-06 gnorm 5.93 mem 11.9GB elapsed 39h11m
+[teacher] step 14580/16000 loss 0.3025 (ce 0.0707 dice 0.2318) lr 1.83e-06 gnorm 2.17 mem 11.9GB elapsed 39h13m
+[teacher] step 14600/16000 loss 0.4078 (ce 0.1049 dice 0.3029) lr 1.81e-06 gnorm 1.53 mem 11.9GB elapsed 39h15m
+[teacher] step 14620/16000 loss 0.3483 (ce 0.0964 dice 0.2520) lr 1.78e-06 gnorm 2.41 mem 11.9GB elapsed 39h18m
+[teacher] step 14640/16000 loss 0.3336 (ce 0.0721 dice 0.2616) lr 1.76e-06 gnorm 2.40 mem 11.9GB elapsed 39h20m
+[teacher] step 14660/16000 loss 0.3397 (ce 0.0865 dice 0.2532) lr 1.73e-06 gnorm 2.18 mem 11.9GB elapsed 39h22m
+[teacher] step 14680/16000 loss 0.3651 (ce 0.0894 dice 0.2757) lr 1.70e-06 gnorm 0.81 mem 11.9GB elapsed 39h25m
+[teacher] step 14700/16000 loss 0.2919 (ce 0.0616 dice 0.2303) lr 1.68e-06 gnorm 2.22 mem 11.9GB elapsed 39h27m
+[teacher] step 14720/16000 loss 0.3127 (ce 0.0757 dice 0.2370) lr 1.65e-06 gnorm 0.79 mem 11.9GB elapsed 39h29m
+[teacher] step 14740/16000 loss 0.3292 (ce 0.0867 dice 0.2424) lr 1.63e-06 gnorm 5.05 mem 11.9GB elapsed 39h32m
+[teacher] step 14760/16000 loss 0.3850 (ce 0.0840 dice 0.3010) lr 1.60e-06 gnorm 3.67 mem 11.9GB elapsed 39h34m
+[teacher] step 14780/16000 loss 0.3603 (ce 0.0894 dice 0.2708) lr 1.58e-06 gnorm 3.20 mem 11.9GB elapsed 39h36m
+[teacher] step 14800/16000 loss 0.3585 (ce 0.0883 dice 0.2701) lr 1.55e-06 gnorm 3.58 mem 11.9GB elapsed 39h39m
+[teacher] step 14820/16000 loss 0.3839 (ce 0.1077 dice 0.2763) lr 1.52e-06 gnorm 11.56 mem 11.9GB elapsed 39h41m
+[teacher] step 14840/16000 loss 0.3139 (ce 0.0774 dice 0.2365) lr 1.50e-06 gnorm 2.09 mem 11.9GB elapsed 39h43m
+[teacher] step 14860/16000 loss 0.3918 (ce 0.0882 dice 0.3037) lr 1.47e-06 gnorm 3.98 mem 11.9GB elapsed 39h46m
+[teacher] step 14880/16000 loss 0.3603 (ce 0.0969 dice 0.2634) lr 1.45e-06 gnorm 1.90 mem 11.9GB elapsed 39h48m
+[teacher] step 14900/16000 loss 0.3795 (ce 0.0850 dice 0.2946) lr 1.42e-06 gnorm 2.85 mem 11.9GB elapsed 39h50m
+[teacher] step 14920/16000 loss 0.3670 (ce 0.0947 dice 0.2723) lr 1.39e-06 gnorm 11.23 mem 11.9GB elapsed 39h53m
+[teacher] step 14940/16000 loss 0.4063 (ce 0.1057 dice 0.3006) lr 1.37e-06 gnorm 5.80 mem 11.9GB elapsed 39h55m
+[teacher] step 14960/16000 loss 0.4276 (ce 0.1207 dice 0.3069) lr 1.34e-06 gnorm 1.34 mem 11.9GB elapsed 39h58m
+[teacher] step 14980/16000 loss 0.3302 (ce 0.0792 dice 0.2510) lr 1.32e-06 gnorm 1.18 mem 11.9GB elapsed 40h00m
+[teacher] step 15000/16000 loss 0.3594 (ce 0.0886 dice 0.2708) lr 1.29e-06 gnorm 9.78 mem 11.9GB elapsed 40h02m
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+  [val] 20/729 images
+  [val] 40/729 images
+  [val] 60/729 images
+  [val] 80/729 images
+  [val] 100/729 images
+  [val] 120/729 images
+  [val] 140/729 images
+  [val] 160/729 images
+  [val] 180/729 images
+  [val] 200/729 images
+  [val] 220/729 images
+  [val] 240/729 images
+  [val] 260/729 images
+  [val] 280/729 images
+  [val] 300/729 images
+  [val] 320/729 images
+  [val] 340/729 images
+  [val] 360/729 images
+  [val] 380/729 images
+  [val] 400/729 images
+  [val] 420/729 images
+  [val] 440/729 images
+  [val] 460/729 images
+  [val] 480/729 images
+  [val] 500/729 images
+  [val] 520/729 images
+  [val] 540/729 images
+  [val] 560/729 images
+  [val] 580/729 images
+  [val] 600/729 images
+  [val] 620/729 images
+  [val] 640/729 images
+  [val] 660/729 images
+  [val] 680/729 images
+  [val] 700/729 images
+  [val] 720/729 images
+[teacher] VAL step 15000: loss 0.0346 mIoU 0.4857 FG mIoU 0.4133
+[teacher] new best FG mIoU 0.4133 -> <PROJECT_ROOT>/outputs/final_v2_teacher/best.pt
+[teacher] step 15020/16000 loss 0.3731 (ce 0.0722 dice 0.3009) lr 1.27e-06 gnorm 1.00 mem 11.9GB elapsed 40h50m
+[teacher] step 15040/16000 loss 0.3335 (ce 0.0789 dice 0.2546) lr 1.24e-06 gnorm 8.33 mem 11.9GB elapsed 40h53m
+[teacher] step 15060/16000 loss 0.3544 (ce 0.0751 dice 0.2793) lr 1.21e-06 gnorm 3.29 mem 11.9GB elapsed 40h55m
+[teacher] step 15080/16000 loss 0.3546 (ce 0.0755 dice 0.2790) lr 1.19e-06 gnorm 2.53 mem 11.9GB elapsed 40h57m
+[teacher] step 15100/16000 loss 0.3763 (ce 0.0982 dice 0.2781) lr 1.16e-06 gnorm 1.82 mem 11.9GB elapsed 41h00m
+[teacher] step 15120/16000 loss 0.3533 (ce 0.0967 dice 0.2566) lr 1.14e-06 gnorm 7.83 mem 11.9GB elapsed 41h02m
+[teacher] step 15140/16000 loss 0.4126 (ce 0.1097 dice 0.3029) lr 1.11e-06 gnorm 6.39 mem 11.9GB elapsed 41h04m
+[teacher] step 15160/16000 loss 0.3755 (ce 0.0892 dice 0.2863) lr 1.09e-06 gnorm 1.75 mem 11.9GB elapsed 41h07m
+[teacher] step 15180/16000 loss 0.3778 (ce 0.0895 dice 0.2883) lr 1.06e-06 gnorm 2.29 mem 11.9GB elapsed 41h09m
+[teacher] step 15200/16000 loss 0.3942 (ce 0.1023 dice 0.2919) lr 1.03e-06 gnorm 2.87 mem 11.9GB elapsed 41h11m
+[teacher] step 15220/16000 loss 0.3468 (ce 0.0923 dice 0.2545) lr 1.01e-06 gnorm 3.66 mem 11.9GB elapsed 41h14m
+[teacher] step 15240/16000 loss 0.3290 (ce 0.0759 dice 0.2531) lr 9.82e-07 gnorm 4.03 mem 11.9GB elapsed 41h16m
+[teacher] step 15260/16000 loss 0.3958 (ce 0.0857 dice 0.3101) lr 9.56e-07 gnorm 4.42 mem 11.9GB elapsed 41h18m
+[teacher] step 15280/16000 loss 0.3832 (ce 0.1033 dice 0.2799) lr 9.30e-07 gnorm 2.60 mem 11.9GB elapsed 41h21m
+[teacher] step 15300/16000 loss 0.3031 (ce 0.0723 dice 0.2307) lr 9.05e-07 gnorm 3.88 mem 11.9GB elapsed 41h23m
+[teacher] step 15320/16000 loss 0.4168 (ce 0.1155 dice 0.3013) lr 8.79e-07 gnorm 2.45 mem 11.9GB elapsed 41h26m
+[teacher] step 15340/16000 loss 0.3866 (ce 0.0918 dice 0.2948) lr 8.53e-07 gnorm 10.53 mem 11.9GB elapsed 41h28m
+[teacher] step 15360/16000 loss 0.3705 (ce 0.0804 dice 0.2901) lr 8.27e-07 gnorm 8.37 mem 11.9GB elapsed 41h30m
+[teacher] step 15380/16000 loss 0.3621 (ce 0.0975 dice 0.2646) lr 8.01e-07 gnorm 1.04 mem 11.9GB elapsed 41h33m
+[teacher] step 15400/16000 loss 0.3884 (ce 0.0878 dice 0.3006) lr 7.75e-07 gnorm 3.87 mem 11.9GB elapsed 41h35m
+[teacher] step 15420/16000 loss 0.3657 (ce 0.0867 dice 0.2790) lr 7.50e-07 gnorm 8.22 mem 11.9GB elapsed 41h37m
+[teacher] step 15440/16000 loss 0.3323 (ce 0.0702 dice 0.2621) lr 7.24e-07 gnorm 17.49 mem 11.9GB elapsed 41h40m
+[teacher] step 15460/16000 loss 0.3565 (ce 0.0905 dice 0.2659) lr 6.98e-07 gnorm 3.52 mem 11.9GB elapsed 41h42m
+[teacher] step 15480/16000 loss 0.3444 (ce 0.0879 dice 0.2565) lr 6.72e-07 gnorm 1.91 mem 11.9GB elapsed 41h44m
+[teacher] step 15500/16000 loss 0.3964 (ce 0.1026 dice 0.2938) lr 6.46e-07 gnorm 1.85 mem 11.9GB elapsed 41h47m
+[teacher] step 15520/16000 loss 0.2765 (ce 0.0644 dice 0.2121) lr 6.21e-07 gnorm 1.56 mem 11.9GB elapsed 41h49m
+[teacher] step 15540/16000 loss 0.4160 (ce 0.1232 dice 0.2928) lr 5.95e-07 gnorm 3.85 mem 11.9GB elapsed 41h51m
+[teacher] step 15560/16000 loss 0.3641 (ce 0.0854 dice 0.2787) lr 5.69e-07 gnorm 4.73 mem 11.9GB elapsed 41h54m
+[teacher] step 15580/16000 loss 0.3659 (ce 0.0846 dice 0.2813) lr 5.43e-07 gnorm 13.54 mem 11.9GB elapsed 41h56m
+[teacher] step 15600/16000 loss 0.4198 (ce 0.1196 dice 0.3002) lr 5.17e-07 gnorm 2.87 mem 11.9GB elapsed 41h58m
+[teacher] step 15620/16000 loss 0.4148 (ce 0.1031 dice 0.3117) lr 4.92e-07 gnorm 6.62 mem 11.9GB elapsed 42h01m
+[teacher] step 15640/16000 loss 0.3786 (ce 0.0945 dice 0.2841) lr 4.66e-07 gnorm 9.88 mem 11.9GB elapsed 42h03m
+[teacher] step 15660/16000 loss 0.3427 (ce 0.0844 dice 0.2583) lr 4.40e-07 gnorm 5.23 mem 11.9GB elapsed 42h05m
+[teacher] step 15680/16000 loss 0.3837 (ce 0.0995 dice 0.2842) lr 4.14e-07 gnorm 1.74 mem 11.9GB elapsed 42h08m
+[teacher] step 15700/16000 loss 0.4095 (ce 0.1079 dice 0.3016) lr 3.88e-07 gnorm 3.82 mem 11.9GB elapsed 42h10m
+[teacher] step 15720/16000 loss 0.3558 (ce 0.0647 dice 0.2911) lr 3.63e-07 gnorm 2.89 mem 11.9GB elapsed 42h13m
+[teacher] step 15740/16000 loss 0.4238 (ce 0.0985 dice 0.3253) lr 3.37e-07 gnorm 7.95 mem 11.9GB elapsed 42h15m
+[teacher] step 15760/16000 loss 0.3014 (ce 0.0697 dice 0.2317) lr 3.11e-07 gnorm 2.06 mem 11.9GB elapsed 42h17m
+[teacher] step 15780/16000 loss 0.3595 (ce 0.0848 dice 0.2747) lr 2.85e-07 gnorm 1.06 mem 11.9GB elapsed 42h20m
+[teacher] step 15800/16000 loss 0.3418 (ce 0.0710 dice 0.2708) lr 2.59e-07 gnorm 2.26 mem 11.9GB elapsed 42h22m
+[teacher] step 15820/16000 loss 0.3701 (ce 0.0972 dice 0.2729) lr 2.34e-07 gnorm 1.93 mem 11.9GB elapsed 42h24m
+[teacher] step 15840/16000 loss 0.3277 (ce 0.0852 dice 0.2425) lr 2.08e-07 gnorm 1.06 mem 11.9GB elapsed 42h27m
+[teacher] step 15860/16000 loss 0.3738 (ce 0.0779 dice 0.2959) lr 1.82e-07 gnorm 2.65 mem 11.9GB elapsed 42h29m
+[teacher] step 15880/16000 loss 0.3155 (ce 0.0745 dice 0.2409) lr 1.56e-07 gnorm 0.98 mem 11.9GB elapsed 42h31m
+[teacher] step 15900/16000 loss 0.3697 (ce 0.0746 dice 0.2951) lr 1.30e-07 gnorm 4.55 mem 11.9GB elapsed 42h34m
+[teacher] step 15920/16000 loss 0.3816 (ce 0.0952 dice 0.2864) lr 1.05e-07 gnorm 1.67 mem 11.9GB elapsed 42h36m
+[teacher] step 15940/16000 loss 0.3151 (ce 0.0866 dice 0.2285) lr 7.87e-08 gnorm 0.50 mem 11.9GB elapsed 42h38m
+[teacher] step 15960/16000 loss 0.4013 (ce 0.1168 dice 0.2845) lr 5.29e-08 gnorm 1.96 mem 11.9GB elapsed 42h41m
+[teacher] step 15980/16000 loss 0.3762 (ce 0.0990 dice 0.2771) lr 2.71e-08 gnorm 2.15 mem 11.9GB elapsed 42h43m
+[teacher] step 16000/16000 loss 0.3449 (ce 0.0830 dice 0.2620) lr 1.29e-09 gnorm 2.15 mem 11.9GB elapsed 42h45m
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+  [val] 20/729 images
+  [val] 40/729 images
+  [val] 60/729 images
+  [val] 80/729 images
+  [val] 100/729 images
+  [val] 120/729 images
+  [val] 140/729 images
+  [val] 160/729 images
+  [val] 180/729 images
+  [val] 200/729 images
+  [val] 220/729 images
+  [val] 240/729 images
+  [val] 260/729 images
+  [val] 280/729 images
+  [val] 300/729 images
+  [val] 320/729 images
+  [val] 340/729 images
+  [val] 360/729 images
+  [val] 380/729 images
+  [val] 400/729 images
+  [val] 420/729 images
+  [val] 440/729 images
+  [val] 460/729 images
+  [val] 480/729 images
+  [val] 500/729 images
+  [val] 520/729 images
+  [val] 540/729 images
+  [val] 560/729 images
+  [val] 580/729 images
+  [val] 600/729 images
+  [val] 620/729 images
+  [val] 640/729 images
+  [val] 660/729 images
+  [val] 680/729 images
+  [val] 700/729 images
+  [val] 720/729 images
+[teacher] VAL step 16000: loss 0.0346 mIoU 0.4861 FG mIoU 0.4138
+[teacher] new best FG mIoU 0.4138 -> <PROJECT_ROOT>/outputs/final_v2_teacher/best.pt
+Done. latest: <PROJECT_ROOT>/outputs/final_v2_teacher/latest.pt  best: <PROJECT_ROOT>/outputs/final_v2_teacher/best.pt (FG mIoU 0.4138)
+===== exit 0

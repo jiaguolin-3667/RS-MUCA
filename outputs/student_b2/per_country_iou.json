@@ -1,0 +1,73 @@
+{
+  "model": "Student (SegFormer-B2, RS-MUCA-adapted)",
+  "rows": [
+    {
+      "Country": "DEU",
+      "guardrail": 0.5429513113015849,
+      "double_guardrail": 0.3849885443462006,
+      "jersey_barrier": 0.27786788483676783,
+      "wall_flat": 0.23114981238912538,
+      "tunnel_wall": null,
+      "overpass_fence": 0.47609437007296396,
+      "unknown_barrier": 0.12331257022940323,
+      "Foreground mIoU": 0.3393940821960076
+    },
+    {
+      "Country": "AUT",
+      "guardrail": 0.482184394874484,
+      "double_guardrail": 0.1503279612975989,
+      "jersey_barrier": 0.480922873343246,
+      "wall_flat": 0.15141782046484553,
+      "tunnel_wall": null,
+      "overpass_fence": 0.4044456937976684,
+      "unknown_barrier": 0.020667520507425364,
+      "Foreground mIoU": 0.2816610440475447
+    },
+    {
+      "Country": "BEL",
+      "guardrail": 0.4641767270336659,
+      "double_guardrail": 0.3358330321647994,
+      "jersey_barrier": 0.3750755682734161,
+      "wall_flat": 0.0003755054881571346,
+      "tunnel_wall": null,
+      "overpass_fence": 0.3869526329380153,
+      "unknown_barrier": 0.10586964350018005,
+      "Foreground mIoU": 0.27804718489970565
+    },
+    {
+      "Country": "FRA",
+      "guardrail": 0.49219936652416274,
+      "double_guardrail": 0.543988393882609,
+      "jersey_barrier": 0.38180373500077763,
+      "wall_flat": 0.0816718614276225,
+      "tunnel_wall": null,
+      "overpass_fence": 0.34398916875287383,
+      "unknown_barrier": 0.10552888634138187,
+      "Foreground mIoU": 0.3248635686549046
+    },
+    {
+      "Country": "NLD",
+      "guardrail": 0.6124846951011701,
+      "double_guardrail": 0.42681839345323114,
+      "jersey_barrier": 0.0,
+      "wall_flat": 0.01885745633174162,
+      "tunnel_wall": null,
+      "overpass_fence": 0.38186566700127034,
+      "unknown_barrier": 0.047861795525346924,
+      "Foreground mIoU": 0.24798133456879334
+    },
+    {
+      "Country": "Overall",
+      "guardrail": 0.5276463990875045,
+      "double_guardrail": 0.4036405589027048,
+      "jersey_barrier": 0.3602264790919836,
+      "wall_flat": 0.15873616114688177,
+      "tunnel_wall": null,
+      "overpass_fence": 0.43004331592417183,
+      "unknown_barrier": 0.10612416918962708,
+      "Foreground mIoU": 0.33106951389047895
+    }
+  ],
+  "note": "IoU per class on the evaluation set. N/A: class absent from the ground truth of that country. Overall: computed from the aggregated confusion matrix of all countries. Background excluded from columns and from Foreground mIoU.",
+  "banner": null
+}

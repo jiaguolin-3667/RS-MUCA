@@ -1,0 +1,75 @@
+
+===== 2026-11-25 09:13:04 $ <PROJECT_ROOT>/.venv-final/bin/python -m pytest -q tests/test_final_model.py tests/test_ctsa.py tests/test_benchmark.py tests/test_metrics.py tests/test_palette.py tests/test_splits.py tests/test_v2.py
+[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m.[0m[32m                           [100%][0m
+[32m[32m[1m46 passed[0m[32m in 438.31s (0:07:18)[0m[0m
+===== exit 0
+
+===== 2026-11-25 09:20:24 $ <PROJECT_ROOT>/.venv-final/bin/python scripts/train_teacher.py --config configs/final_v2_teacher.yaml --max-steps 1 --no-val --set paths.output_dir=final_v2_preflight/teacher train.log_interval=1 train.ckpt_interval=1 train.num_workers=2
+early stopping: patience 5000 updates, min_delta 0.002, not before step 10000
+Teacher DINOv3-VITL16 | 1 steps | crop 1024 | batch 2x2 | class weights [ 1. 10. 10. 10. 10. 10. 10. 10.]
+[teacher] step 1/1 loss 2.8016 (ce 1.8132 dice 0.9884) lr 4.00e-08 gnorm 8.11 mem 11.9GB elapsed 0m15s
+Done. latest: <PROJECT_ROOT>/outputs/final_v2_preflight/teacher/latest.pt  best: <PROJECT_ROOT>/outputs/final_v2_preflight/teacher/best.pt (FG mIoU -1.0000)
+===== exit 0
+
+===== 2026-11-25 09:21:01 $ <PROJECT_ROOT>/.venv-final/bin/python scripts/train_teacher.py --config configs/final_v2_teacher.yaml --max-steps 2 --no-val --resume --set paths.output_dir=final_v2_preflight/teacher train.log_interval=1 train.ckpt_interval=1 train.num_workers=2
+Resumed from step 1 (best val FG mIoU -1.0000)
+early stopping: patience 5000 updates, min_delta 0.002, not before step 10000
+Teacher DINOv3-VITL16 | 2 steps | crop 1024 | batch 2x2 | class weights [ 1. 10. 10. 10. 10. 10. 10. 10.]
+[teacher] step 2/2 loss 2.8600 (ce 1.8781 dice 0.9819) lr 8.00e-08 gnorm 7.74 mem 12.2GB elapsed 0m15s
+Done. latest: <PROJECT_ROOT>/outputs/final_v2_preflight/teacher/latest.pt  best: <PROJECT_ROOT>/outputs/final_v2_preflight/teacher/best.pt (FG mIoU -1.0000)
+===== exit 0
+
+===== 2026-11-25 09:21:44 $ <PROJECT_ROOT>/.venv-final/bin/python scripts/train_teacher.py --config configs/final_v2_teacher.yaml --max-steps 4 --set paths.output_dir=final_v2_preflight/teacher_es train.val_interval=1 eval.val_max_images=2 train.early_stopping.patience_steps=2 train.early_stopping.min_delta=1.0 train.early_stopping.min_steps=0 train.log_interval=1 train.ckpt_interval=1 train.num_workers=2
+early stopping: patience 2 updates, min_delta 1.0, not before step 0
+Teacher DINOv3-VITL16 | 4 steps | crop 1024 | batch 2x2 | class weights [ 1. 10. 10. 10. 10. 10. 10. 10.]
+[teacher] step 1/4 loss 2.7853 (ce 1.8030 dice 0.9823) lr 4.00e-08 gnorm 8.70 mem 11.9GB elapsed 0m15s
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+[teacher] VAL step 1: loss 1.9377 mIoU 0.2719 FG mIoU 0.0004
+[teacher] new best FG mIoU 0.0004 -> <PROJECT_ROOT>/outputs/final_v2_preflight/teacher_es/best.pt
+[teacher] step 2/4 loss 2.7622 (ce 1.7711 dice 0.9912) lr 8.00e-08 gnorm 8.51 mem 11.9GB elapsed 0m47s
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+[teacher] VAL step 2: loss 1.9282 mIoU 0.2728 FG mIoU 0.0004
+[teacher] step 3/4 loss 2.7967 (ce 1.8118 dice 0.9849) lr 1.20e-07 gnorm 8.30 mem 11.9GB elapsed 1m20s
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+<PROJECT_ROOT>/rsmuca/data.py:77: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at ../torch/csrc/utils/tensor_numpy.cpp:206.)
+  t = torch.from_numpy(np.ascontiguousarray(img)).permute(2, 0, 1).float().div_(255.0)
+[teacher] VAL step 3: loss 1.9171 mIoU 0.2774 FG mIoU 0.0004
+[teacher] EARLY STOP at step 3: no FG-mIoU gain > 1.0 since step 1 (patience 2); best 0.0004
+Done. latest: <PROJECT_ROOT>/outputs/final_v2_preflight/teacher_es/latest.pt  best: <PROJECT_ROOT>/outputs/final_v2_preflight/teacher_es/best.pt (FG mIoU 0.0004)
+===== exit 0
+
+===== 2026-11-25 09:23:54 $ <PROJECT_ROOT>/.venv-final/bin/python scripts/train_teacher.py --config configs/final_v2_teacher.yaml --max-steps 4 --resume --set paths.output_dir=final_v2_preflight/teacher_es train.val_interval=1 eval.val_max_images=2 train.early_stopping.patience_steps=2 train.early_stopping.min_delta=1.0 train.early_stopping.min_steps=0 train.log_interval=1 train.ckpt_interval=1 train.num_workers=2
+Resumed from step 3 (best val FG mIoU 0.0004)
+early stopping: patience 2 updates, min_delta 1.0, not before step 0
+[teacher] early-stopping criterion already met at step 3 (last significant improvement at step 1); nothing to do.
+Teacher DINOv3-VITL16 | 3 steps | crop 1024 | batch 2x2 | class weights [ 1. 10. 10. 10. 10. 10. 10. 10.]
+Done. latest: <PROJECT_ROOT>/outputs/final_v2_preflight/teacher_es/latest.pt  best: <PROJECT_ROOT>/outputs/final_v2_preflight/teacher_es/best.pt (FG mIoU 0.0004)
+===== exit 0
+
+===== 2026-11-25 09:24:04 $ <PROJECT_ROOT>/.venv-final/bin/python scripts/train_student.py --config configs/final_v2_student.yaml --max-steps 1 --no-val --set paths.output_dir=final_v2_preflight/student teacher.checkpoint=final_v2_preflight/teacher/latest.pt train.log_interval=1 train.ckpt_interval=1 train.num_workers=2
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at <PROJECT_ROOT>/pretrained/mit-b3 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Loaded frozen Teacher from <PROJECT_ROOT>/outputs/final_v2_preflight/teacher/latest.pt (step 2, val FG mIoU -1.0)
+early stopping: patience 5000 updates, min_delta 0.002, not before step 10000
+Student SegFormer-B3 <- frozen Teacher DINOv3-VITL16 | 1 steps | crop 1024 | batch L1+U2 x2 | EMA True
+[student] step 1/1 loss 5.4732 | sup 3.385 pseudo 0.000 kd 0.087 feat 2.002 cons 0.0000 msuc 0.0000 ctsa 0.000 | λ 0.020 conf 0.00 lr 1.20e-07 mem 12.0GB 0m32s
+Done. latest: <PROJECT_ROOT>/outputs/final_v2_preflight/student/latest.pt  best: <PROJECT_ROOT>/outputs/final_v2_preflight/student/best.pt (FG mIoU -1.0000)
+===== exit 0
+
+===== 2026-11-25 09:24:50 $ <PROJECT_ROOT>/.venv-final/bin/python scripts/train_student.py --config configs/final_v2_student.yaml --max-steps 2 --no-val --resume --set paths.output_dir=final_v2_preflight/student teacher.checkpoint=final_v2_preflight/teacher/latest.pt train.log_interval=1 train.ckpt_interval=1 train.num_workers=2
+Some weights of SegformerForSemanticSegmentation were not initialized from the model checkpoint at <PROJECT_ROOT>/pretrained/mit-b3 and are newly initialized: ['decode_head.batch_norm.bias', 'decode_head.batch_norm.num_batches_tracked', 'decode_head.batch_norm.running_mean', 'decode_head.batch_norm.running_var', 'decode_head.batch_norm.weight', 'decode_head.classifier.bias', 'decode_head.classifier.weight', 'decode_head.linear_c.0.proj.bias', 'decode_head.linear_c.0.proj.weight', 'decode_head.linear_c.1.proj.bias', 'decode_head.linear_c.1.proj.weight', 'decode_head.linear_c.2.proj.bias', 'decode_head.linear_c.2.proj.weight', 'decode_head.linear_c.3.proj.bias', 'decode_head.linear_c.3.proj.weight', 'decode_head.linear_fuse.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+Loaded frozen Teacher from <PROJECT_ROOT>/outputs/final_v2_preflight/teacher/latest.pt (step 2, val FG mIoU -1.0)
+Resumed from step 1 (best val FG mIoU -1.0000)
+early stopping: patience 5000 updates, min_delta 0.002, not before step 10000
+Student SegFormer-B3 <- frozen Teacher DINOv3-VITL16 | 2 steps | crop 1024 | batch L1+U2 x2 | EMA True
+[student] step 2/2 loss 5.4410 | sup 3.350 pseudo 0.000 kd 0.089 feat 2.001 cons 0.0000 msuc 0.0000 ctsa 0.000 | λ 3.000 conf 0.00 lr 2.40e-07 mem 12.4GB 0m32s
+Done. latest: <PROJECT_ROOT>/outputs/final_v2_preflight/student/latest.pt  best: <PROJECT_ROOT>/outputs/final_v2_preflight/student/best.pt (FG mIoU -1.0000)
+===== exit 0

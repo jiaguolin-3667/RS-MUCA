@@ -1,0 +1,55 @@
+
+===== 2026-11-25 09:12:34 $ <PROJECT_ROOT>/.venv-final/bin/python scripts/check_final_v2_ready.py
+== palette / configs
+  OK   palette verified (8 classes)
+  OK   Teacher and Student use the same split
+  OK   V2 output dirs (final_v2_teacher, final_v2_student) differ from V1 dirs
+  OK   Student distils from the V2 Teacher (final_v2_teacher/best.pt)
+  OK   teacher initialised from original pretrained weights (pretrained_weights/dinov3-vitl16-pretrain-lvd1689m), not a trained checkpoint
+  OK   student initialised from original pretrained weights (pretrained/mit-b3), not a trained checkpoint
+  OK   early stopping enabled with patience >= 4 validations
+== V1 splits preserved
+  OK   labeled.csv byte-identical to <PROJECT_ROOT>/splits_full/labeled.csv
+  OK   val.csv byte-identical to <PROJECT_ROOT>/splits_full/val.csv
+  OK   test.csv byte-identical to <PROJECT_ROOT>/splits_full/test.csv
+  OK   train_mask_stats.csv byte-identical to <PROJECT_ROOT>/splits_full/train_mask_stats.csv
+  OK   <PROJECT_ROOT>/splits_full_v2/labeled.csv exists
+  OK   <PROJECT_ROOT>/splits_full_v2/unlabeled.csv exists
+  OK   <PROJECT_ROOT>/splits_full_v2/val.csv exists
+  OK   <PROJECT_ROOT>/splits_full_v2/test.csv exists
+  OK   unlabeled.csv has no mask column
+  OK   all 3237 V1 unlabeled tiles kept in the V2 pool
+  OK   all 2228 new unlabeled tiles come from <PROJECT_ROOT>/fulldata_v2_new
+  OK   new-data report agrees (2228 accepted)
+== files
+  OK   all manifest files exist (0 missing)
+  OK   all images/masks are 2048x2048 (0 wrong)
+  OK   files only under <PROJECT_ROOT>/fulldata/data (+ new unlabeled under <PROJECT_ROOT>/fulldata_v2_new) (0 outside)
+  OK   labeled: all 5 V1 countries present {'DEU': 419, 'AUT': 97, 'BEL': 90, 'FRA': 124, 'NLD': 79}
+  OK   unlabeled: all 5 V1 countries present {'DEU': 1820, 'AUT': 468, 'BEL': 424, 'FRA': 571, 'NLD': 391, 'CHE': 185, 'DNK': 396, 'ESP': 62, 'FIN': 218, 'GBR': 601, 'IRL': 20, 'ITA': 111, 'PRT': 100, 'SWE': 98}
+  OK   val: all 5 V1 countries present {'DEU': 377, 'AUT': 88, 'BEL': 80, 'FRA': 113, 'NLD': 71}
+  OK   test: all 5 V1 countries present {'DEU': 428, 'AUT': 104, 'BEL': 82, 'FRA': 162, 'NLD': 81}
+       labeled share of training tiles: 809/6274 = 0.129 (V1 0.200; not enforced)
+== leakage (global z17 coordinates)
+  OK   no tile in both labeled and unlabeled
+  OK   no tile in both labeled and val
+  OK   no tile in both labeled and test
+  OK   no tile in both unlabeled and val
+  OK   no tile in both unlabeled and test
+  OK   no tile in both val and test
+  OK   no duplicate coordinates inside the unlabeled pool (0)
+  OK   no val tile is 8-adjacent to a training tile (0 contacts)
+  OK   val spatial groups disjoint from training groups
+  OK   no new tile is 8-adjacent to a test tile (0 contacts)
+== pretrained weights
+  OK   teacher: facebook/dinov3-vitl16-pretrain-lvd1689m@meta-release model.safetensors sha256 verified
+  OK   teacher: facebook/dinov3-vitl16-pretrain-lvd1689m@meta-release ../dinov3_vitl16_pretrain_lvd1689m-8aa4cbdd.pth sha256 verified
+  OK   student: nvidia/mit-b3@0e0522cf0515 pytorch_model.bin sha256 verified
+  OK   student: nvidia/mit-b3@0e0522cf0515 model.safetensors sha256 verified
+== GPU
+  OK   CUDA available
+       {'name': 'Tesla T4', 'total_GB': 15.642329088, 'free_GB': 15.534391296}
+  OK   no other GPU process ([])
+
+READY: 0 failed check(s)
+===== exit 0

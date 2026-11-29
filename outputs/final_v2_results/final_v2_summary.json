@@ -1,0 +1,169 @@
+{
+ "teacher": {
+  "best_step": 16000,
+  "best_val_fg_miou": 0.41375498052041276,
+  "last_step": 16000,
+  "scheduled_steps": 16000,
+  "early_stopped": false,
+  "early_stop": null,
+  "time": "2026-11-27 04:57:30"
+ },
+ "student": {
+  "best_step": 15500,
+  "best_val_fg_miou": 0.31433316815361634,
+  "last_step": 16000,
+  "scheduled_steps": 16000,
+  "early_stopped": false,
+  "early_stop": null,
+  "time": "2026-11-29 06:42:38"
+ },
+ "data": {
+  "new_image_files": 2307,
+  "accepted_new_tiles": 2228,
+  "exclusion_reasons_first": {
+   "same_tile_as_v1_unlabeled": 35,
+   "same_tile_as_v1_labeled": 10,
+   "same_tile_as_v1_test": 13,
+   "same_z13_block_as_test": 13,
+   "blank_or_nodata": 1,
+   "in_val_spatial_group": 5,
+   "same_tile_as_v1_val": 1,
+   "adjacent_to_test": 1
+  },
+  "v2_unlabeled_total": 5465,
+  "v2_labeled": 809,
+  "v2_val": 729,
+  "v2_test": 857,
+  "v2_labeled_share_of_train": 0.12894485176920625
+ },
+ "test_full_857": {
+  "Teacher DINOv3 ViT-L/16 (final V2)": {
+   "mIoU": 0.4914,
+   "FG mIoU": 0.4199,
+   "pixel acc": 0.9907
+  },
+  "Student SegFormer-B3 (final V2)": {
+   "mIoU": 0.4206,
+   "FG mIoU": 0.3393,
+   "pixel acc": 0.9884
+  }
+ },
+ "per_country_fg_miou_full_857": {
+  "Teacher DINOv3 ViT-L/16 (final V2)": {
+   "DEU": 0.4768,
+   "AUT": 0.4817,
+   "BEL": 0.3965,
+   "FRA": 0.4001,
+   "NLD": 0.4612,
+   "Overall": 0.4199
+  },
+  "Student SegFormer-B3 (final V2)": {
+   "DEU": 0.3994,
+   "AUT": 0.3519,
+   "BEL": 0.2895,
+   "FRA": 0.3107,
+   "NLD": 0.3732,
+   "Overall": 0.3393
+  }
+ },
+ "test_previous_214": {
+  "Teacher SegFormer-B5 (previous)": {
+   "mIoU": 0.4126,
+   "FG mIoU": 0.3164,
+   "pixel acc": 0.9879
+  },
+  "Student SegFormer-B0 (previous)": {
+   "mIoU": 0.3663,
+   "FG mIoU": 0.2628,
+   "pixel acc": 0.9852
+  },
+  "Student SegFormer-B2 (previous)": {
+   "mIoU": 0.4251,
+   "FG mIoU": 0.3311,
+   "pixel acc": 0.9875
+  },
+  "Teacher DINOv3 ViT-L/16 (final V2)": {
+   "mIoU": 0.5408,
+   "FG mIoU": 0.4657,
+   "pixel acc": 0.99
+  },
+  "Student SegFormer-B3 (final V2)": {
+   "mIoU": 0.4644,
+   "FG mIoU": 0.3769,
+   "pixel acc": 0.9876
+  }
+ },
+ "per_country_fg_miou_previous_214": {
+  "Teacher SegFormer-B5 (previous)": {
+   "DEU": 0.3354,
+   "AUT": 0.2837,
+   "BEL": 0.2658,
+   "FRA": 0.3406,
+   "NLD": 0.213,
+   "Overall": 0.3164
+  },
+  "Student SegFormer-B0 (previous)": {
+   "DEU": 0.2747,
+   "AUT": 0.2433,
+   "BEL": 0.1848,
+   "FRA": 0.2745,
+   "NLD": 0.1963,
+   "Overall": 0.2628
+  },
+  "Student SegFormer-B2 (previous)": {
+   "DEU": 0.3394,
+   "AUT": 0.2817,
+   "BEL": 0.278,
+   "FRA": 0.3249,
+   "NLD": 0.248,
+   "Overall": 0.3311
+  },
+  "Teacher DINOv3 ViT-L/16 (final V2)": {
+   "DEU": 0.4703,
+   "AUT": 0.3909,
+   "BEL": 0.3897,
+   "FRA": 0.4904,
+   "NLD": 0.4088,
+   "Overall": 0.4657
+  },
+  "Student SegFormer-B3 (final V2)": {
+   "DEU": 0.3815,
+   "AUT": 0.3249,
+   "BEL": 0.2937,
+   "FRA": 0.38,
+   "NLD": 0.3332,
+   "Overall": 0.3769
+  }
+ },
+ "delta_v2_minus_v1_full_857": {},
+ "student_teacher_retention": {
+  "Student / Teacher FG mIoU (full 857)": {
+   "V2": 0.8081
+  }
+ },
+ "efficiency": [
+  {
+   "teacher_model": "Teacher DINOv3 ViT-L/16 + SegFormer head (final V2)",
+   "student_model": "Student SegFormer-B3 (RS-MUCA, final V2)",
+   "precision": "FP32",
+   "teacher_params_M": 336.643,
+   "student_params_M": 47.229,
+   "param_reduction_x": 7.1,
+   "teacher_latency_ms": "12800.14 \u00b1 24.69",
+   "student_latency_ms": "3037.95 \u00b1 26.11",
+   "speedup_x": 4.21
+  },
+  {
+   "teacher_model": "Teacher DINOv3 ViT-L/16 + SegFormer head (final V2)",
+   "student_model": "Student SegFormer-B3 (RS-MUCA, final V2)",
+   "precision": "FP16 (autocast)",
+   "teacher_params_M": 336.643,
+   "student_params_M": 47.229,
+   "param_reduction_x": 7.1,
+   "teacher_latency_ms": "3237.60 \u00b1 6.15",
+   "student_latency_ms": "1942.53 \u00b1 2.15",
+   "speedup_x": 1.67
+  }
+ ],
+ "v1_artifacts_unchanged": true
+}

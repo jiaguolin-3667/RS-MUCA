@@ -1,0 +1,11 @@
+{
+  "python": "3.10.20",
+  "platform": "Linux-5.10.0-39-cloud-amd64-x86_64-with-glibc2.31",
+  "torch": "2.5.1+cu121",
+  "cuda_runtime": "12.1",
+  "cudnn": 90100,
+  "gpu": "Tesla T4",
+  "not_installed_optional": [],
+  "nvidia_driver": "550.90.07",
+  "transformers": "4.57.1"
+}

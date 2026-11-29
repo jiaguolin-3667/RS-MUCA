@@ -1,0 +1,43 @@
+{
+  "index": 10,
+  "dir": "10_challenging_DEU_69362-43154-17_12020311031130030",
+  "category": "challenging",
+  "reason": "low tile mIoU (T 0.19 / S 0.21)",
+  "country": "DEU",
+  "tile": "69362-43154-17_12020311031130030.png",
+  "gt_class_pixels": {
+    "background": 4094681,
+    "guardrail": 8284,
+    "jersey_barrier": 47146,
+    "wall_flat": 44193
+  },
+  "teacher": {
+    "per_class_iou": {
+      "guardrail": 0.053100321534756696,
+      "jersey_barrier": 0.01187541168721182,
+      "wall_flat": 0.5074574583801921,
+      "unknown_barrier": 0.0
+    },
+    "tile_fg_miou": 0.19081106386738686,
+    "barrier_f1": 0.6919744205287891,
+    "pixel_acc": 0.9693963527679443,
+    "gt_fg_px": 99623,
+    "pred_fg_px": 145730,
+    "fp_px": 60841
+  },
+  "student": {
+    "per_class_iou": {
+      "guardrail": 0.054463142491311504,
+      "jersey_barrier": 0.06972518372007011,
+      "wall_flat": 0.4950237357722832,
+      "overpass_fence": 0.0,
+      "unknown_barrier": 0.0
+    },
+    "tile_fg_miou": 0.20640402066122163,
+    "barrier_f1": 0.7272503330109665,
+    "pixel_acc": 0.9750652313232422,
+    "gt_fg_px": 99623,
+    "pred_fg_px": 119589,
+    "fp_px": 39878
+  }
+}

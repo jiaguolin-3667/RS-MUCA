@@ -1,0 +1,57 @@
+{
+  "seed": 42,
+  "paths": {
+    "data_root": "subdata/subdata",
+    "splits_dir": "splits",
+    "palette": "configs/palette.yaml",
+    "output_dir": "teacher"
+  },
+  "model": {
+    "variant": "b5",
+    "pretrained": "pretrained/mit-b5",
+    "grad_checkpointing": false
+  },
+  "train": {
+    "crop_size": 512,
+    "batch_size": 4,
+    "grad_accum": 2,
+    "iterations": 8000,
+    "lr": 6e-05,
+    "head_lr_mult": 10.0,
+    "weight_decay": 0.01,
+    "warmup_iters": 300,
+    "poly_power": 1.0,
+    "amp": true,
+    "grad_clip": 1.0,
+    "fg_crop_prob": 0.6,
+    "num_workers": 6,
+    "log_interval": 20,
+    "val_interval": 1000,
+    "ckpt_interval": 250
+  },
+  "loss": {
+    "ce_weight": 1.0,
+    "dice_weight": 1.0,
+    "class_weights": "auto",
+    "class_weight_max": 10.0
+  },
+  "eval": {
+    "window": 1024,
+    "overlap": 0.25,
+    "batch_windows": 2,
+    "amp": true,
+    "num_workers": 2,
+    "val_max_images": null
+  },
+  "_config_path": "<PROJECT_ROOT>/configs/teacher.yaml",
+  "class_weights": [
+    1.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0
+  ]
+}

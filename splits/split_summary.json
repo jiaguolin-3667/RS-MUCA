@@ -1,0 +1,276 @@
+{
+  "seed": 42,
+  "val_frac": 0.15,
+  "label_frac": 0.2,
+  "block_zoom": 13,
+  "min_class_pixels": 200,
+  "trials": 3000,
+  "data_root": "<PROJECT_ROOT>/subdata/subdata",
+  "grouping_rule": "Within a country, tiles sharing a zoom-13 quadkey block or 8-adjacent at zoom 17 are merged (union-find). Validation is selected as whole groups.",
+  "labeled_rule": "Tile-level random subsets of the non-validation training tiles (20% per country); the subset with the best per-class coverage over 3000 seeded trials is kept.",
+  "stats_note": "Class presence uses palette-index statistics of the original TRAINING masks only; independent of the colour->class-name mapping.",
+  "class_index_note": "presence columns are palette indices (order in configs/palette.yaml)",
+  "per_country": {
+    "DEU": {
+      "train_tiles": 618,
+      "groups": 160,
+      "val": 93,
+      "val_groups": 26,
+      "labeled": 105,
+      "unlabeled": 420,
+      "val_tiles_adjacent_to_train": 0,
+      "tiles_with_palette_class": {
+        "all_train": [
+          618,
+          529,
+          187,
+          223,
+          217,
+          131,
+          118,
+          13
+        ],
+        "val": [
+          93,
+          72,
+          27,
+          35,
+          34,
+          19,
+          16,
+          2
+        ],
+        "labeled": [
+          105,
+          94,
+          32,
+          40,
+          41,
+          23,
+          21,
+          3
+        ],
+        "unlabeled": [
+          420,
+          363,
+          128,
+          148,
+          142,
+          89,
+          81,
+          8
+        ]
+      }
+    },
+    "AUT": {
+      "train_tiles": 143,
+      "groups": 44,
+      "val": 22,
+      "val_groups": 7,
+      "labeled": 24,
+      "unlabeled": 97,
+      "val_tiles_adjacent_to_train": 0,
+      "tiles_with_palette_class": {
+        "all_train": [
+          143,
+          126,
+          87,
+          64,
+          56,
+          56,
+          6,
+          1
+        ],
+        "val": [
+          22,
+          19,
+          13,
+          9,
+          8,
+          6,
+          1,
+          0
+        ],
+        "labeled": [
+          24,
+          22,
+          17,
+          12,
+          10,
+          10,
+          1,
+          1
+        ],
+        "unlabeled": [
+          97,
+          85,
+          57,
+          43,
+          38,
+          40,
+          4,
+          0
+        ]
+      }
+    },
+    "BEL": {
+      "train_tiles": 132,
+      "groups": 36,
+      "val": 20,
+      "val_groups": 9,
+      "labeled": 22,
+      "unlabeled": 90,
+      "val_tiles_adjacent_to_train": 0,
+      "tiles_with_palette_class": {
+        "all_train": [
+          132,
+          114,
+          84,
+          51,
+          30,
+          14,
+          20,
+          1
+        ],
+        "val": [
+          20,
+          17,
+          11,
+          8,
+          4,
+          2,
+          3,
+          0
+        ],
+        "labeled": [
+          22,
+          20,
+          14,
+          10,
+          6,
+          3,
+          4,
+          1
+        ],
+        "unlabeled": [
+          90,
+          77,
+          59,
+          33,
+          20,
+          9,
+          13,
+          0
+        ]
+      }
+    },
+    "FRA": {
+      "train_tiles": 184,
+      "groups": 50,
+      "val": 28,
+      "val_groups": 10,
+      "labeled": 31,
+      "unlabeled": 125,
+      "val_tiles_adjacent_to_train": 0,
+      "tiles_with_palette_class": {
+        "all_train": [
+          184,
+          158,
+          103,
+          64,
+          69,
+          38,
+          58,
+          0
+        ],
+        "val": [
+          28,
+          24,
+          13,
+          9,
+          10,
+          6,
+          8,
+          0
+        ],
+        "labeled": [
+          31,
+          27,
+          19,
+          11,
+          13,
+          7,
+          10,
+          0
+        ],
+        "unlabeled": [
+          125,
+          107,
+          71,
+          44,
+          46,
+          25,
+          40,
+          0
+        ]
+      }
+    },
+    "NLD": {
+      "train_tiles": 117,
+      "groups": 29,
+      "val": 18,
+      "val_groups": 9,
+      "labeled": 20,
+      "unlabeled": 79,
+      "val_tiles_adjacent_to_train": 0,
+      "tiles_with_palette_class": {
+        "all_train": [
+          117,
+          100,
+          30,
+          35,
+          26,
+          20,
+          53,
+          2
+        ],
+        "val": [
+          18,
+          15,
+          2,
+          5,
+          4,
+          3,
+          8,
+          0
+        ],
+        "labeled": [
+          20,
+          18,
+          6,
+          6,
+          5,
+          4,
+          10,
+          1
+        ],
+        "unlabeled": [
+          79,
+          67,
+          22,
+          24,
+          17,
+          13,
+          35,
+          1
+        ]
+      }
+    }
+  },
+  "totals": {
+    "val": 181,
+    "labeled": 202,
+    "unlabeled": 811,
+    "test": 214
+  }
+}

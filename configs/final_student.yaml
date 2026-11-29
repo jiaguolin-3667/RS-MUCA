@@ -1,0 +1,83 @@
+# FINAL MODEL, Stage 2: semi-supervised SegFormer-B3 Student, RS-MUCA-adapted objective,
+# distilled from the FROZEN final DINOv3 ViT-L Teacher (outputs/final_teacher/best.pt).
+# Same split (20% labeled / 80% unlabeled), losses and components as configs/student_b2.yaml,
+# including both B2 stability fixes (CTSA BN running-stat freeze, CTSA output LayerNorm).
+# Outputs: outputs/final_student/.
+seed: 42
+
+paths:
+  data_root: fulldata/data            # full upload (data.zip); subdata/subdata is a byte-identical subset of it
+  splits_dir: splits_full             # scripts/prepare_splits.py, same method + seed as splits/ (kept for B5/B0/B2)
+  palette: configs/palette.yaml
+  output_dir: final_student
+
+teacher:                            # frozen during Stage 2 (eval mode, no gradients, no EMA)
+  checkpoint: final_teacher/best.pt # relative to the output root
+  arch: dinov3
+  variant: vitl16
+  pretrained: pretrained_weights/dinov3-vitl16-pretrain-lvd1689m   # architecture source; weights from checkpoint
+  out_indices: [5, 11, 17, 23]
+  pyramid_channels: [256, 512, 1024, 1024]   # Teacher feature widths the Student aligns to
+  decoder_hidden_size: 768
+
+model:
+  variant: b3
+  pretrained: pretrained/mit-b3     # official nvidia/mit-b3 (ImageNet-1k encoder), see SOURCE.json
+  grad_checkpointing: true
+
+train:
+  crop_size: 1024
+  batch_size: 1                     # labeled images per micro-step
+  batch_size_unlabeled: 2           # unlabeled images per micro-step (CutMix needs >= 2)
+  grad_accum: 2                     # effective 2 labeled + 4 unlabeled 1024^2 crops per update
+                                    # (= 8 + 16 crops of 512^2; B2 used 8 + 8). 13.3 GB peak, ~8.4 s/step on the T4
+  iterations: 8000
+  lr: 6.0e-5
+  head_lr_mult: 10.0
+  weight_decay: 0.01
+  warmup_iters: 300
+  poly_power: 1.0
+  amp: true
+  grad_clip: 1.0
+  fg_crop_prob: 0.5                 # labeled crops only (unlabeled masks are never read)
+  max_nonfinite_skips: 20
+  num_workers: 6
+  log_interval: 20
+  val_interval: 1000                # full 729-tile val set (sliding window) costs ~40 min (Teacher) / ~17 min (Student) on the T4
+  ckpt_interval: 100
+
+loss:
+  ce_weight: 1.0
+  dice_weight: 1.0
+  class_weights: auto
+  class_weight_max: 10.0
+
+semi:
+  pseudo_threshold: 0.90
+  w_pseudo: 1.0
+  w_kd: 1.0
+  kd_temperature: 2.0
+  w_feat: 1.0
+  use_ema: true
+  ema_decay: 0.99
+  consistency_max: 3.0
+  consistency_rampup: 0.5
+  mc_passes: 4
+  mc_noise_std: 0.1
+  uncertainty_rampup: 0.33
+  uncertainty_scale: 1.0
+  w_msuc: 1.0
+  w_ctsa: 0.25
+  ctsa_stages: [0, 1, 2, 3]
+  ctsa_heads: 3
+  ctsa_freeze_bn_stats: true        # B2 fix: CTSA decode must not update decode-head BN running stats
+  ctsa_out_ln: true                 # B2 fix: parameter-free LayerNorm on the CTSA output (fp16 overflow)
+  p_cutmix: 0.5
+
+eval:
+  window: 1024
+  overlap: 0.25
+  batch_windows: 2
+  amp: true
+  num_workers: 2
+  val_max_images: null

@@ -1,0 +1,22 @@
+{
+  "repo": "facebook/dinov3-vitl16-pretrain-lvd1689m",
+  "revision": "meta-release-8aa4cbdd",
+  "source": "Google Drive copy of the official Meta DINOv3 release (dinov3_vitl16_pretrain_lvd1689m-8aa4cbdd.pth), provided by the user",
+  "variant": "vitl16",
+  "file": "model.safetensors",
+  "sha256": "dcb2e45127cccbf1601e5f42fef165eea275c8e5213197e8dcf3f48822718179",
+  "original": {
+    "file": "../dinov3_vitl16_pretrain_lvd1689m-8aa4cbdd.pth",
+    "sha256": "8aa4cbddda325040fc78db2c272754af6ebe8ff2c55f6ec4f1964d8890f66035",
+    "format": "facebookresearch/dinov3 state dict",
+    "num_keys": 368,
+    "params_M": 303.228
+  },
+  "conversion": "scripts/convert_dinov3_checkpoint.py (qkv split, masked k-bias dropped, keys renamed)",
+  "verification": {
+    "hf_vs_reference_max_abs_diff": 0.004468351602554321,
+    "hf_vs_reference_min_cosine": 1.0000029802322388,
+    "random_init_vs_reference_cosine": 0.00029433576855808496,
+    "keys": 415
+  }
+}
